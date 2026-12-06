@@ -1501,6 +1501,16 @@
   },
   {
     "employer_name": "AMD",
+    "job_title": "Gen AI Software Development Engineer",
+    "job_city": "US",
+    "job_state": "CA",
+    "job_posted_at": "1d",
+    "job_description": "• Ability to write high quality code with a keen attention to detail Experience with modern concurrent programming and threading APIs Experience with Windows, Linux and/or Android operating system development Experience with software development processes and tools such as debuggers, source code control systems (GitHub) and profilers is a plus Effective communication and problem-solving skills Bachelor’s or Master's degree in Computer Science, Computer Engineering, Electrical Engineering, or equivalent AMD Partner Hub Authorized Distributors AMD University Program Strong object-oriented programming background, C/C++ preferred Motivating leader with good interpersonal skills Work with AMD’s architecture specialists to improve future products Apply a data minded approach to target optimization efforts Stay informed of software and hardware trends and innovations, especially pertaining to algorithms and architecture Design and develop new groundbreaking AMD technologies Participating in new ASIC and hardware bring ups Investor Relations Financial Information Board of Directors Governance Documents SEC Filings.",
+    "job_apply_link": "https://careers-amd.icims.com/jobs/91795/login",
+    "id": "amd-gen-ai-software-development-engineer-us"
+  },
+  {
+    "employer_name": "AMD",
     "job_title": "Data Scientist Software Engineering AI/ML",
     "job_city": "US",
     "job_state": "TX",
@@ -1531,6 +1541,16 @@
   },
   {
     "employer_name": "AMD",
+    "job_title": "Product Development Engineer",
+    "job_city": "US",
+    "job_state": "TX",
+    "job_posted_at": "1d",
+    "job_description": "• Product engineering, characterization, validation, test engineering, or product development experience for complex semiconductor products.\n• Technical leadership experience driving large engineering programs or cross-functional initiatives.\n• Programming experience with Python, C++, Bash, or similar languages.\n• Data analysis experience to support product quality, validation, and process optimization.\n• Experience leveraging AI-powered tools or agent-based workflows for engineering productivity, debugging, or test optimization.\n• Lead product engineering activities to characterize and validate AMD products against customer requirements.\n• Define test strategies, requirements, and technical plans with cross-functional engineering teams.\n• Bachelor’s or Master’s degree in Computer Science, Computer Engineering, Electrical Engineering, or a related field AMD Partner Hub Authorized Distributors AMD University Program Investor Relations Financial Information Board of Directors Governance Documents SEC Filings.",
+    "job_apply_link": "https://careers-amd.icims.com/jobs/93717/login",
+    "id": "amd-product-development-engineer-us"
+  },
+  {
+    "employer_name": "AMD",
     "job_title": "Systems Design Engineer",
     "job_city": "US",
     "job_state": "TX",
@@ -1538,6 +1558,16 @@
     "job_description": "• Focused experience in emulation and other shift left technologies and processesHands-on experience validating low-power states such as S0i3 in pre-silicon emulation environments, including debug of entry/exit flows and dependencies across firmware and hardware componentsKnowledge of computer system architecture and microprocessor developmentDemonstrated success in product verification, emulation, and post silicon validationAbility to structure and execute complex analysis, draw insights, and communicate summary findings/recommendations to senior management and to AMD customersAbility to network, build relationships, and drive effective decision-making across multiple functions and levels within the organizationHighly organized, able to prioritize, and juggle multiple work streams to tight deadlinesKnowledge of Verilog, C, C++, assembly, TCL/TK, Python, and/or other scripting languages AMD Partner Hub Authorized Distributors AMD University Program Directed focus on the goals of improving product time-to-market, quality of hardware, firmware, software, lowering development costsWork with various pre-silicon tools and concepts such as emulation, FPGA, software models, N-1 silicon usage, etc.\n• , including pre-to-post-silicon initiativesContribute to high-priority issue debug and execution on critical projectsDrive new capabilities and technologies to effectively enhance system validation quality and coverage prior to silicon arrivalLead defining shift left strategies for new products with customersDefine key metrics to facilitate and track improvementsCollaborate with other business units within AMD to share learning and best practices Investor Relations Financial Information Board of Directors Governance Documents SEC Filings.",
     "job_apply_link": "https://careers-amd.icims.com/jobs/94443/login",
     "id": "amd-systems-design-engineer-us"
+  },
+  {
+    "employer_name": "AMD",
+    "job_title": "AI Engineer, Recursive Self-Improvement for Compute",
+    "job_city": "US",
+    "job_state": "CA",
+    "job_posted_at": "1d",
+    "job_description": "• Experience with GPU kernels, ROCm/HIP, CUDA, Triton, PyTorch, JAX, TensorFlow, or distributed training/inference systems.\n• Experience with reinforcement learning, post-training, reward modeling, automated program optimization, or agentic coding systems.\n• Experience building production-quality evaluation platforms, experiment tracking, dashboards, or leaderboards.\n• Strong software engineering experience in Python and at least one systems language such as C++, C, HIP, CUDA.\n• Experience building AI, ML, agentic, optimization, or automation systems that are evaluated with objective metrics.\n• Clear communication skills and ability to work across AI research, hardware, software, and partner-facing teams.\n• Build agentic and learning-driven optimization loops for compute workloads and hardware engineering workflows.\n• Develop systems that generate, compile, test, benchmark, profile, and iterate on candidate improvements with minimal human intervention.",
+    "job_apply_link": "https://careers-amd.icims.com/jobs/87873/login",
+    "id": "amd-ai-engineer-recursive-self-improvement-for-compute-us"
   },
   {
     "employer_name": "AMD",
@@ -1581,6 +1611,16 @@
   },
   {
     "employer_name": "AMD",
+    "job_title": "Software Design Engineer - GPU Kernel Optimization",
+    "job_city": "US",
+    "job_state": "CA",
+    "job_posted_at": "1d",
+    "job_description": "• Strong C++ and/or Python skills Solid understanding of GPU compute, memory hierarchy, cache behavior, synchronization, and performance bottlenecks.\n• Strong experience developing and optimizing GPU kernels using HIP, CUDA, C/C++, or similar technologies.\n• Strong analytical/problem-solving skills and pronounced attention to details Must be a self-starter, and able to independently drive tasks to completion Bachelors or Masters degree in computer engineering, computer science or a related field AMD Partner Hub Authorized Distributors AMD University Program Architect and Optimize AI Workloads: Lead the optimization of LLMs, quantized models, and emerging AI workloads for AMD GPU architectures.\n• Develop High-Performance GPU Kernels: Design, implement, profile, and optimize GPU kernels, with a strong focus on maximizing hardware utilization and application performance.\n• Drive Performance Analysis: Perform deep performance characterization across compute, memory bandwidth, cache hierarchy, synchronization, kernel scheduling, and execution efficiency to identify and eliminate bottlenecks.\n• Advance Compiler and Code-Generation Technologies: Develop compiler-level optimizations and code-generation techniques using LLVM, MLIR, and related technologies to achieve portable and scalable GPU performance.\n• Innovate with AI-Assisted Development: Build AI-powered coding agents and automation workflows for kernel generation, optimization, benchmarking, and validation.\n• Collaborate with model and infrastructure teams to improve end-to-end AI system performance.",
+    "job_apply_link": "https://careers-amd.icims.com/jobs/93492/login",
+    "id": "amd-software-design-engineer-gpu-kernel-optimization-us"
+  },
+  {
+    "employer_name": "AMD",
     "job_title": "SILICON VERIFICATION INFRASTRUCTURE ENGINEER",
     "job_city": "US",
     "job_state": "TX",
@@ -1601,16 +1641,6 @@
   },
   {
     "employer_name": "AMD",
-    "job_title": "Software Design Engineer - GPU Kernel Optimization",
-    "job_city": "US",
-    "job_state": "CA",
-    "job_posted_at": "1d",
-    "job_description": "• Strong C++ and/or Python skills Solid understanding of GPU compute, memory hierarchy, cache behavior, synchronization, and performance bottlenecks.\n• Strong experience developing and optimizing GPU kernels using HIP, CUDA, C/C++, or similar technologies.\n• Strong analytical/problem-solving skills and pronounced attention to details Must be a self-starter, and able to independently drive tasks to completion Bachelors or Masters degree in computer engineering, computer science or a related field AMD Partner Hub Authorized Distributors AMD University Program Architect and Optimize AI Workloads: Lead the optimization of LLMs, quantized models, and emerging AI workloads for AMD GPU architectures.\n• Develop High-Performance GPU Kernels: Design, implement, profile, and optimize GPU kernels, with a strong focus on maximizing hardware utilization and application performance.\n• Drive Performance Analysis: Perform deep performance characterization across compute, memory bandwidth, cache hierarchy, synchronization, kernel scheduling, and execution efficiency to identify and eliminate bottlenecks.\n• Advance Compiler and Code-Generation Technologies: Develop compiler-level optimizations and code-generation techniques using LLVM, MLIR, and related technologies to achieve portable and scalable GPU performance.\n• Innovate with AI-Assisted Development: Build AI-powered coding agents and automation workflows for kernel generation, optimization, benchmarking, and validation.\n• Collaborate with model and infrastructure teams to improve end-to-end AI system performance.",
-    "job_apply_link": "https://careers-amd.icims.com/jobs/93492/login",
-    "id": "amd-software-design-engineer-gpu-kernel-optimization-us"
-  },
-  {
-    "employer_name": "AMD",
     "job_title": "Test Engineer",
     "job_city": "US",
     "job_state": "CA",
@@ -1628,16 +1658,6 @@
     "job_description": "• Strong problem-solving skills.\n• Experience with x86, ARM and/or RISC-V architecture.\n• Experience embedded firmware and/or device driver development.\n• Experience with pre-silicon development on FPGAs or simulation environments.\n• Experience with board, processor, or ASIC bring-up.\n• Experience with DDR, SPI, eSPI, I2C, LPC, and PCIe.\n• Experience in hardware/software interfaces and debuging sophisticated issues in CPU and firmware using JTAG, source code debuggers and other tools is a must.\n• Experience with source control systems such as svn or git.",
     "job_apply_link": "https://careers-amd.icims.com/jobs/101941/login",
     "id": "amd-embedded-firmware-engineer-server-platforms-us"
-  },
-  {
-    "employer_name": "AMD",
-    "job_title": "AI Design Automation Engineer",
-    "job_city": "US",
-    "job_state": "CA",
-    "job_posted_at": "1d",
-    "job_description": "• Design, build, and maintain backend data pipelines that turn engineering data sources into structured, quarriable representationsDesign and evolve data schemas and queries to support new engineering data types and use cases at production scaleBuild and extend AI/LLM-based components that let engineers query and interact with engineering data using natural languageDiagnose and fix reliability and performance issues in distributed batch-processing pipelines handling large volumes of dataDesign and implement new data pipelines to bring additional engineering data domains onto the platformTune LLM-based components for accuracy, cost, and latencyOwn a TDD-driven development workflow using the team's version control and code review practicesCollaborate with architecture, verification, and design teams to translate their data and workflow needs into platform capabilities Strong Python engineering background, with rigorous testing discipline (unit/integration/end-to-end) in a large, shared codebaseExperience with graph databases and/or vector search systems, including schema design and query performance for retrieval workloadsExperience with LLM-based/agentic systems: retrieval-augmented generation, agent orchestration frameworks, tool-use/function-calling, and awareness of LLM cost/latency/token tradeoffsFamiliarity with RTL/HDL/Physical Design semantics (SystemVerilog/Verilog/SW/HW modeling, module hierarchy, instantiation, parameters) and toolchains for parsing/elaborating hardware design sourceExperience with time-series/relational data stores and reasoning about consistency across multiple database backendsStrong written and verbal communication skills AMD Partner Hub Authorized Distributors AMD University Program Investor Relations Financial Information Board of Directors Governance Documents SEC Filings.",
-    "job_apply_link": "https://careers-amd.icims.com/jobs/91814/login",
-    "id": "amd-ai-design-automation-engineer-us"
   },
   {
     "employer_name": "AMD",
@@ -1721,16 +1741,6 @@
   },
   {
     "employer_name": "ABB",
-    "job_title": "Field Service Engineer, Data Centers - ELSE",
-    "job_city": "Available in one of 5 locations",
-    "job_state": "US",
-    "job_posted_at": "1h",
-    "job_description": "• Customer events News & media Who we are Innovation Careers Sustainability Supplying EEO and Affirmative Action.",
-    "job_apply_link": "https://careers.abb/global/en/job/JR00046427/Field-Service-Engineer-Data-Centers-ELSE",
-    "id": "abb-field-service-engineer-data-centers-else-available-in-one-of-5-locations"
-  },
-  {
-    "employer_name": "ABB",
     "job_title": "R&D Software Engineer",
     "job_city": "Location Bartlesville",
     "job_state": "Oklahoma",
@@ -1748,6 +1758,76 @@
     "job_description": "• Customer events News & media Who we are Innovation Careers Sustainability Supplying EEO and Affirmative Action.",
     "job_apply_link": "https://careers.abb/global/en/job/JR00045773/Production-Planner-Scheduler",
     "id": "abb-production-planner-scheduler-location-bartlesville"
+  },
+  {
+    "employer_name": "ABB",
+    "job_title": "Trade Compliance Analyst",
+    "job_city": "Location Fort Smith",
+    "job_state": "Arkansas",
+    "job_posted_at": "1h",
+    "job_description": "• Customer events News & media Who we are Innovation Careers Sustainability Supplying EEO and Affirmative Action.",
+    "job_apply_link": "https://careers.abb/global/en/job/JR00053066/Trade-Compliance-Analyst",
+    "id": "abb-trade-compliance-analyst-location-fort-smith"
+  },
+  {
+    "employer_name": "ABB",
+    "job_title": "Field Service Engineer, Data Centers - ELSE",
+    "job_city": "Available in one of 5 locations",
+    "job_state": "US",
+    "job_posted_at": "1h",
+    "job_description": "• Customer events News & media Who we are Innovation Careers Sustainability Supplying EEO and Affirmative Action.",
+    "job_apply_link": "https://careers.abb/global/en/job/JR00046427/Field-Service-Engineer-Data-Centers-ELSE",
+    "id": "abb-field-service-engineer-data-centers-else-available-in-one-of-5-locations"
+  },
+  {
+    "employer_name": "ABB",
+    "job_title": "Drives Field Service Technician-WI",
+    "job_city": "Location",
+    "job_state": "United States of America",
+    "job_posted_at": "1h",
+    "job_description": "• Customer events News & media Who we are Innovation Careers Sustainability Supplying EEO and Affirmative Action.",
+    "job_apply_link": "https://careers.abb/global/en/job/JR00045462/Drives-Field-Service-Technician-WI",
+    "id": "abb-drives-field-service-technician-wi-location"
+  },
+  {
+    "employer_name": "ABB",
+    "job_title": "Application Engineering Intern - Summer",
+    "job_city": "Available in one of 2 locations",
+    "job_state": "US",
+    "job_posted_at": "1h",
+    "job_description": "• Customer events News & media Who we are Innovation Careers Sustainability Supplying EEO and Affirmative Action.",
+    "job_apply_link": "https://careers.abb/global/en/job/JR00045706/Application-Engineering-Intern-Summer-2027",
+    "id": "abb-application-engineering-intern-summer-available-in-one-of-2-locations"
+  },
+  {
+    "employer_name": "ABB",
+    "job_title": "Process Systems Engineer, Pulp & Paper",
+    "job_city": "Available in one of 2 locations",
+    "job_state": "US",
+    "job_posted_at": "1h",
+    "job_description": "• Customer events News & media Who we are Innovation Careers Sustainability Supplying EEO and Affirmative Action.",
+    "job_apply_link": "https://careers.abb/global/en/job/JR00045530/Process-Systems-Engineer-Pulp-Paper",
+    "id": "abb-process-systems-engineer-pulp-paper-available-in-one-of-2-locations"
+  },
+  {
+    "employer_name": "ABB",
+    "job_title": "R&D Engineer",
+    "job_city": "Location Memphis",
+    "job_state": "Tennessee",
+    "job_posted_at": "1h",
+    "job_description": "• Customer events News & media Who we are Innovation Careers Sustainability Supplying EEO and Affirmative Action.",
+    "job_apply_link": "https://careers.abb/global/en/job/JR00048876/R-D-Engineer",
+    "id": "abb-r-d-engineer-location-memphis"
+  },
+  {
+    "employer_name": "ABB",
+    "job_title": "Manufacturing Process Engineer - 2nd Shift",
+    "job_city": "Location Senatobia",
+    "job_state": "Mississippi",
+    "job_posted_at": "1h",
+    "job_description": "• Customer events News & media Who we are Innovation Careers Sustainability Supplying EEO and Affirmative Action.",
+    "job_apply_link": "https://careers.abb/global/en/job/JR00042125/Manufacturing-Process-Engineer-2nd-Shift",
+    "id": "abb-manufacturing-process-engineer-2nd-shift-location-senatobia"
   },
   {
     "employer_name": "ABB",
@@ -1791,13 +1871,13 @@
   },
   {
     "employer_name": "ABB",
-    "job_title": "Trade Compliance Analyst",
-    "job_city": "Location Fort Smith",
-    "job_state": "Arkansas",
+    "job_title": "System Drives Field Service Technician",
+    "job_city": "Location",
+    "job_state": "United States of America",
     "job_posted_at": "1h",
     "job_description": "• Customer events News & media Who we are Innovation Careers Sustainability Supplying EEO and Affirmative Action.",
-    "job_apply_link": "https://careers.abb/global/en/job/JR00053066/Trade-Compliance-Analyst",
-    "id": "abb-trade-compliance-analyst-location-fort-smith"
+    "job_apply_link": "https://careers.abb/global/en/job/JR00034560/System-Drives-Field-Service-Technician",
+    "id": "abb-system-drives-field-service-technician-location"
   },
   {
     "employer_name": "ABB",
@@ -1821,26 +1901,6 @@
   },
   {
     "employer_name": "ABB",
-    "job_title": "R&D Engineer",
-    "job_city": "Location Memphis",
-    "job_state": "Tennessee",
-    "job_posted_at": "1h",
-    "job_description": "• Customer events News & media Who we are Innovation Careers Sustainability Supplying EEO and Affirmative Action.",
-    "job_apply_link": "https://careers.abb/global/en/job/JR00048876/R-D-Engineer",
-    "id": "abb-r-d-engineer-location-memphis"
-  },
-  {
-    "employer_name": "ABB",
-    "job_title": "Manufacturing Process Engineer - 2nd Shift",
-    "job_city": "Location Senatobia",
-    "job_state": "Mississippi",
-    "job_posted_at": "1h",
-    "job_description": "• Customer events News & media Who we are Innovation Careers Sustainability Supplying EEO and Affirmative Action.",
-    "job_apply_link": "https://careers.abb/global/en/job/JR00042125/Manufacturing-Process-Engineer-2nd-Shift",
-    "id": "abb-manufacturing-process-engineer-2nd-shift-location-senatobia"
-  },
-  {
-    "employer_name": "ABB",
     "job_title": "Manufacturing Engineer",
     "job_city": "Location Columbus",
     "job_state": "Mississippi",
@@ -1851,43 +1911,13 @@
   },
   {
     "employer_name": "ABB",
-    "job_title": "Drives Field Service Technician-WI",
-    "job_city": "Location",
-    "job_state": "United States of America",
+    "job_title": "Robotics Paint Mechanical Project Engineer",
+    "job_city": "Location Auburn Hills",
+    "job_state": "Michigan",
     "job_posted_at": "1h",
     "job_description": "• Customer events News & media Who we are Innovation Careers Sustainability Supplying EEO and Affirmative Action.",
-    "job_apply_link": "https://careers.abb/global/en/job/JR00045462/Drives-Field-Service-Technician-WI",
-    "id": "abb-drives-field-service-technician-wi-location"
-  },
-  {
-    "employer_name": "ABB",
-    "job_title": "Application Engineering Intern - Summer",
-    "job_city": "Available in one of 2 locations",
-    "job_state": "US",
-    "job_posted_at": "1h",
-    "job_description": "• Customer events News & media Who we are Innovation Careers Sustainability Supplying EEO and Affirmative Action.",
-    "job_apply_link": "https://careers.abb/global/en/job/JR00045706/Application-Engineering-Intern-Summer-2027",
-    "id": "abb-application-engineering-intern-summer-available-in-one-of-2-locations"
-  },
-  {
-    "employer_name": "ABB",
-    "job_title": "Process Systems Engineer, Pulp & Paper",
-    "job_city": "Available in one of 2 locations",
-    "job_state": "US",
-    "job_posted_at": "1h",
-    "job_description": "• Customer events News & media Who we are Innovation Careers Sustainability Supplying EEO and Affirmative Action.",
-    "job_apply_link": "https://careers.abb/global/en/job/JR00045530/Process-Systems-Engineer-Pulp-Paper",
-    "id": "abb-process-systems-engineer-pulp-paper-available-in-one-of-2-locations"
-  },
-  {
-    "employer_name": "ABB",
-    "job_title": "System Drives Field Service Technician",
-    "job_city": "Location",
-    "job_state": "United States of America",
-    "job_posted_at": "1h",
-    "job_description": "• Customer events News & media Who we are Innovation Careers Sustainability Supplying EEO and Affirmative Action.",
-    "job_apply_link": "https://careers.abb/global/en/job/JR00034560/System-Drives-Field-Service-Technician",
-    "id": "abb-system-drives-field-service-technician-location"
+    "job_apply_link": "https://careers.abb/global/en/job/JR00039797/Robotics-Paint-Mechanical-Project-Engineer",
+    "id": "abb-robotics-paint-mechanical-project-engineer-location-auburn-hills"
   },
   {
     "employer_name": "ABB",
@@ -1898,16 +1928,6 @@
     "job_description": "• Customer events News & media Who we are Innovation Careers Sustainability Supplying EEO and Affirmative Action.",
     "job_apply_link": "https://careers.abb/global/en/job/JR00045532/Industrial-Controls-Software-Engineer-Pulp-Paper",
     "id": "abb-industrial-controls-software-engineer-pulp-paper-location-westerville"
-  },
-  {
-    "employer_name": "ABB",
-    "job_title": "Robotics Paint Mechanical Project Engineer",
-    "job_city": "Location Auburn Hills",
-    "job_state": "Michigan",
-    "job_posted_at": "1h",
-    "job_description": "• Customer events News & media Who we are Innovation Careers Sustainability Supplying EEO and Affirmative Action.",
-    "job_apply_link": "https://careers.abb/global/en/job/JR00039797/Robotics-Paint-Mechanical-Project-Engineer",
-    "id": "abb-robotics-paint-mechanical-project-engineer-location-auburn-hills"
   },
   {
     "employer_name": "ABB",
@@ -1928,26 +1948,6 @@
     "job_description": "• Customer events News & media Who we are Innovation Careers Sustainability Supplying EEO and Affirmative Action.",
     "job_apply_link": "https://careers.abb/global/en/job/JR00047388/Systems-Engineering-Intern-Summer-2027",
     "id": "abb-systems-engineering-intern-summer-location-cleveland"
-  },
-  {
-    "employer_name": "ABB",
-    "job_title": "Tool and Die - Machinist",
-    "job_city": "Location Ormond Beach",
-    "job_state": "Florida",
-    "job_posted_at": "1h",
-    "job_description": "• Customer events News & media Who we are Innovation Careers Sustainability Supplying EEO and Affirmative Action.",
-    "job_apply_link": "https://careers.abb/global/en/job/JR00024343/Tool-and-Die-Machinist",
-    "id": "abb-tool-and-die-machinist-location-ormond-beach"
-  },
-  {
-    "employer_name": "ABB",
-    "job_title": "R&D Intern Florence-- Summer",
-    "job_city": "Location Florence",
-    "job_state": "South Carolina",
-    "job_posted_at": "1h",
-    "job_description": "• Customer events News & media Who we are Innovation Careers Sustainability Supplying EEO and Affirmative Action.",
-    "job_apply_link": "https://careers.abb/global/en/job/JR00046528/R-D-Intern-Florence-Summer-2027",
-    "id": "abb-r-d-intern-florence-summer-location-florence"
   },
   {
     "employer_name": "ABB",
@@ -1991,6 +1991,16 @@
   },
   {
     "employer_name": "ABB",
+    "job_title": "R&D Intern Florence-- Summer",
+    "job_city": "Location Florence",
+    "job_state": "South Carolina",
+    "job_posted_at": "1h",
+    "job_description": "• Customer events News & media Who we are Innovation Careers Sustainability Supplying EEO and Affirmative Action.",
+    "job_apply_link": "https://careers.abb/global/en/job/JR00046528/R-D-Intern-Florence-Summer-2027",
+    "id": "abb-r-d-intern-florence-summer-location-florence"
+  },
+  {
+    "employer_name": "ABB",
     "job_title": "Power Electronics Scientist",
     "job_city": "Location Raleigh",
     "job_state": "North Carolina",
@@ -1998,56 +2008,6 @@
     "job_description": "• Customer events News & media Who we are Innovation Careers Sustainability Supplying EEO and Affirmative Action.",
     "job_apply_link": "https://careers.abb/global/en/job/JR00046300/Power-Electronics-Scientist",
     "id": "abb-power-electronics-scientist-location-raleigh"
-  },
-  {
-    "employer_name": "ABB",
-    "job_title": "Software Developer (f/m/d) Special-Purpose Machinery / Mechanical Engineering / TwinCAT",
-    "job_city": "Location Heidelberg",
-    "job_state": "Baden-Wurttemberg",
-    "job_posted_at": "1h",
-    "job_description": "• Customer events News & media Who we are Innovation Careers Sustainability Supplying EEO and Affirmative Action.",
-    "job_apply_link": "https://careers.abb/global/en/job/JR00042690/Software-Developer-f-m-d-Special-Purpose-Machinery-Mechanical-Engineering-TwinCAT",
-    "id": "abb-software-developer-f-m-d-special-purpose-machinery-mechanical-engineering-twincat-location-heidelberg"
-  },
-  {
-    "employer_name": "ABB",
-    "job_title": "Software Developer",
-    "job_city": "Location Pinetops",
-    "job_state": "North Carolina",
-    "job_posted_at": "1h",
-    "job_description": "• Customer events News & media Who we are Innovation Careers Sustainability Supplying EEO and Affirmative Action.",
-    "job_apply_link": "https://careers.abb/global/en/job/JR00054543/Software-Developer",
-    "id": "abb-software-developer-location-pinetops"
-  },
-  {
-    "employer_name": "ABB",
-    "job_title": "Business Excellence Continuous Improvement",
-    "job_city": "Location Pinetops",
-    "job_state": "North Carolina",
-    "job_posted_at": "1h",
-    "job_description": "• Customer events News & media Who we are Innovation Careers Sustainability Supplying EEO and Affirmative Action.",
-    "job_apply_link": "https://careers.abb/global/en/job/JR00053237/Business-Excellence-Continuous-Improvement",
-    "id": "abb-business-excellence-continuous-improvement-location-pinetops"
-  },
-  {
-    "employer_name": "ABB",
-    "job_title": "Production Engineering Technician - 2nd shift",
-    "job_city": "Location Pinetops",
-    "job_state": "North Carolina",
-    "job_posted_at": "1h",
-    "job_description": "• Customer events News & media Who we are Innovation Careers Sustainability Supplying EEO and Affirmative Action.",
-    "job_apply_link": "https://careers.abb/global/en/job/JR00052187/Production-Engineering-Technician-2nd-shift",
-    "id": "abb-production-engineering-technician-2nd-shift-location-pinetops"
-  },
-  {
-    "employer_name": "ABB",
-    "job_title": "Production Engineering Technician - 3rd shift",
-    "job_city": "Location Pinetops",
-    "job_state": "North Carolina",
-    "job_posted_at": "1h",
-    "job_description": "• Customer events News & media Who we are Innovation Careers Sustainability Supplying EEO and Affirmative Action.",
-    "job_apply_link": "https://careers.abb/global/en/job/JR00052188/Production-Engineering-Technician-3rd-shift",
-    "id": "abb-production-engineering-technician-3rd-shift-location-pinetops"
   },
   {
     "employer_name": "ABB",
@@ -2071,6 +2031,86 @@
   },
   {
     "employer_name": "ABB",
+    "job_title": "Software Developer",
+    "job_city": "Location Pinetops",
+    "job_state": "North Carolina",
+    "job_posted_at": "1h",
+    "job_description": "• Customer events News & media Who we are Innovation Careers Sustainability Supplying EEO and Affirmative Action Candidate Log in GlobalEnter location or LanguageClear textCzech German English (Global) SelectedEnglish (United States) Spanish (Global) Finnish French (Canada) French (Global) Italian (Global) Dutch Polish Portuguese (Global) Swedish Chinese (China) Saved jobs(0) Candidate Log in GlobalEnter location or LanguageClear textCzech German English (Global) SelectedEnglish (United States) Spanish (Global) Finnish French (Canada) French (Global) Italian (Global) Dutch Polish Portuguese (Global) Swedish Chinese (China).",
+    "job_apply_link": "https://careers.abb/global/en/job/JR00054543/Software-Developer",
+    "id": "abb-software-developer-location-pinetops"
+  },
+  {
+    "employer_name": "ABB",
+    "job_title": "Business Excellence Continuous Improvement",
+    "job_city": "Location Pinetops",
+    "job_state": "North Carolina",
+    "job_posted_at": "1h",
+    "job_description": "• Customer events News & media Who we are Innovation Careers Sustainability Supplying EEO and Affirmative Action.",
+    "job_apply_link": "https://careers.abb/global/en/job/JR00053237/Business-Excellence-Continuous-Improvement",
+    "id": "abb-business-excellence-continuous-improvement-location-pinetops"
+  },
+  {
+    "employer_name": "ABB",
+    "job_title": "Production Engineering Technician - 3rd shift",
+    "job_city": "Location Pinetops",
+    "job_state": "North Carolina",
+    "job_posted_at": "1h",
+    "job_description": "• Customer events News & media Who we are Innovation Careers Sustainability Supplying EEO and Affirmative Action.",
+    "job_apply_link": "https://careers.abb/global/en/job/JR00052188/Production-Engineering-Technician-3rd-shift",
+    "id": "abb-production-engineering-technician-3rd-shift-location-pinetops"
+  },
+  {
+    "employer_name": "ABB",
+    "job_title": "Production Engineering Technician - 2nd shift",
+    "job_city": "Location Pinetops",
+    "job_state": "North Carolina",
+    "job_posted_at": "1h",
+    "job_description": "• Customer events News & media Who we are Innovation Careers Sustainability Supplying EEO and Affirmative Action.",
+    "job_apply_link": "https://careers.abb/global/en/job/JR00052187/Production-Engineering-Technician-2nd-shift",
+    "id": "abb-production-engineering-technician-2nd-shift-location-pinetops"
+  },
+  {
+    "employer_name": "ABB",
+    "job_title": "R&D Engineer",
+    "job_city": "Location Hackettstown",
+    "job_state": "New Jersey",
+    "job_posted_at": "1h",
+    "job_description": "• Customer events News & media Who we are Innovation Careers Sustainability Supplying EEO and Affirmative Action.",
+    "job_apply_link": "https://careers.abb/global/en/job/JR00050920/R-D-Engineer",
+    "id": "abb-r-d-engineer-location-hackettstown"
+  },
+  {
+    "employer_name": "ABB",
+    "job_title": "Tool and Die - Machinist",
+    "job_city": "Location Ormond Beach",
+    "job_state": "Florida",
+    "job_posted_at": "1h",
+    "job_description": "• Customer events News & media Who we are Innovation Careers Sustainability Supplying EEO and Affirmative Action.",
+    "job_apply_link": "https://careers.abb/global/en/job/JR00024343/Tool-and-Die-Machinist",
+    "id": "abb-tool-and-die-machinist-location-ormond-beach"
+  },
+  {
+    "employer_name": "ABB",
+    "job_title": "R&D Engineer",
+    "job_city": "Location Bloomfield",
+    "job_state": "Connecticut",
+    "job_posted_at": "1h",
+    "job_description": "• Customer events News & media Who we are Innovation Careers Sustainability Supplying EEO and Affirmative Action Candidate Log in GlobalEnter location or LanguageClear textCzech German English (Global) SelectedEnglish (United States) Spanish (Global) Finnish French (Canada) French (Global) Italian (Global) Dutch Polish Portuguese (Global) Swedish Chinese (China) Saved jobs(0).",
+    "job_apply_link": "https://careers.abb/global/en/job/JR00051230/R-D-Engineer",
+    "id": "abb-r-d-engineer-location-bloomfield"
+  },
+  {
+    "employer_name": "ABB",
+    "job_title": "Software Developer (f/m/d) Special-Purpose Machinery / Mechanical Engineering / TwinCAT",
+    "job_city": "Location Heidelberg",
+    "job_state": "Baden-Wurttemberg",
+    "job_posted_at": "1h",
+    "job_description": "• Practical experience in the development of machine control and/or automation software using TwinCAT (ideally TwinCAT 3), for example as an Automation Software Developer (m/f/d), PLC Programmer (m/f/d), PLC Developer (m/f/d), TwinCAT Developer (m/f/d), Automation Engineer (m/f/d), Automation Technician (m/f/d), or Mechanical Engineering Software Developer (m/f/d)Qualification as a State-Certified Technician specializing in Electrical Engineering or Automation Technology, or a degree in Computer Science, Electrical Engineering, Automation Engineering, or a comparable field Customer events News & media Who we are Innovation Careers Sustainability Supplying EEO and Affirmative Action Reliability, willingness to learn, and strong teamwork skillsA background in special machinery engineering is a plus Strong knowledge of SQL and database managementExperience with networked systems and IoT technologies Fluent German language skills, both written and spoken, as well as advanced English proficiency.",
+    "job_apply_link": "https://careers.abb/global/en/job/JR00042690/Software-Developer-f-m-d-Special-Purpose-Machinery-Mechanical-Engineering-TwinCAT",
+    "id": "abb-software-developer-f-m-d-special-purpose-machinery-mechanical-engineering-twincat-location-heidelberg"
+  },
+  {
+    "employer_name": "ABB",
     "job_title": "Software Engineer (Full Stack / Electrification Service Software)",
     "job_city": "Location Xiamen",
     "job_state": "Fujian",
@@ -2088,36 +2128,6 @@
     "job_description": "• Customer events News & media Who we are Innovation Careers Sustainability Supplying EEO and Affirmative Action.",
     "job_apply_link": "https://careers.abb/global/en/job/JR00050786/Electronics-Embedded-Software-Engineer",
     "id": "abb-electronics-embedded-software-engineer-location-saint-neots"
-  },
-  {
-    "employer_name": "ABB",
-    "job_title": "Research Scientist in Operational Technology (OT) Cybersecurity (80-100%)",
-    "job_city": "Location Baden-Daettwil",
-    "job_state": "Aargau",
-    "job_posted_at": "1h",
-    "job_description": "• Customer events News & media Who we are Innovation Careers Sustainability Supplying EEO and Affirmative Action.",
-    "job_apply_link": "https://careers.abb/global/en/job/JR00047028/Research-Scientist-in-Operational-Technology-OT-Cybersecurity-80-100",
-    "id": "abb-research-scientist-in-operational-technology-ot-cybersecurity-80-100-location-baden-daettwil"
-  },
-  {
-    "employer_name": "ABB",
-    "job_title": "Working student (m/f/d) in the Development of Pole Parts",
-    "job_city": "Location Ratingen",
-    "job_state": "North Rhine-Westphalia",
-    "job_posted_at": "1h",
-    "job_description": "• Customer events News & media Who we are Innovation Careers Sustainability Supplying EEO and Affirmative Action.",
-    "job_apply_link": "https://careers.abb/global/en/job/JR00046368/Working-student-m-f-d-in-the-Development-of-Pole-Parts",
-    "id": "abb-working-student-m-f-d-in-the-development-of-pole-parts-location-ratingen"
-  },
-  {
-    "employer_name": "ABB",
-    "job_title": "Automation Engineer",
-    "job_city": "Available in one of 2 locations",
-    "job_state": "US",
-    "job_posted_at": "1h",
-    "job_description": "• Customer events News & media Who we are Innovation Careers Sustainability Supplying EEO and Affirmative Action.",
-    "job_apply_link": "https://careers.abb/global/en/job/JR00054217/Automation-Engineer",
-    "id": "abb-automation-engineer-available-in-one-of-2-locations"
   },
   {
     "employer_name": "Apple",
@@ -2561,16 +2571,6 @@
   },
   {
     "employer_name": "Arm",
-    "job_title": "Intern, Research Scientist, AI",
-    "job_city": "Seattle",
-    "job_state": "Washington",
-    "job_posted_at": "1d",
-    "job_description": "• Experienced Professionals Intern, Seattle, Washington, United States Category Software Engineering, Intern.",
-    "job_apply_link": "https://careers.arm.com/job/seattle/intern-research-scientist-ai/33099/103208989872",
-    "id": "arm-intern-research-scientist-ai-seattle"
-  },
-  {
-    "employer_name": "Arm",
     "job_title": "Design Verification Engineer - Memory Controller IP",
     "job_city": "Austin",
     "job_state": "Texas",
@@ -2711,26 +2711,6 @@
   },
   {
     "employer_name": "Amazon",
-    "job_title": "Software Development Engineer II, SDN Controller, Amazon LEO",
-    "job_city": "Redmond",
-    "job_state": "WA",
-    "job_posted_at": "3w",
-    "job_description": "software engineering job for the role Software Development Engineer II, SDN Controller, Amazon LEO",
-    "job_apply_link": "https://amazon.jobs/en-gb/search/en-gb/jobs/10603866/software-development-engineer-ii-sdn-controller-amazon-leo",
-    "id": "amazon-software-development-engineer-ii-sdn-controller-amazon-leo-redmond"
-  },
-  {
-    "employer_name": "Amazon",
-    "job_title": "Software Engineer, Worldwide Amazon Stores Finance Technology, Controllership Engineering",
-    "job_city": "Seattle",
-    "job_state": "WA",
-    "job_posted_at": "3w",
-    "job_description": "software engineering job for the role Software Engineer, Worldwide Amazon Stores Finance Technology, Controllership Engineering",
-    "job_apply_link": "https://amazon.jobs/en-gb/search/en-gb/jobs/10599940/software-engineer-worldwide-amazon-stores-finance-technology-controllership-engineering",
-    "id": "amazon-software-engineer-worldwide-amazon-stores-finance-technology-controllership-engineering-seattle"
-  },
-  {
-    "employer_name": "Amazon",
     "job_title": "Software Development Engineer, EC2 UltraServer Delivery Team",
     "job_city": "Seattle",
     "job_state": "WA",
@@ -2748,6 +2728,26 @@
     "job_description": "software engineering job for the role Software Development Engineer, Network Operations",
     "job_apply_link": "https://amazon.jobs/en-gb/search/en-gb/jobs/10607608/software-development-engineer-network-operations",
     "id": "amazon-software-development-engineer-network-operations-redmond"
+  },
+  {
+    "employer_name": "Amazon",
+    "job_title": "Software Development Engineer II, SDN Controller, Amazon LEO",
+    "job_city": "Redmond",
+    "job_state": "WA",
+    "job_posted_at": "3w",
+    "job_description": "software engineering job for the role Software Development Engineer II, SDN Controller, Amazon LEO",
+    "job_apply_link": "https://amazon.jobs/en-gb/search/en-gb/jobs/10603866/software-development-engineer-ii-sdn-controller-amazon-leo",
+    "id": "amazon-software-development-engineer-ii-sdn-controller-amazon-leo-redmond"
+  },
+  {
+    "employer_name": "Amazon",
+    "job_title": "Software Engineer, Worldwide Amazon Stores Finance Technology, Controllership Engineering",
+    "job_city": "Seattle",
+    "job_state": "WA",
+    "job_posted_at": "3w",
+    "job_description": "software engineering job for the role Software Engineer, Worldwide Amazon Stores Finance Technology, Controllership Engineering",
+    "job_apply_link": "https://amazon.jobs/en-gb/search/en-gb/jobs/10599940/software-engineer-worldwide-amazon-stores-finance-technology-controllership-engineering",
+    "id": "amazon-software-engineer-worldwide-amazon-stores-finance-technology-controllership-engineering-seattle"
   },
   {
     "employer_name": "Amazon",
