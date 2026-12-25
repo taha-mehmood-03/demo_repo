@@ -671,11 +671,21 @@
   },
   {
     "employer_name": "BAE Systems",
+    "job_title": "Mixed Reality Software Engineer, Mid",
+    "job_city": "Keyport",
+    "job_state": "WA",
+    "job_posted_at": "1w",
+    "job_description": "• Front End Software Developer, SeniorlocationsAnnapolis Junction, MDposted onPosted 30+ Days AgoR0252943 Full Stack Software Engineer, SeniorlocationsAnnapolis Junction, MDposted onPosted 20 Days AgoR0248506 AI-Assisted Tooling Software Engineer, SeniorlocationsLaurel, MDposted onPosted 2 Days AgoR0234280 Software Lead and Integration ManagerlocationsPeterson AFB, COposted onPosted 15 Days AgoR0255001 Remote Sensing Software Engineer, SeniorlocationsDayton, OHposted onPosted 12 Days AgoR0242685 Computer Vision Software Engineer, LeadlocationsDayton, OHposted onPosted 30+ Days AgoR0245705 Full Stack Software Engineer, LeadlocationsSan Antonio, TXposted onPosted 30+ Days AgoR0246298 Full Stack Software Engineer, LeadlocationsSan Antonio, TXposted onPosted 30+ Days AgoR0250623 Edge Platforms Software Engineer, LeadlocationsLorton, VAposted onPosted 15 Days AgoR0254976 Full Stack Software Engineer, SeniorlocationsDayton, OHposted onPosted 30+ Days AgoR0243290.",
+    "job_apply_link": "https://bah.wd1.myworkdayjobs.com/en-US/BAH_Jobs/job/Keyport-WA/Mixed-Reality-Software-Engineer--Mid_R0255319?q=software+engineering",
+    "id": "bae-systems-mixed-reality-software-engineer-mid-keyport"
+  },
+  {
+    "employer_name": "BAE Systems",
     "job_title": "Full Stack Development Engineer",
     "job_city": "McLean",
     "job_state": "VA",
     "job_posted_at": "1w",
-    "job_description": "• Front End Software Developer, SeniorlocationsAnnapolis Junction, MDposted onPosted 30+ Days AgoR0252943 Full Stack Software Engineer, SeniorlocationsAnnapolis Junction, MDposted onPosted 20 Days AgoR0248506 AI-Assisted Tooling Software Engineer, SeniorlocationsLaurel, MDposted onPosted 2 Days AgoR0234280 Software Lead and Integration ManagerlocationsPeterson AFB, COposted onPosted 15 Days AgoR0255001 Remote Sensing Software Engineer, SeniorlocationsDayton, OHposted onPosted 12 Days AgoR0242685 Computer Vision Software Engineer, LeadlocationsDayton, OHposted onPosted 30+ Days AgoR0245705 Full Stack Software Engineer, LeadlocationsSan Antonio, TXposted onPosted 30+ Days AgoR0246298 Full Stack Software Engineer, LeadlocationsSan Antonio, TXposted onPosted 30+ Days AgoR0250623 Edge Platforms Software Engineer, LeadlocationsLorton, VAposted onPosted 15 Days AgoR0254976 Full Stack Software Engineer, SeniorlocationsDayton, OHposted onPosted 30+ Days AgoR0243290.",
+    "job_description": "• Full Stack Mission Essential System Developerlocations2 Locationsposted onPosted 30+ Days AgoR0237863 Embedded Developer, SeniorlocationsAnnapolis Junction, MDposted onPosted 30+ Days AgoR0238550.",
     "job_apply_link": "https://bah.wd1.myworkdayjobs.com/en-US/BAH_Jobs/job/McLean-VA/Full-Stack-Development-Engineer_R0252546?q=software+engineering",
     "id": "bae-systems-full-stack-development-engineer-mclean"
   },
@@ -685,7 +695,7 @@
     "job_city": "Warner Robins",
     "job_state": "GA",
     "job_posted_at": "3w",
-    "job_description": "• Full Stack Mission Essential System Developerlocations2 Locationsposted onPosted 30+ Days AgoR0237863 Embedded Developer, SeniorlocationsAnnapolis Junction, MDposted onPosted 30+ Days AgoR0238550 Full Stack Developer, SeniorlocationsAurora, COposted onPosted 30+ Days AgoR0250629.",
+    "job_description": "• Full Stack Mission Essential System Developerlocations2 Locationsposted onPosted 30+ Days AgoR0237863 Embedded Developer, SeniorlocationsAnnapolis Junction, MDposted onPosted 30+ Days AgoR0238550.",
     "job_apply_link": "https://bah.wd1.myworkdayjobs.com/en-US/BAH_Jobs/job/Warner-Robins-GA/API-and-Integration-Engineer_R0254006?q=software+engineering",
     "id": "bae-systems-api-and-integration-engineer-warner-robins"
   },
@@ -695,7 +705,7 @@
     "job_city": "3 Locations",
     "job_state": "US",
     "job_posted_at": "4w",
-    "job_description": "• Full Stack Mission Essential System Developerlocations2 Locationsposted onPosted 30+ Days AgoR0237863 Embedded Developer, SeniorlocationsAnnapolis Junction, MDposted onPosted 30+ Days AgoR0238550 Full Stack Developer, SeniorlocationsAurora, COposted onPosted 30+ Days AgoR0250629.",
+    "job_description": "• Full Stack Mission Essential System Developerlocations2 Locationsposted onPosted 30+ Days AgoR0237863 Embedded Developer, SeniorlocationsAnnapolis Junction, MDposted onPosted 30+ Days AgoR0238550.",
     "job_apply_link": "https://bah.wd1.myworkdayjobs.com/en-US/BAH_Jobs/job/Beavercreek-OH/Digital-Twin-Simulation-Engineer_R0254276?q=software+engineering",
     "id": "bae-systems-digital-twin-simulation-engineer-3-locations"
   },
@@ -705,7 +715,7 @@
     "job_city": "McLean",
     "job_state": "VA",
     "job_posted_at": "2w",
-    "job_description": "• Full Stack Mission Essential System Developerlocations2 Locationsposted onPosted 30+ Days AgoR0237863 Embedded Developer, SeniorlocationsAnnapolis Junction, MDposted onPosted 30+ Days AgoR0238550 Full Stack Developer, SeniorlocationsAurora, COposted onPosted 30+ Days AgoR0250629.",
+    "job_description": "• Full Stack Mission Essential System Developerlocations2 Locationsposted onPosted 30+ Days AgoR0237863 Embedded Developer, SeniorlocationsAnnapolis Junction, MDposted onPosted 30+ Days AgoR0238550.",
     "job_apply_link": "https://bah.wd1.myworkdayjobs.com/en-US/BAH_Jobs/job/McLean-VA/CMDB-and-Attack-Surface-Management-Support-ServiceNow-Developer_R0241487?q=software+engineering",
     "id": "bae-systems-cmdb-and-attack-surface-management-support-servicenow-developer-mclean"
   },
@@ -715,7 +725,7 @@
     "job_city": "Annapolis Junction",
     "job_state": "MD",
     "job_posted_at": "3w",
-    "job_description": "• Full Stack Mission Essential System Developerlocations2 Locationsposted onPosted 30+ Days AgoR0237863 Embedded Developer, SeniorlocationsAnnapolis Junction, MDposted onPosted 30+ Days AgoR0238550 Full Stack Developer, SeniorlocationsAurora, COposted onPosted 30+ Days AgoR0250629.",
+    "job_description": "• Full Stack Mission Essential System Developerlocations2 Locationsposted onPosted 30+ Days AgoR0237863 Embedded Developer, SeniorlocationsAnnapolis Junction, MDposted onPosted 30+ Days AgoR0238550.",
     "job_apply_link": "https://bah.wd1.myworkdayjobs.com/en-US/BAH_Jobs/job/Annapolis-Junction-MD/Embedded-Developer_R0243402?q=software+engineering",
     "id": "bae-systems-embedded-developer-annapolis-junction"
   },
@@ -725,7 +735,7 @@
     "job_city": "Charlottesville",
     "job_state": "VA",
     "job_posted_at": "2w",
-    "job_description": "• Full Stack Mission Essential System Developerlocations2 Locationsposted onPosted 30+ Days AgoR0237863 Embedded Developer, SeniorlocationsAnnapolis Junction, MDposted onPosted 30+ Days AgoR0238550 Full Stack Developer, SeniorlocationsAurora, COposted onPosted 30+ Days AgoR0250629.",
+    "job_description": "• Full Stack Mission Essential System Developerlocations2 Locationsposted onPosted 30+ Days AgoR0237863 Embedded Developer, SeniorlocationsAnnapolis Junction, MDposted onPosted 30+ Days AgoR0238550.",
     "job_apply_link": "https://bah.wd1.myworkdayjobs.com/en-US/BAH_Jobs/job/Charlottesville-VA/Full-Stack-Developer_R0248290?q=software+engineering",
     "id": "bae-systems-full-stack-developer-charlottesville"
   },
@@ -735,7 +745,7 @@
     "job_city": "2 Locations",
     "job_state": "US",
     "job_posted_at": "1w",
-    "job_description": "• Full Stack Mission Essential System Developerlocations2 Locationsposted onPosted 30+ Days AgoR0237863 Embedded Developer, SeniorlocationsAnnapolis Junction, MDposted onPosted 30+ Days AgoR0238550 Full Stack Developer, SeniorlocationsAurora, COposted onPosted 30+ Days AgoR0250629.",
+    "job_description": "• Full Stack Mission Essential System Developerlocations2 Locationsposted onPosted 30+ Days AgoR0237863 Embedded Developer, SeniorlocationsAnnapolis Junction, MDposted onPosted 30+ Days AgoR0238550.",
     "job_apply_link": "https://bah.wd1.myworkdayjobs.com/en-US/BAH_Jobs/job/Fort-Belvoir-VA/Cloud-Developer--Mid_R0249602?q=software+engineering",
     "id": "bae-systems-cloud-developer-mid-2-locations"
   },
@@ -745,7 +755,7 @@
     "job_city": "2 Locations",
     "job_state": "US",
     "job_posted_at": "3d",
-    "job_description": "• Full Stack Mission Essential System Developerlocations2 Locationsposted onPosted 30+ Days AgoR0237863 Embedded Developer, SeniorlocationsAnnapolis Junction, MDposted onPosted 30+ Days AgoR0238550 Full Stack Developer, SeniorlocationsAurora, COposted onPosted 30+ Days AgoR0250629.",
+    "job_description": "• Full Stack Mission Essential System Developerlocations2 Locationsposted onPosted 30+ Days AgoR0237863 Embedded Developer, SeniorlocationsAnnapolis Junction, MDposted onPosted 30+ Days AgoR0238550.",
     "job_apply_link": "https://bah.wd1.myworkdayjobs.com/en-US/BAH_Jobs/job/McLean-VA/SIGINT-Tools-Full-Stack-Developer_R0250433?q=software+engineering",
     "id": "bae-systems-sigint-tools-full-stack-developer-2-locations"
   },
@@ -755,7 +765,7 @@
     "job_city": "Picatinny",
     "job_state": "NJ",
     "job_posted_at": "1w",
-    "job_description": "• University - Full-Stack DeveloperlocationsHuntsville, ALposted onPosted 30+ Days AgoR0253758 Multi-Cloud Developer, Seniorlocations2 Locationsposted onPosted 23 Days AgoR0254531 Application Developer, Seniorlocations2 Locationsposted onPosted 8 Days AgoR0255502 Full Stack Developer, SeniorlocationsKeyport, WAposted onPosted 9 Days AgoR0255315 Python Developer, MidlocationsIndian Head, MDposted onPosted 30+ Days AgoR0253348 Data Automation LeadlocationsWashington, DCposted onPosted TodayR0255950.",
+    "job_description": "• University - Full-Stack DeveloperlocationsHuntsville, ALposted onPosted 30+ Days AgoR0253758 Multi-Cloud Developer, Seniorlocations2 Locationsposted onPosted 23 Days AgoR0254531 Full Stack Developer, SeniorlocationsAurora, COposted onPosted 30+ Days AgoR0250629 Application Developer, Seniorlocations2 Locationsposted onPosted 8 Days AgoR0255502 Full Stack Developer, SeniorlocationsKeyport, WAposted onPosted 9 Days AgoR0255315 Python Developer, MidlocationsIndian Head, MDposted onPosted 30+ Days AgoR0253348.",
     "job_apply_link": "https://bah.wd1.myworkdayjobs.com/en-US/BAH_Jobs/job/Picatinny-NJ/Android-Tactical-Assault-Kit-Engineer_R0253033?q=software+engineering",
     "id": "bae-systems-android-tactical-assault-kit-engineer-picatinny"
   },
@@ -765,7 +775,7 @@
     "job_city": "McLean",
     "job_state": "VA",
     "job_posted_at": "2d",
-    "job_description": "• University - Full-Stack DeveloperlocationsHuntsville, ALposted onPosted 30+ Days AgoR0253758 Multi-Cloud Developer, Seniorlocations2 Locationsposted onPosted 23 Days AgoR0254531 Application Developer, Seniorlocations2 Locationsposted onPosted 8 Days AgoR0255502 Full Stack Developer, SeniorlocationsKeyport, WAposted onPosted 9 Days AgoR0255315 Python Developer, MidlocationsIndian Head, MDposted onPosted 30+ Days AgoR0253348 Data Automation LeadlocationsWashington, DCposted onPosted TodayR0255950.",
+    "job_description": "• University - Full-Stack DeveloperlocationsHuntsville, ALposted onPosted 30+ Days AgoR0253758 Multi-Cloud Developer, Seniorlocations2 Locationsposted onPosted 23 Days AgoR0254531 Full Stack Developer, SeniorlocationsAurora, COposted onPosted 30+ Days AgoR0250629 Application Developer, Seniorlocations2 Locationsposted onPosted 8 Days AgoR0255502 Full Stack Developer, SeniorlocationsKeyport, WAposted onPosted 9 Days AgoR0255315 Python Developer, MidlocationsIndian Head, MDposted onPosted 30+ Days AgoR0253348.",
     "job_apply_link": "https://bah.wd1.myworkdayjobs.com/en-US/BAH_Jobs/job/McLean-VA/AI-Full-Stack-Developer--Mid_R0252856?q=software+engineering",
     "id": "bae-systems-ai-full-stack-developer-mid-mclean"
   },
@@ -775,7 +785,7 @@
     "job_city": "Camp Pendleton",
     "job_state": "CA",
     "job_posted_at": "2w",
-    "job_description": "• University - Full-Stack DeveloperlocationsHuntsville, ALposted onPosted 30+ Days AgoR0253758 Multi-Cloud Developer, Seniorlocations2 Locationsposted onPosted 23 Days AgoR0254531 Application Developer, Seniorlocations2 Locationsposted onPosted 8 Days AgoR0255502 Full Stack Developer, SeniorlocationsKeyport, WAposted onPosted 9 Days AgoR0255315 Python Developer, MidlocationsIndian Head, MDposted onPosted 30+ Days AgoR0253348 Data Automation LeadlocationsWashington, DCposted onPosted TodayR0255950.",
+    "job_description": "• University - Full-Stack DeveloperlocationsHuntsville, ALposted onPosted 30+ Days AgoR0253758 Multi-Cloud Developer, Seniorlocations2 Locationsposted onPosted 23 Days AgoR0254531 Full Stack Developer, SeniorlocationsAurora, COposted onPosted 30+ Days AgoR0250629 Application Developer, Seniorlocations2 Locationsposted onPosted 8 Days AgoR0255502 Full Stack Developer, SeniorlocationsKeyport, WAposted onPosted 9 Days AgoR0255315 Python Developer, MidlocationsIndian Head, MDposted onPosted 30+ Days AgoR0253348.",
     "job_apply_link": "https://bah.wd1.myworkdayjobs.com/en-US/BAH_Jobs/job/Camp-Pendleton-CA/Programmer_R0253334?q=software+engineering",
     "id": "bae-systems-programmer-camp-pendleton"
   },
@@ -785,7 +795,7 @@
     "job_city": "King George",
     "job_state": "VA",
     "job_posted_at": "4w",
-    "job_description": "• University - Full-Stack DeveloperlocationsHuntsville, ALposted onPosted 30+ Days AgoR0253758 Multi-Cloud Developer, Seniorlocations2 Locationsposted onPosted 23 Days AgoR0254531 Application Developer, Seniorlocations2 Locationsposted onPosted 8 Days AgoR0255502 Full Stack Developer, SeniorlocationsKeyport, WAposted onPosted 9 Days AgoR0255315 Python Developer, MidlocationsIndian Head, MDposted onPosted 30+ Days AgoR0253348 Data Automation LeadlocationsWashington, DCposted onPosted TodayR0255950.",
+    "job_description": "• University - Full-Stack DeveloperlocationsHuntsville, ALposted onPosted 30+ Days AgoR0253758 Multi-Cloud Developer, Seniorlocations2 Locationsposted onPosted 23 Days AgoR0254531 Full Stack Developer, SeniorlocationsAurora, COposted onPosted 30+ Days AgoR0250629 Application Developer, Seniorlocations2 Locationsposted onPosted 8 Days AgoR0255502 Full Stack Developer, SeniorlocationsKeyport, WAposted onPosted 9 Days AgoR0255315 Python Developer, MidlocationsIndian Head, MDposted onPosted 30+ Days AgoR0253348.",
     "job_apply_link": "https://bah.wd1.myworkdayjobs.com/en-US/BAH_Jobs/job/King-George-VA/Python-and-GUI-Developer_R0254296?q=software+engineering",
     "id": "bae-systems-python-and-gui-developer-king-george"
   },
@@ -795,7 +805,7 @@
     "job_city": "Keyport",
     "job_state": "WA",
     "job_posted_at": "1w",
-    "job_description": "• University - Full-Stack DeveloperlocationsHuntsville, ALposted onPosted 30+ Days AgoR0253758 Multi-Cloud Developer, Seniorlocations2 Locationsposted onPosted 23 Days AgoR0254531 Application Developer, Seniorlocations2 Locationsposted onPosted 8 Days AgoR0255502 Full Stack Developer, SeniorlocationsKeyport, WAposted onPosted 9 Days AgoR0255315 Python Developer, MidlocationsIndian Head, MDposted onPosted 30+ Days AgoR0253348 Data Automation LeadlocationsWashington, DCposted onPosted TodayR0255950.",
+    "job_description": "• University - Full-Stack DeveloperlocationsHuntsville, ALposted onPosted 30+ Days AgoR0253758 Multi-Cloud Developer, Seniorlocations2 Locationsposted onPosted 23 Days AgoR0254531 Full Stack Developer, SeniorlocationsAurora, COposted onPosted 30+ Days AgoR0250629 Application Developer, Seniorlocations2 Locationsposted onPosted 8 Days AgoR0255502 Full Stack Developer, SeniorlocationsKeyport, WAposted onPosted 9 Days AgoR0255315 Python Developer, MidlocationsIndian Head, MDposted onPosted 30+ Days AgoR0253348.",
     "job_apply_link": "https://bah.wd1.myworkdayjobs.com/en-US/BAH_Jobs/job/Keyport-WA/Application-Developer--Mid_R0255317?q=software+engineering",
     "id": "bae-systems-application-developer-mid-keyport"
   },
@@ -805,7 +815,7 @@
     "job_city": "Keyport",
     "job_state": "WA",
     "job_posted_at": "1w",
-    "job_description": "• University - Full-Stack DeveloperlocationsHuntsville, ALposted onPosted 30+ Days AgoR0253758 Multi-Cloud Developer, Seniorlocations2 Locationsposted onPosted 23 Days AgoR0254531 Application Developer, Seniorlocations2 Locationsposted onPosted 8 Days AgoR0255502 Full Stack Developer, SeniorlocationsKeyport, WAposted onPosted 9 Days AgoR0255315 Python Developer, MidlocationsIndian Head, MDposted onPosted 30+ Days AgoR0253348 Data Automation LeadlocationsWashington, DCposted onPosted TodayR0255950.",
+    "job_description": "• University - Full-Stack DeveloperlocationsHuntsville, ALposted onPosted 30+ Days AgoR0253758 Multi-Cloud Developer, Seniorlocations2 Locationsposted onPosted 23 Days AgoR0254531 Full Stack Developer, SeniorlocationsAurora, COposted onPosted 30+ Days AgoR0250629 Application Developer, Seniorlocations2 Locationsposted onPosted 8 Days AgoR0255502 Full Stack Developer, SeniorlocationsKeyport, WAposted onPosted 9 Days AgoR0255315 Python Developer, MidlocationsIndian Head, MDposted onPosted 30+ Days AgoR0253348.",
     "job_apply_link": "https://bah.wd1.myworkdayjobs.com/en-US/BAH_Jobs/job/Keyport-WA/Full-Stack-Developer--Mid_R0255316?q=software+engineering",
     "id": "bae-systems-full-stack-developer-mid-keyport"
   },
@@ -815,7 +825,7 @@
     "job_city": "McLean",
     "job_state": "VA",
     "job_posted_at": "1w",
-    "job_description": "• University - Full-Stack DeveloperlocationsHuntsville, ALposted onPosted 30+ Days AgoR0253758 Multi-Cloud Developer, Seniorlocations2 Locationsposted onPosted 23 Days AgoR0254531 Application Developer, Seniorlocations2 Locationsposted onPosted 8 Days AgoR0255502 Full Stack Developer, SeniorlocationsKeyport, WAposted onPosted 9 Days AgoR0255315 Python Developer, MidlocationsIndian Head, MDposted onPosted 30+ Days AgoR0253348 Data Automation LeadlocationsWashington, DCposted onPosted TodayR0255950.",
+    "job_description": "• University - Full-Stack DeveloperlocationsHuntsville, ALposted onPosted 30+ Days AgoR0253758 Multi-Cloud Developer, Seniorlocations2 Locationsposted onPosted 23 Days AgoR0254531 Full Stack Developer, SeniorlocationsAurora, COposted onPosted 30+ Days AgoR0250629 Application Developer, Seniorlocations2 Locationsposted onPosted 8 Days AgoR0255502 Full Stack Developer, SeniorlocationsKeyport, WAposted onPosted 9 Days AgoR0255315 Python Developer, MidlocationsIndian Head, MDposted onPosted 30+ Days AgoR0253348.",
     "job_apply_link": "https://bah.wd1.myworkdayjobs.com/en-US/BAH_Jobs/job/McLean-VA/Full-Stack-Developer_R0255367?q=software+engineering",
     "id": "bae-systems-full-stack-developer-mclean"
   },
@@ -825,19 +835,9 @@
     "job_city": "Laurel",
     "job_state": "MD",
     "job_posted_at": "1w",
-    "job_description": "• University - Full-Stack DeveloperlocationsHuntsville, ALposted onPosted 30+ Days AgoR0253758 Multi-Cloud Developer, Seniorlocations2 Locationsposted onPosted 23 Days AgoR0254531 Application Developer, Seniorlocations2 Locationsposted onPosted 8 Days AgoR0255502 Full Stack Developer, SeniorlocationsKeyport, WAposted onPosted 9 Days AgoR0255315 Python Developer, MidlocationsIndian Head, MDposted onPosted 30+ Days AgoR0253348 Data Automation LeadlocationsWashington, DCposted onPosted TodayR0255950.",
+    "job_description": "• University - Full-Stack DeveloperlocationsHuntsville, ALposted onPosted 30+ Days AgoR0253758 Multi-Cloud Developer, Seniorlocations2 Locationsposted onPosted 23 Days AgoR0254531 Full Stack Developer, SeniorlocationsAurora, COposted onPosted 30+ Days AgoR0250629 Application Developer, Seniorlocations2 Locationsposted onPosted 8 Days AgoR0255502 Full Stack Developer, SeniorlocationsKeyport, WAposted onPosted 9 Days AgoR0255315 Python Developer, MidlocationsIndian Head, MDposted onPosted 30+ Days AgoR0253348.",
     "job_apply_link": "https://bah.wd1.myworkdayjobs.com/en-US/BAH_Jobs/job/Laurel-MD/Application-Developer_R0255452?q=software+engineering",
     "id": "bae-systems-application-developer-laurel"
-  },
-  {
-    "employer_name": "BAE Systems",
-    "job_title": "Mixed Reality Software Engineer, Mid",
-    "job_city": "Keyport",
-    "job_state": "WA",
-    "job_posted_at": "1w",
-    "job_description": "• Knowledge Managerlocations2 Locationsposted onPosted 15 Days AgoR0254182 Quantum Scientist and Error Correction Specialistlocations2 Locationsposted onPosted 30+ Days AgoR0251482 Software Reverse Engineer, LeadlocationsCharlottesville, VAposted onPosted 21 Days AgoR0254675.",
-    "job_apply_link": "https://bah.wd1.myworkdayjobs.com/en-US/BAH_Jobs/job/Keyport-WA/Mixed-Reality-Software-Engineer--Mid_R0255319?q=software+engineering",
-    "id": "bae-systems-mixed-reality-software-engineer-mid-keyport"
   },
   {
     "employer_name": "BAE Systems",
@@ -845,7 +845,7 @@
     "job_city": "El Segundo",
     "job_state": "CA",
     "job_posted_at": "3w",
-    "job_description": "• Knowledge Managerlocations2 Locationsposted onPosted 15 Days AgoR0254182 Quantum Scientist and Error Correction Specialistlocations2 Locationsposted onPosted 30+ Days AgoR0251482 Software Reverse Engineer, LeadlocationsCharlottesville, VAposted onPosted 21 Days AgoR0254675.",
+    "job_description": "• Knowledge Managerlocations2 Locationsposted onPosted 15 Days AgoR0254182 Quantum Scientist and Error Correction Specialistlocations2 Locationsposted onPosted 30+ Days AgoR0251482 Software Reverse Engineer, LeadlocationsCharlottesville, VAposted onPosted 21 Days AgoR0254675 Data Automation LeadlocationsWashington, DCposted onPosted TodayR0255950.",
     "job_apply_link": "https://bah.wd1.myworkdayjobs.com/en-US/BAH_Jobs/job/El-Segundo-CA/Software-Systems-Engineer_R0246592?q=software+engineering",
     "id": "bae-systems-software-systems-engineer-el-segundo"
   },
@@ -855,7 +855,7 @@
     "job_city": "Charlottesville",
     "job_state": "VA",
     "job_posted_at": "1w",
-    "job_description": "• Knowledge Managerlocations2 Locationsposted onPosted 15 Days AgoR0254182 Quantum Scientist and Error Correction Specialistlocations2 Locationsposted onPosted 30+ Days AgoR0251482 Software Reverse Engineer, LeadlocationsCharlottesville, VAposted onPosted 21 Days AgoR0254675.",
+    "job_description": "• Knowledge Managerlocations2 Locationsposted onPosted 15 Days AgoR0254182 Quantum Scientist and Error Correction Specialistlocations2 Locationsposted onPosted 30+ Days AgoR0251482 Software Reverse Engineer, LeadlocationsCharlottesville, VAposted onPosted 21 Days AgoR0254675 Data Automation LeadlocationsWashington, DCposted onPosted TodayR0255950.",
     "job_apply_link": "https://bah.wd1.myworkdayjobs.com/en-US/BAH_Jobs/job/Charlottesville-VA/Software-Reverse-Engineer_R0250146?q=software+engineering",
     "id": "bae-systems-software-reverse-engineer-charlottesville"
   },
@@ -865,7 +865,7 @@
     "job_city": "Chantilly",
     "job_state": "VA",
     "job_posted_at": "3w",
-    "job_description": "• Knowledge Managerlocations2 Locationsposted onPosted 15 Days AgoR0254182 Quantum Scientist and Error Correction Specialistlocations2 Locationsposted onPosted 30+ Days AgoR0251482 Software Reverse Engineer, LeadlocationsCharlottesville, VAposted onPosted 21 Days AgoR0254675.",
+    "job_description": "• Knowledge Managerlocations2 Locationsposted onPosted 15 Days AgoR0254182 Quantum Scientist and Error Correction Specialistlocations2 Locationsposted onPosted 30+ Days AgoR0251482 Software Reverse Engineer, LeadlocationsCharlottesville, VAposted onPosted 21 Days AgoR0254675 Data Automation LeadlocationsWashington, DCposted onPosted TodayR0255950.",
     "job_apply_link": "https://bah.wd1.myworkdayjobs.com/en-US/BAH_Jobs/job/Chantilly-VA/Software-DevOps-Engineer_R0250321?q=software+engineering",
     "id": "bae-systems-software-devops-engineer-chantilly"
   },
@@ -875,7 +875,7 @@
     "job_city": "El Segundo",
     "job_state": "CA",
     "job_posted_at": "3w",
-    "job_description": "• Knowledge Managerlocations2 Locationsposted onPosted 15 Days AgoR0254182 Quantum Scientist and Error Correction Specialistlocations2 Locationsposted onPosted 30+ Days AgoR0251482 Software Reverse Engineer, LeadlocationsCharlottesville, VAposted onPosted 21 Days AgoR0254675.",
+    "job_description": "• Knowledge Managerlocations2 Locationsposted onPosted 15 Days AgoR0254182 Quantum Scientist and Error Correction Specialistlocations2 Locationsposted onPosted 30+ Days AgoR0251482 Software Reverse Engineer, LeadlocationsCharlottesville, VAposted onPosted 21 Days AgoR0254675 Data Automation LeadlocationsWashington, DCposted onPosted TodayR0255950.",
     "job_apply_link": "https://bah.wd1.myworkdayjobs.com/en-US/BAH_Jobs/job/El-Segundo-CA/Software-Security-Engineer_R0254653?q=software+engineering",
     "id": "bae-systems-software-security-engineer-el-segundo"
   },
@@ -885,7 +885,7 @@
     "job_city": "Honolulu",
     "job_state": "HI",
     "job_posted_at": "1d",
-    "job_description": "• Knowledge Managerlocations2 Locationsposted onPosted 15 Days AgoR0254182 Quantum Scientist and Error Correction Specialistlocations2 Locationsposted onPosted 30+ Days AgoR0251482 Software Reverse Engineer, LeadlocationsCharlottesville, VAposted onPosted 21 Days AgoR0254675.",
+    "job_description": "• Knowledge Managerlocations2 Locationsposted onPosted 15 Days AgoR0254182 Quantum Scientist and Error Correction Specialistlocations2 Locationsposted onPosted 30+ Days AgoR0251482 Software Reverse Engineer, LeadlocationsCharlottesville, VAposted onPosted 21 Days AgoR0254675 Data Automation LeadlocationsWashington, DCposted onPosted TodayR0255950.",
     "job_apply_link": "https://bah.wd1.myworkdayjobs.com/en-US/BAH_Jobs/job/Honolulu-HI/Software-Data-Engineer_R0255664?q=software+engineering",
     "id": "bae-systems-software-data-engineer-honolulu"
   },
@@ -895,7 +895,7 @@
     "job_city": "Lorton",
     "job_state": "VA",
     "job_posted_at": "1w",
-    "job_description": "• Knowledge Managerlocations2 Locationsposted onPosted 15 Days AgoR0254182 Quantum Scientist and Error Correction Specialistlocations2 Locationsposted onPosted 30+ Days AgoR0251482 Software Reverse Engineer, LeadlocationsCharlottesville, VAposted onPosted 21 Days AgoR0254675.",
+    "job_description": "• Knowledge Managerlocations2 Locationsposted onPosted 15 Days AgoR0254182 Quantum Scientist and Error Correction Specialistlocations2 Locationsposted onPosted 30+ Days AgoR0251482 Software Reverse Engineer, LeadlocationsCharlottesville, VAposted onPosted 21 Days AgoR0254675 Data Automation LeadlocationsWashington, DCposted onPosted TodayR0255950.",
     "job_apply_link": "https://bah.wd1.myworkdayjobs.com/en-US/BAH_Jobs/job/Lorton-VA/UAS-Ground-Control-Systems-Software-Engineer_R0255426?q=software+engineering",
     "id": "bae-systems-uas-ground-control-systems-software-engineer-lorton"
   },
@@ -905,7 +905,7 @@
     "job_city": "Hampton",
     "job_state": "VA",
     "job_posted_at": "3w",
-    "job_description": "• Knowledge Managerlocations2 Locationsposted onPosted 15 Days AgoR0254182 Quantum Scientist and Error Correction Specialistlocations2 Locationsposted onPosted 30+ Days AgoR0251482 Software Reverse Engineer, LeadlocationsCharlottesville, VAposted onPosted 21 Days AgoR0254675.",
+    "job_description": "• Knowledge Managerlocations2 Locationsposted onPosted 15 Days AgoR0254182 Quantum Scientist and Error Correction Specialistlocations2 Locationsposted onPosted 30+ Days AgoR0251482 Software Reverse Engineer, LeadlocationsCharlottesville, VAposted onPosted 21 Days AgoR0254675 Data Automation LeadlocationsWashington, DCposted onPosted TodayR0255950.",
     "job_apply_link": "https://bah.wd1.myworkdayjobs.com/en-US/BAH_Jobs/job/Hampton-VA/Power-Platform-Developer_R0252572?q=software+engineering",
     "id": "bae-systems-power-platform-developer-hampton"
   },
@@ -932,16 +932,6 @@
   {
     "employer_name": "BAE Systems",
     "job_title": "Software Developer",
-    "job_city": "Dahlgren",
-    "job_state": "VA",
-    "job_posted_at": "3w",
-    "job_description": "• Software and Systems Engineer, SeniorlocationsChantilly, VAposted onPosted 30+ Days AgoR0251910 Application Developer, SeniorlocationsWashington, DCposted onPosted 8 Days AgoR0254452 Application Developer, SeniorlocationsWashington, DCposted onPosted 8 Days AgoR0254453 Product Security Senior Managerlocations8 Locationsposted onPosted 3 Days AgoR0249865 Software Developer, SeniorlocationsHerndon, VAposted onPosted 30+ Days AgoR0243767 Software Developer, SeniorlocationsHerndon, VAposted onPosted 30+ Days AgoR0245084 Software Architect, LeadlocationsDayton, OHposted onPosted 30+ Days AgoR0246897.",
-    "job_apply_link": "https://bah.wd1.myworkdayjobs.com/en-US/BAH_Jobs/job/Dahlgren-VA/Software-Developer_R0254360-1?q=software+engineering",
-    "id": "bae-systems-software-developer-dahlgren"
-  },
-  {
-    "employer_name": "BAE Systems",
-    "job_title": "Software Developer",
     "job_city": "2 Locations",
     "job_state": "US",
     "job_posted_at": "2w",
@@ -958,6 +948,16 @@
     "job_description": "• Software and Systems Engineer, SeniorlocationsChantilly, VAposted onPosted 30+ Days AgoR0251910 Application Developer, SeniorlocationsWashington, DCposted onPosted 8 Days AgoR0254452 Application Developer, SeniorlocationsWashington, DCposted onPosted 8 Days AgoR0254453 Product Security Senior Managerlocations8 Locationsposted onPosted 3 Days AgoR0249865 Software Developer, SeniorlocationsHerndon, VAposted onPosted 30+ Days AgoR0243767 Software Developer, SeniorlocationsHerndon, VAposted onPosted 30+ Days AgoR0245084 Software Architect, LeadlocationsDayton, OHposted onPosted 30+ Days AgoR0246897.",
     "job_apply_link": "https://bah.wd1.myworkdayjobs.com/en-US/BAH_Jobs/job/Huntsville-AL/Software-Developer_R0250389?q=software+engineering",
     "id": "bae-systems-software-developer-huntsville"
+  },
+  {
+    "employer_name": "BAE Systems",
+    "job_title": "Software Developer",
+    "job_city": "Dahlgren",
+    "job_state": "VA",
+    "job_posted_at": "3w",
+    "job_description": "• Software and Systems Engineer, SeniorlocationsChantilly, VAposted onPosted 30+ Days AgoR0251910 Application Developer, SeniorlocationsWashington, DCposted onPosted 8 Days AgoR0254452 Application Developer, SeniorlocationsWashington, DCposted onPosted 8 Days AgoR0254453 Product Security Senior Managerlocations8 Locationsposted onPosted 3 Days AgoR0249865 Software Developer, SeniorlocationsHerndon, VAposted onPosted 30+ Days AgoR0243767 Software Developer, SeniorlocationsHerndon, VAposted onPosted 30+ Days AgoR0245084 Software Architect, LeadlocationsDayton, OHposted onPosted 30+ Days AgoR0246897.",
+    "job_apply_link": "https://bah.wd1.myworkdayjobs.com/en-US/BAH_Jobs/job/Dahlgren-VA/Software-Developer_R0254360-1?q=software+engineering",
+    "id": "bae-systems-software-developer-dahlgren"
   },
   {
     "employer_name": "BAE Systems",
@@ -1280,54 +1280,214 @@
     "id": "broadcom-maintenance-technician-usa-pennsylvania-breinigsville-9999-hamilton-blvd"
   },
   {
-    "employer_name": "ABB",
-    "job_title": "R&D Engineer",
-    "job_city": "Location Richmond",
-    "job_state": "Virginia",
-    "job_posted_at": "1h",
-    "job_description": "• Customer events News & media Who we are Innovation Careers Sustainability Supplying EEO and Affirmative Action.",
-    "job_apply_link": "https://careers.abb/global/en/job/JR00033927/R-D-Engineer",
-    "id": "abb-r-d-engineer-location-richmond"
+    "employer_name": "Intel",
+    "job_title": "Post-silicon Validation and Debug Engineer",
+    "job_city": "US",
+    "job_state": "Oregon",
+    "job_posted_at": "1d",
+    "job_description": "• Mask Yield Development Engineerlocations2 Locationsposted onPosted 30+ Days AgoJR0289216Yield Development EngineerlocationsUS, Arizona, Phoenixposted onPosted 13 Days AgoJR02898633DIC Defect Metrology Yield Analysis Systems (YAS) EngineerlocationsUS, Oregon, Hillsboroposted onPosted 10 Days AgoJR0289571Nanoprobing EngineerlocationsUS, Oregon, Hillsboroposted onPosted 8 Days AgoJR0290030AI Frameworks Engineerlocations2 Locationsposted onPosted 6 Days AgoJR0289178Design Verification EngineerlocationsUS, California, Santa Claraposted onPosted 30+ Days AgoJR0286860Ethernet System Integration EngineerlocationsUS, Oregon, Hillsboroposted onPosted 30+ Days AgoJR0287496Systems and Solutions Engineerlocations2 Locationsposted onPosted 30+ Days AgoJR0285495Senior Design Verification Engineer - Neuromorphic Computinglocations5 Locationsposted onPosted 6 Days AgoJR0286776Design Verification Engineerlocations2 Locationsposted onPosted 21 Days AgoJR0288494Senior Design Verification EngineerlocationsUS, California, Santa Claraposted onPosted 30+ Days AgoJR0284688Neuromorphic Front-End Silicon Leadlocations5 Locationsposted onPosted 30+ Days AgoJR0286773Pre-si Power and Performance System Validation Engineerlocations3 Locationsposted onPosted 30+ Days AgoJR0288345Design Verification EngineerlocationsUS, California, Santa Claraposted onPosted 30+ Days AgoJR0288929Design Verification EngineerlocationsUS, California, Santa Claraposted onPosted 16 Days AgoJR0288930CDS and Network Security Engineerlocations2 Locationsposted onPosted 10 Days AgoJR0289994Program Manager - Government Information Securitylocations5 Locationsposted onPosted 6 Days AgoJR0289993Quantum Qubit Design Engineerlocations8 Locationsposted onPosted 30+ Days AgoJR0287330Post-silicon Validation and Debug EngineerlocationsUS, Oregon, Hillsboroposted onPosted TodayJR0290331Quantum Computing Measurement EngineerlocationsUS, Oregon, Hillsboroposted onPosted 30+ Days AgoJR0284192.",
+    "job_apply_link": "https://intel.wd1.myworkdayjobs.com/en-US/External/job/US-Oregon-Hillsboro/Post-silicon-Validation-and-Debug-Engineer_JR0290331?q=software+engineering&locations=1e4a4eb3adf101b8aec18a77bf810dd0&locations=1e4a4eb3adf1018c4bf78f77bf8112d0&locations=1e4a4eb3adf10118b1dfe877bf8162d0&locations=da6b8032b879100204a63a809f6c0000&locations=1e4a4eb3adf10146fd5c5276bf81eece&locations=1e4a4eb3adf1011246675c76bf81f8ce&locations=0741efd9f02e01994a3c9ca2ae078199&locations=1e4a4eb3adf1016541777876bf8111cf&locations=1e4a4eb3adf101fa2a777d76bf8116cf&locations=1e4a4eb3adf10174f0548376bf811bcf",
+    "id": "intel-post-silicon-validation-and-debug-engineer-us"
   },
   {
     "employer_name": "ABB",
-    "job_title": "R&D Engineer II -- Electromechanical Design",
-    "job_city": "Location Richmond",
-    "job_state": "Virginia",
+    "job_title": "Gas Insulated Switchgear Commissioning Engineer",
+    "job_city": "Available in one of 52 locations",
+    "job_state": "US",
     "job_posted_at": "1h",
     "job_description": "• Customer events News & media Who we are Innovation Careers Sustainability Supplying EEO and Affirmative Action.",
-    "job_apply_link": "https://careers.abb/global/en/job/JR00049012/R-D-Engineer-II-Electromechanical-Design",
-    "id": "abb-r-d-engineer-ii-electromechanical-design-location-richmond"
+    "job_apply_link": "https://careers.abb/global/en/job/JR00049613/Gas-Insulated-Switchgear-Commissioning-Engineer",
+    "id": "abb-gas-insulated-switchgear-commissioning-engineer-available-in-one-of-52-locations"
   },
   {
     "employer_name": "ABB",
-    "job_title": "Quality Control Engineer",
-    "job_city": "Location Richmond",
-    "job_state": "Virginia",
+    "job_title": "Digital Automation & Control Engineer",
+    "job_city": "Available in one of 184 locations",
+    "job_state": "US",
     "job_posted_at": "1h",
     "job_description": "• Customer events News & media Who we are Innovation Careers Sustainability Supplying EEO and Affirmative Action.",
-    "job_apply_link": "https://careers.abb/global/en/job/JR00041357/Quality-Control-Engineer",
-    "id": "abb-quality-control-engineer-location-richmond"
+    "job_apply_link": "https://careers.abb/global/en/job/JR00053582/Digital-Automation-Control-Engineer",
+    "id": "abb-digital-automation-control-engineer-available-in-one-of-184-locations"
   },
   {
     "employer_name": "ABB",
-    "job_title": "R&D Power System Control Engineer",
-    "job_city": "Location Richmond",
-    "job_state": "Virginia",
+    "job_title": "Drives Field Service Technician-WI",
+    "job_city": "Location",
+    "job_state": "United States of America",
     "job_posted_at": "1h",
     "job_description": "• Customer events News & media Who we are Innovation Careers Sustainability Supplying EEO and Affirmative Action.",
-    "job_apply_link": "https://careers.abb/global/en/job/JR00047750/R-D-Power-System-Control-Engineer",
-    "id": "abb-r-d-power-system-control-engineer-location-richmond"
+    "job_apply_link": "https://careers.abb/global/en/job/JR00045462/Drives-Field-Service-Technician-WI",
+    "id": "abb-drives-field-service-technician-wi-location"
   },
   {
     "employer_name": "ABB",
-    "job_title": "Quality Technician",
-    "job_city": "Location Richmond",
-    "job_state": "Virginia",
+    "job_title": "Application Engineering Intern - Summer",
+    "job_city": "Available in one of 2 locations",
+    "job_state": "US",
     "job_posted_at": "1h",
     "job_description": "• Customer events News & media Who we are Innovation Careers Sustainability Supplying EEO and Affirmative Action.",
-    "job_apply_link": "https://careers.abb/global/en/job/JR00055485/Quality-Technician",
-    "id": "abb-quality-technician-location-richmond"
+    "job_apply_link": "https://careers.abb/global/en/job/JR00045706/Application-Engineering-Intern-Summer-2027",
+    "id": "abb-application-engineering-intern-summer-available-in-one-of-2-locations"
+  },
+  {
+    "employer_name": "ABB",
+    "job_title": "R&D Software Engineer",
+    "job_city": "Location Bartlesville",
+    "job_state": "Oklahoma",
+    "job_posted_at": "1h",
+    "job_description": "• Customer events News & media Who we are Innovation Careers Sustainability Supplying EEO and Affirmative Action.",
+    "job_apply_link": "https://careers.abb/global/en/job/JR00047145/R-D-Software-Engineer",
+    "id": "abb-r-d-software-engineer-location-bartlesville"
+  },
+  {
+    "employer_name": "ABB",
+    "job_title": "Production Planner Scheduler",
+    "job_city": "Location Bartlesville",
+    "job_state": "Oklahoma",
+    "job_posted_at": "1h",
+    "job_description": "• Customer events News & media Who we are Innovation Careers Sustainability Supplying EEO and Affirmative Action.",
+    "job_apply_link": "https://careers.abb/global/en/job/JR00045773/Production-Planner-Scheduler",
+    "id": "abb-production-planner-scheduler-location-bartlesville"
+  },
+  {
+    "employer_name": "ABB",
+    "job_title": "Manufacturing Engineer",
+    "job_city": "Location Westville",
+    "job_state": "Oklahoma",
+    "job_posted_at": "1h",
+    "job_description": "• Customer events News & media Who we are Innovation Careers Sustainability Supplying EEO and Affirmative Action.",
+    "job_apply_link": "https://careers.abb/global/en/job/JR00055161/Manufacturing-Engineer",
+    "id": "abb-manufacturing-engineer-location-westville"
+  },
+  {
+    "employer_name": "ABB",
+    "job_title": "System Drives Field Service Technician",
+    "job_city": "Location",
+    "job_state": "United States of America",
+    "job_posted_at": "1h",
+    "job_description": "• Customer events News & media Who we are Innovation Careers Sustainability Supplying EEO and Affirmative Action.",
+    "job_apply_link": "https://careers.abb/global/en/job/JR00034560/System-Drives-Field-Service-Technician",
+    "id": "abb-system-drives-field-service-technician-location"
+  },
+  {
+    "employer_name": "ABB",
+    "job_title": "Trade Compliance Analyst",
+    "job_city": "Location Fort Smith",
+    "job_state": "Arkansas",
+    "job_posted_at": "1h",
+    "job_description": "• Customer events News & media Who we are Innovation Careers Sustainability Supplying EEO and Affirmative Action.",
+    "job_apply_link": "https://careers.abb/global/en/job/JR00053066/Trade-Compliance-Analyst",
+    "id": "abb-trade-compliance-analyst-location-fort-smith"
+  },
+  {
+    "employer_name": "ABB",
+    "job_title": "Lean Challenge Manufacturing Intern - Summer",
+    "job_city": "Location Selmer",
+    "job_state": "Tennessee",
+    "job_posted_at": "1h",
+    "job_description": "• Customer events News & media Who we are Innovation Careers Sustainability Supplying EEO and Affirmative Action.",
+    "job_apply_link": "https://careers.abb/global/en/job/JR00056233/Lean-Challenge-Manufacturing-Intern-Summer-2027",
+    "id": "abb-lean-challenge-manufacturing-intern-summer-location-selmer"
+  },
+  {
+    "employer_name": "ABB",
+    "job_title": "Manufacturing Process Engineer - 2nd Shift",
+    "job_city": "Location Senatobia",
+    "job_state": "Mississippi",
+    "job_posted_at": "1h",
+    "job_description": "• Customer events News & media Who we are Innovation Careers Sustainability Supplying EEO and Affirmative Action.",
+    "job_apply_link": "https://careers.abb/global/en/job/JR00042125/Manufacturing-Process-Engineer-2nd-Shift",
+    "id": "abb-manufacturing-process-engineer-2nd-shift-location-senatobia"
+  },
+  {
+    "employer_name": "ABB",
+    "job_title": "Digital Engineer - Process Performance Optimization",
+    "job_city": "Available in one of 2 locations",
+    "job_state": "US",
+    "job_posted_at": "1h",
+    "job_description": "• Customer events News & media Who we are Innovation Careers Sustainability Supplying EEO and Affirmative Action.",
+    "job_apply_link": "https://careers.abb/global/en/job/JR00046431/Digital-Engineer-Process-Performance-Optimization",
+    "id": "abb-digital-engineer-process-performance-optimization-available-in-one-of-2-locations"
+  },
+  {
+    "employer_name": "ABB",
+    "job_title": "Associate Demand Field Service Technician",
+    "job_city": "Location Cleveland",
+    "job_state": "Ohio",
+    "job_posted_at": "1h",
+    "job_description": "• Customer events News & media Who we are Innovation Careers Sustainability Supplying EEO and Affirmative Action.",
+    "job_apply_link": "https://careers.abb/global/en/job/JR00037045/Associate-Demand-Field-Service-Technician",
+    "id": "abb-associate-demand-field-service-technician-location-cleveland"
+  },
+  {
+    "employer_name": "ABB",
+    "job_title": "Systems Engineering Intern – Summer",
+    "job_city": "Location Cleveland",
+    "job_state": "Ohio",
+    "job_posted_at": "1h",
+    "job_description": "• Customer events News & media Who we are Innovation Careers Sustainability Supplying EEO and Affirmative Action.",
+    "job_apply_link": "https://careers.abb/global/en/job/JR00047388/Systems-Engineering-Intern-Summer-2027",
+    "id": "abb-systems-engineering-intern-summer-location-cleveland"
+  },
+  {
+    "employer_name": "ABB",
+    "job_title": "Manufacturing Engineer",
+    "job_city": "Location Columbus",
+    "job_state": "Mississippi",
+    "job_posted_at": "1h",
+    "job_description": "• Customer events News & media Who we are Innovation Careers Sustainability Supplying EEO and Affirmative Action.",
+    "job_apply_link": "https://careers.abb/global/en/job/JR00054209/Manufacturing-Engineer",
+    "id": "abb-manufacturing-engineer-location-columbus"
+  },
+  {
+    "employer_name": "ABB",
+    "job_title": "Robotics Applications Engineer - Electronics and Assembly",
+    "job_city": "Location Dallas",
+    "job_state": "Texas",
+    "job_posted_at": "1h",
+    "job_description": "• Customer events News & media Who we are Innovation Careers Sustainability Supplying EEO and Affirmative Action.",
+    "job_apply_link": "https://careers.abb/global/en/job/JR00051649/Robotics-Applications-Engineer-Electronics-and-Assembly",
+    "id": "abb-robotics-applications-engineer-electronics-and-assembly-location-dallas"
+  },
+  {
+    "employer_name": "ABB",
+    "job_title": "QCS Field Service Technician -Spring Grove PA",
+    "job_city": "Location",
+    "job_state": "United States of America",
+    "job_posted_at": "1h",
+    "job_description": "• Customer events News & media Who we are Innovation Careers Sustainability Supplying EEO and Affirmative Action.",
+    "job_apply_link": "https://careers.abb/global/en/job/JR00050777/QCS-Field-Service-Technician-Spring-Grove-PA",
+    "id": "abb-qcs-field-service-technician-spring-grove-pa-location"
+  },
+  {
+    "employer_name": "ABB",
+    "job_title": "Field Service Technician",
+    "job_city": "Available in one of 4 locations",
+    "job_state": "US",
+    "job_posted_at": "1h",
+    "job_description": "• Customer events News & media Who we are Innovation Careers Sustainability Supplying EEO and Affirmative Action.",
+    "job_apply_link": "https://careers.abb/global/en/job/JR00047243/Field-Service-Technician",
+    "id": "abb-field-service-technician-available-in-one-of-4-locations"
+  },
+  {
+    "employer_name": "ABB",
+    "job_title": "Computer Engineering Intern - Summer",
+    "job_city": "Location Greenville",
+    "job_state": "South Carolina",
+    "job_posted_at": "1h",
+    "job_description": "• Customer events News & media Who we are Innovation Careers Sustainability Supplying EEO and Affirmative Action.",
+    "job_apply_link": "https://careers.abb/global/en/job/JR00048883/Computer-Engineering-Intern-Summer-2027",
+    "id": "abb-computer-engineering-intern-summer-location-greenville"
+  },
+  {
+    "employer_name": "ABB",
+    "job_title": "M&G Field Service Technician",
+    "job_city": "Location",
+    "job_state": "United States of America",
+    "job_posted_at": "1h",
+    "job_description": "• Customer events News & media Who we are Innovation Careers Sustainability Supplying EEO and Affirmative Action.",
+    "job_apply_link": "https://careers.abb/global/en/job/JR00053940/M-G-Field-Service-Technician",
+    "id": "abb-m-g-field-service-technician-location"
   },
   {
     "employer_name": "ABB",
@@ -1341,33 +1501,33 @@
   },
   {
     "employer_name": "ABB",
-    "job_title": "Software Developer",
-    "job_city": "Location Pinetops",
-    "job_state": "North Carolina",
+    "job_title": "Associate Project Engineer",
+    "job_city": "Location Houston",
+    "job_state": "Texas",
     "job_posted_at": "1h",
     "job_description": "• Customer events News & media Who we are Innovation Careers Sustainability Supplying EEO and Affirmative Action.",
-    "job_apply_link": "https://careers.abb/global/en/job/JR00054543/Software-Developer",
-    "id": "abb-software-developer-location-pinetops"
+    "job_apply_link": "https://careers.abb/global/en/job/JR00050950/Associate-Project-Engineer",
+    "id": "abb-associate-project-engineer-location-houston"
   },
   {
     "employer_name": "ABB",
-    "job_title": "Production Engineering Technician - 2nd shift",
-    "job_city": "Location Pinetops",
-    "job_state": "North Carolina",
+    "job_title": "Project Engineer",
+    "job_city": "Location Houston",
+    "job_state": "Texas",
     "job_posted_at": "1h",
     "job_description": "• Customer events News & media Who we are Innovation Careers Sustainability Supplying EEO and Affirmative Action.",
-    "job_apply_link": "https://careers.abb/global/en/job/JR00052187/Production-Engineering-Technician-2nd-shift",
-    "id": "abb-production-engineering-technician-2nd-shift-location-pinetops"
+    "job_apply_link": "https://careers.abb/global/en/job/JR00045531/Project-Engineer",
+    "id": "abb-project-engineer-location-houston"
   },
   {
     "employer_name": "ABB",
-    "job_title": "Production Engineering Technician - 3rd shift",
-    "job_city": "Location Pinetops",
-    "job_state": "North Carolina",
+    "job_title": "Application Engineer",
+    "job_city": "Location Houston",
+    "job_state": "Texas",
     "job_posted_at": "1h",
     "job_description": "• Customer events News & media Who we are Innovation Careers Sustainability Supplying EEO and Affirmative Action.",
-    "job_apply_link": "https://careers.abb/global/en/job/JR00052188/Production-Engineering-Technician-3rd-shift",
-    "id": "abb-production-engineering-technician-3rd-shift-location-pinetops"
+    "job_apply_link": "https://careers.abb/global/en/job/JR00052511/Application-Engineer",
+    "id": "abb-application-engineer-location-houston"
   },
   {
     "employer_name": "ABB",
@@ -1425,7 +1585,7 @@
     "job_city": "Location Raleigh",
     "job_state": "North Carolina",
     "job_posted_at": "1h",
-    "job_description": "• Customer events News & media Who we are Innovation Careers Sustainability Supplying EEO and Affirmative Action.",
+    "job_description": "• Contribute to power system grid resilience and DC distribution research, including but not limited to distribution grid-related resilience technologies and applications, DC distribution system applications, protection algorithms and practices, and active network management applicationsContribute to the research of applications and algorithms related to low voltage (LV) and medium voltage (MV) grids and systems, including DC microgrids and distribution systems, with an emphasis on protection, control, and modeling and simulation of these systemsContribute to intelligent distribution resilience systems that use the latest software technologies and techniques, including machine learning, artificial intelligence (AI), and edge and cloud computing technologiesContribute to the development, test, validation, and certification of distribution grid technologies and systemsParticipate in internal/external collaborations to demonstrate ABB’s technology leadership in the modern power distribution system areasHelp with pilot application of the developed technologies on utility, commercial or industrial premisesTravel to collaborate with internal/external partnersGenerate intellectual properties for ABBPublish results in peer reviewed journals and attend top conferences sponsored by IEEE Power Engineering Society and other related professional societies Minimum qualification: MS in Electrical Engineering with 2+ years of industry experience.\n• Preferred qualification: PhD in Electrical EngineeringExtensive experience withDistribution grid resilience applications, especially DC distribution, protection and control, and active network managementModeling software and platforms, such as Matlab/Simulink, PSCAD/RSCAD, or similar modeling platformsHardware-in-the-loop (HIL) systems, including Opal-RT, RTDS, and TyphoonThe application of distributed energy resources (DERs), inverter-based resources (IBRs), and DC technologies to the distribution gridSoftware technologies and platforms, includingPython, C++, C#, JavaScript, or other programming languagesTensorflow, Anaconda, and other Python-based AI platformsEdge computing devices and technologiesCloud computing technologiesProgrammable logic controllers (PLCs) and their application and configuration softwareFamiliar with DNP3, Modbus, IEC61850, OPC UA, and other grid system communication protocolsExperience collaborating with US government (e.\n• DOE), OEM vendors, electric utilities, national laboratories, and academiaFast learner as well as an independent, structured, and proactive work styleStrong interpersonal and presentation skillsTeam playerFlexible skill set to work on solving problems in different technology areas.\n• Supplemental benefits – 100% employee paid (Accident insurance, hospital indemnity, critical illness, pet insuranceParental Leave – up to 6 weeksEmployee Assistance ProgramHealth Advocate support resources for mental/behavioral health, general health navigation and virtual health, and infertility/adoptionEmployee discount program Distribution grid resilience applications, especially DC distribution, protection and control, and active network managementModeling software and platforms, such as Matlab/Simulink, PSCAD/RSCAD, or similar modeling platformsHardware-in-the-loop (HIL) systems, including Opal-RT, RTDS, and TyphoonThe application of distributed energy resources (DERs), inverter-based resources (IBRs), and DC technologies to the distribution gridSoftware technologies and platforms, includingPython, C++, C#, JavaScript, or other programming languagesTensorflow, Anaconda, and other Python-based AI platformsEdge computing devices and technologiesCloud computing technologiesProgrammable logic controllers (PLCs) and their application and configuration softwareFamiliar with DNP3, Modbus, IEC61850, OPC UA, and other grid system communication protocols Customer events News & media Who we are Innovation Careers Sustainability Supplying EEO and Affirmative Action Perform additional duties, as required.\n• Choice between two medical plan options: A PPO plan called the Copay Plan OR a High Deductible Health Plan (with a Health Savings Account) called the High Deductible Plan.\n• Choice between two dental plan options: Core and Core PlusVision benefitCompany paid life insurance (2X base pay)Company paid AD&D (1X base pay)Voluntary life and AD&D – 100% employee paid up to maximumsShort Term Disability – up to 26 weeks – Company paidLong Term Disability – 60% of pay – Company paid.\n• Ability to “buy-up” to 66 2/3% of pay.",
     "job_apply_link": "https://careers.abb/global/en/job/JR00056994/Grid-Resilience-and-DC-Distribution-Engineer",
     "id": "abb-grid-resilience-and-dc-distribution-engineer-location-raleigh"
   },
@@ -1441,63 +1601,33 @@
   },
   {
     "employer_name": "ABB",
-    "job_title": "QCS Field Service Technician -Spring Grove PA",
-    "job_city": "Location",
-    "job_state": "United States of America",
-    "job_posted_at": "1h",
-    "job_description": "• Customer events News & media Who we are Innovation Careers Sustainability Supplying EEO and Affirmative Action.",
-    "job_apply_link": "https://careers.abb/global/en/job/JR00050777/QCS-Field-Service-Technician-Spring-Grove-PA",
-    "id": "abb-qcs-field-service-technician-spring-grove-pa-location"
-  },
-  {
-    "employer_name": "ABB",
-    "job_title": "Digital Engineer - Process Performance Optimization",
-    "job_city": "Available in one of 2 locations",
-    "job_state": "US",
-    "job_posted_at": "1h",
-    "job_description": "• Customer events News & media Who we are Innovation Careers Sustainability Supplying EEO and Affirmative Action.",
-    "job_apply_link": "https://careers.abb/global/en/job/JR00046431/Digital-Engineer-Process-Performance-Optimization",
-    "id": "abb-digital-engineer-process-performance-optimization-available-in-one-of-2-locations"
-  },
-  {
-    "employer_name": "ABB",
-    "job_title": "Associate Demand Field Service Technician",
-    "job_city": "Location Cleveland",
-    "job_state": "Ohio",
-    "job_posted_at": "1h",
-    "job_description": "• Customer events News & media Who we are Innovation Careers Sustainability Supplying EEO and Affirmative Action.",
-    "job_apply_link": "https://careers.abb/global/en/job/JR00037045/Associate-Demand-Field-Service-Technician",
-    "id": "abb-associate-demand-field-service-technician-location-cleveland"
-  },
-  {
-    "employer_name": "ABB",
-    "job_title": "Systems Engineering Intern – Summer",
-    "job_city": "Location Cleveland",
-    "job_state": "Ohio",
-    "job_posted_at": "1h",
-    "job_description": "• Customer events News & media Who we are Innovation Careers Sustainability Supplying EEO and Affirmative Action.",
-    "job_apply_link": "https://careers.abb/global/en/job/JR00047388/Systems-Engineering-Intern-Summer-2027",
-    "id": "abb-systems-engineering-intern-summer-location-cleveland"
-  },
-  {
-    "employer_name": "ABB",
     "job_title": "R&D Engineer",
-    "job_city": "Location Bloomfield",
-    "job_state": "Connecticut",
+    "job_city": "Location Richmond",
+    "job_state": "Virginia",
     "job_posted_at": "1h",
     "job_description": "• Customer events News & media Who we are Innovation Careers Sustainability Supplying EEO and Affirmative Action.",
-    "job_apply_link": "https://careers.abb/global/en/job/JR00051230/R-D-Engineer",
-    "id": "abb-r-d-engineer-location-bloomfield"
+    "job_apply_link": "https://careers.abb/global/en/job/JR00033927/R-D-Engineer",
+    "id": "abb-r-d-engineer-location-richmond"
   },
   {
     "employer_name": "ABB",
-    "job_title": "Field Service Technician",
-    "job_city": "Available in one of 4 locations",
-    "job_state": "US",
+    "job_title": "Quality Control Engineer",
+    "job_city": "Location Richmond",
+    "job_state": "Virginia",
+    "job_posted_at": "1h",
+    "job_description": "• Conducting test protocols, as assigned, to ensure products, systems, or software meet specified requirements and customer expectations in incoming, manufacturing, factory test labs, or final inspection quality, including internal testing routine and Factory Acceptance Testing (F.\n• Supporting quality control needs and activities for supplier quality, production quality, testing and validation, and engineering, as applicable in the local organization.\n• Supplemental benefits – 100% employee paid (Accident insurance, hospital indemnity, critical illness, pet insurancePaid Parental LeaveEmployee Assistance ProgramHealth Advocate support resources for mental/behavioral health, general health navigation and virtual health, and infertility/adoptionEmployee discount program Bachelor degree in engineering PLUS minimum 1 year of experience in manufacturing or production environment.\n• Experience in production quality management activities including inspections and audits, to performance monitoringProficient in SAP and MS OfficeFamiliarity with Lean Six Sigma or continuous improvement methodologies, certification a plusMethodical approach and thinking, solid data collection and analytical skillsMust be available to work any shift, as neededandidates must already have work authorization that would permit them to work for ABB in the US.\n• Executing and assisting specific quality-related training, promoting a commitment to quality and integrity in all actions, with a focus on result orientation.\n• Collecting, recording, and evaluating data to be interpreted according to the internal ABB specifications, customer norms, and applicable national and/or global standards while maintaining a high level of integrity.\n• Choice between two medical plan options: A PPO plan called the Copay Plan OR a High Deductible Health Plan (with a Health Savings Account) called the High Deductible Plan.\n• Choice between two dental plan options: Core and Core PlusVision benefitCompany paid life insurance (2X base pay)Company paid AD&D (1X base pay)Voluntary life and AD&D – 100% employee paid up to maximumsShort Term Disability – up to 26 weeks – Company paidLong Term Disability – 60% of pay – Company paid.",
+    "job_apply_link": "https://careers.abb/global/en/job/JR00041357/Quality-Control-Engineer",
+    "id": "abb-quality-control-engineer-location-richmond"
+  },
+  {
+    "employer_name": "ABB",
+    "job_title": "Quality Technician",
+    "job_city": "Location Richmond",
+    "job_state": "Virginia",
     "job_posted_at": "1h",
     "job_description": "• Customer events News & media Who we are Innovation Careers Sustainability Supplying EEO and Affirmative Action.",
-    "job_apply_link": "https://careers.abb/global/en/job/JR00047243/Field-Service-Technician",
-    "id": "abb-field-service-technician-available-in-one-of-4-locations"
+    "job_apply_link": "https://careers.abb/global/en/job/JR00055485/Quality-Technician",
+    "id": "abb-quality-technician-location-richmond"
   },
   {
     "employer_name": "ABB",
@@ -1511,173 +1641,33 @@
   },
   {
     "employer_name": "ABB",
-    "job_title": "Computer Engineering Intern - Summer",
-    "job_city": "Location Greenville",
-    "job_state": "South Carolina",
+    "job_title": "Software Developer",
+    "job_city": "Location Pinetops",
+    "job_state": "North Carolina",
     "job_posted_at": "1h",
     "job_description": "• Customer events News & media Who we are Innovation Careers Sustainability Supplying EEO and Affirmative Action.",
-    "job_apply_link": "https://careers.abb/global/en/job/JR00048883/Computer-Engineering-Intern-Summer-2027",
-    "id": "abb-computer-engineering-intern-summer-location-greenville"
+    "job_apply_link": "https://careers.abb/global/en/job/JR00054543/Software-Developer",
+    "id": "abb-software-developer-location-pinetops"
   },
   {
     "employer_name": "ABB",
-    "job_title": "System Drives Field Service Technician",
-    "job_city": "Location",
-    "job_state": "United States of America",
+    "job_title": "Production Engineering Technician - 2nd shift",
+    "job_city": "Location Pinetops",
+    "job_state": "North Carolina",
     "job_posted_at": "1h",
-    "job_description": "• Customer events News & media Who we are Innovation Careers Sustainability Supplying EEO and Affirmative Action.",
-    "job_apply_link": "https://careers.abb/global/en/job/JR00034560/System-Drives-Field-Service-Technician",
-    "id": "abb-system-drives-field-service-technician-location"
+    "job_description": "• Focus on keeping 2nd shift Medium Voltage line working with minimum downtime and design and implement improvements to prevent issues (develop spare parts plan, routine controls and checks on winding machines, etc).\n• Program all different styles of winding machines, Support with fixturing and tooling in the production line.\n• Address issues on the production line, related to quality, safety, productivity and find and develop solutions to them.\n• Working together with other team members for the detection, design and implementation of Kaizen improvement ideas for the Factory.\n• Support direct improvements focusing on workstations design & build up, cycle time calculation, timing, ergonomics, fixturing, tooling, layout design, material/product flow and automation, that will lead to efficiency, productivity, HSE and Quality goals.\n• Defining action plans and training maintenance and production resources to ensure smooth implementation of new processesPreparing technical documentation and ensuring optimal efficiency in methods, performance and materials/componentsEncourage a work environment that stimulates innovation, operational excellence, technical excellence, teamwork, integrity, and results orientation Choice between two medical plan options: A PPO plan called the Copay Plan OR a High Deductible Health Plan (with a Health Savings Account) called the High Deductible Plan.\n• Choice between two dental plan options: Core and Core PlusVision benefitCompany paid life insurance (2X base pay)Company paid AD&D (1X base pay)Voluntary life and AD&D – 100% employee paid up to maximumsShort Term Disability – up to 26 weeks – Company paidLong Term Disability – 60% of pay – Company paid.\n• Ability to “buy-up” to 66 2/3% of pay.",
+    "job_apply_link": "https://careers.abb/global/en/job/JR00052187/Production-Engineering-Technician-2nd-shift",
+    "id": "abb-production-engineering-technician-2nd-shift-location-pinetops"
   },
   {
     "employer_name": "ABB",
-    "job_title": "Application Engineering Intern - Summer",
-    "job_city": "Available in one of 2 locations",
-    "job_state": "US",
+    "job_title": "Production Engineering Technician - 3rd shift",
+    "job_city": "Location Pinetops",
+    "job_state": "North Carolina",
     "job_posted_at": "1h",
-    "job_description": "• Customer events News & media Who we are Innovation Careers Sustainability Supplying EEO and Affirmative Action.",
-    "job_apply_link": "https://careers.abb/global/en/job/JR00045706/Application-Engineering-Intern-Summer-2027",
-    "id": "abb-application-engineering-intern-summer-available-in-one-of-2-locations"
-  },
-  {
-    "employer_name": "ABB",
-    "job_title": "Lean Challenge Manufacturing Intern - Summer",
-    "job_city": "Location Selmer",
-    "job_state": "Tennessee",
-    "job_posted_at": "1h",
-    "job_description": "• Customer events News & media Who we are Innovation Careers Sustainability Supplying EEO and Affirmative Action.",
-    "job_apply_link": "https://careers.abb/global/en/job/JR00056233/Lean-Challenge-Manufacturing-Intern-Summer-2027",
-    "id": "abb-lean-challenge-manufacturing-intern-summer-location-selmer"
-  },
-  {
-    "employer_name": "ABB",
-    "job_title": "Manufacturing Engineer",
-    "job_city": "Location Columbus",
-    "job_state": "Mississippi",
-    "job_posted_at": "1h",
-    "job_description": "• Customer events News & media Who we are Innovation Careers Sustainability Supplying EEO and Affirmative Action.",
-    "job_apply_link": "https://careers.abb/global/en/job/JR00054209/Manufacturing-Engineer",
-    "id": "abb-manufacturing-engineer-location-columbus"
-  },
-  {
-    "employer_name": "ABB",
-    "job_title": "Drives Field Service Technician-WI",
-    "job_city": "Location",
-    "job_state": "United States of America",
-    "job_posted_at": "1h",
-    "job_description": "• Customer events News & media Who we are Innovation Careers Sustainability Supplying EEO and Affirmative Action.",
-    "job_apply_link": "https://careers.abb/global/en/job/JR00045462/Drives-Field-Service-Technician-WI",
-    "id": "abb-drives-field-service-technician-wi-location"
-  },
-  {
-    "employer_name": "ABB",
-    "job_title": "Manufacturing Process Engineer - 2nd Shift",
-    "job_city": "Location Senatobia",
-    "job_state": "Mississippi",
-    "job_posted_at": "1h",
-    "job_description": "• Customer events News & media Who we are Innovation Careers Sustainability Supplying EEO and Affirmative Action.",
-    "job_apply_link": "https://careers.abb/global/en/job/JR00042125/Manufacturing-Process-Engineer-2nd-Shift",
-    "id": "abb-manufacturing-process-engineer-2nd-shift-location-senatobia"
-  },
-  {
-    "employer_name": "ABB",
-    "job_title": "Manufacturing Engineer",
-    "job_city": "Location Westville",
-    "job_state": "Oklahoma",
-    "job_posted_at": "1h",
-    "job_description": "• Customer events News & media Who we are Innovation Careers Sustainability Supplying EEO and Affirmative Action.",
-    "job_apply_link": "https://careers.abb/global/en/job/JR00055161/Manufacturing-Engineer",
-    "id": "abb-manufacturing-engineer-location-westville"
-  },
-  {
-    "employer_name": "ABB",
-    "job_title": "Trade Compliance Analyst",
-    "job_city": "Location Fort Smith",
-    "job_state": "Arkansas",
-    "job_posted_at": "1h",
-    "job_description": "• Customer events News & media Who we are Innovation Careers Sustainability Supplying EEO and Affirmative Action.",
-    "job_apply_link": "https://careers.abb/global/en/job/JR00053066/Trade-Compliance-Analyst",
-    "id": "abb-trade-compliance-analyst-location-fort-smith"
-  },
-  {
-    "employer_name": "ABB",
-    "job_title": "R&D Software Engineer",
-    "job_city": "Location Bartlesville",
-    "job_state": "Oklahoma",
-    "job_posted_at": "1h",
-    "job_description": "• Customer events News & media Who we are Innovation Careers Sustainability Supplying EEO and Affirmative Action.",
-    "job_apply_link": "https://careers.abb/global/en/job/JR00047145/R-D-Software-Engineer",
-    "id": "abb-r-d-software-engineer-location-bartlesville"
-  },
-  {
-    "employer_name": "ABB",
-    "job_title": "Production Planner Scheduler",
-    "job_city": "Location Bartlesville",
-    "job_state": "Oklahoma",
-    "job_posted_at": "1h",
-    "job_description": "• Customer events News & media Who we are Innovation Careers Sustainability Supplying EEO and Affirmative Action.",
-    "job_apply_link": "https://careers.abb/global/en/job/JR00045773/Production-Planner-Scheduler",
-    "id": "abb-production-planner-scheduler-location-bartlesville"
-  },
-  {
-    "employer_name": "ABB",
-    "job_title": "Robotics Applications Engineer - Electronics and Assembly",
-    "job_city": "Location Dallas",
-    "job_state": "Texas",
-    "job_posted_at": "1h",
-    "job_description": "• Customer events News & media Who we are Innovation Careers Sustainability Supplying EEO and Affirmative Action.",
-    "job_apply_link": "https://careers.abb/global/en/job/JR00051649/Robotics-Applications-Engineer-Electronics-and-Assembly",
-    "id": "abb-robotics-applications-engineer-electronics-and-assembly-location-dallas"
-  },
-  {
-    "employer_name": "ABB",
-    "job_title": "Associate Project Engineer",
-    "job_city": "Location Houston",
-    "job_state": "Texas",
-    "job_posted_at": "1h",
-    "job_description": "• Customer events News & media Who we are Innovation Careers Sustainability Supplying EEO and Affirmative Action.",
-    "job_apply_link": "https://careers.abb/global/en/job/JR00050950/Associate-Project-Engineer",
-    "id": "abb-associate-project-engineer-location-houston"
-  },
-  {
-    "employer_name": "ABB",
-    "job_title": "Project Engineer",
-    "job_city": "Location Houston",
-    "job_state": "Texas",
-    "job_posted_at": "1h",
-    "job_description": "• Customer events News & media Who we are Innovation Careers Sustainability Supplying EEO and Affirmative Action.",
-    "job_apply_link": "https://careers.abb/global/en/job/JR00045531/Project-Engineer",
-    "id": "abb-project-engineer-location-houston"
-  },
-  {
-    "employer_name": "ABB",
-    "job_title": "Application Engineer",
-    "job_city": "Location Houston",
-    "job_state": "Texas",
-    "job_posted_at": "1h",
-    "job_description": "• Customer events News & media Who we are Innovation Careers Sustainability Supplying EEO and Affirmative Action.",
-    "job_apply_link": "https://careers.abb/global/en/job/JR00052511/Application-Engineer",
-    "id": "abb-application-engineer-location-houston"
-  },
-  {
-    "employer_name": "ABB",
-    "job_title": "M&G Field Service Technician",
-    "job_city": "Location",
-    "job_state": "United States of America",
-    "job_posted_at": "1h",
-    "job_description": "• Customer events News & media Who we are Innovation Careers Sustainability Supplying EEO and Affirmative Action.",
-    "job_apply_link": "https://careers.abb/global/en/job/JR00053940/M-G-Field-Service-Technician",
-    "id": "abb-m-g-field-service-technician-location"
-  },
-  {
-    "employer_name": "ABB",
-    "job_title": "Spring Intern",
-    "job_city": "Location Arecibo",
-    "job_state": "Puerto Rico",
-    "job_posted_at": "1h",
-    "job_description": "• Customer events News & media Who we are Innovation Careers Sustainability Supplying EEO and Affirmative Action.",
-    "job_apply_link": "https://careers.abb/global/en/job/JR00049154/Spring-Intern",
-    "id": "abb-spring-intern-location-arecibo"
+    "job_description": "• Focus on keeping 2nd shift Medium Voltage line working with minimum downtime and design and implement improvements to prevent issues (develop spare parts plan, routine controls and checks on winding machines, etc).\n• Program all different styles of winding machines, Support with fixturing and tooling in the production line.\n• Address issues on the production line, related to quality, safety, productivity and find and develop solutions to them.\n• Working together with other team members for the detection, design and implementation of Kaizen improvement ideas for the Factory.\n• Support direct improvements focusing on workstations design & build up, cycle time calculation, timing, ergonomics, fixturing, tooling, layout design, material/product flow and automation, that will lead to efficiency, productivity, HSE and Quality goals.\n• Defining action plans and training maintenance and production resources to ensure smooth implementation of new processesPreparing technical documentation and ensuring optimal efficiency in methods, performance and materials/componentsEncourage a work environment that stimulates innovation, operational excellence, technical excellence, teamwork, integrity, and results orientation Choice between two medical plan options: A PPO plan called the Copay Plan OR a High Deductible Health Plan (with a Health Savings Account) called the High Deductible Plan.\n• Choice between two dental plan options: Core and Core PlusVision benefitCompany paid life insurance (2X base pay)Company paid AD&D (1X base pay)Voluntary life and AD&D – 100% employee paid up to maximumsShort Term Disability – up to 26 weeks – Company paidLong Term Disability – 60% of pay – Company paid.\n• Ability to “buy-up” to 66 2/3% of pay.",
+    "job_apply_link": "https://careers.abb/global/en/job/JR00052188/Production-Engineering-Technician-3rd-shift",
+    "id": "abb-production-engineering-technician-3rd-shift-location-pinetops"
   },
   {
     "employer_name": "ABB",
@@ -1685,26 +1675,16 @@
     "job_city": "Location Xiamen",
     "job_state": "Fujian",
     "job_posted_at": "1h",
-    "job_description": "• Customer events News & media Who we are Innovation Careers Sustainability Supplying EEO and Affirmative Action.",
+    "job_description": "• Bachelor's degree or above in Computer Science, Software Engineering or a related major, or equivalent engineering capability.\n• 5+ years of software engineering experience, plus production delivery experience in complex B2B or industrial software.\n• Solid backend engineering and architecture skills.\n• AI product delivery experience, with capabilities in evaluation, permissions, citations and latency design.\n• Experience delivering in customer intranet, private cloud, weak-network or offline environments.\n• Good problem analysis and solving skills, result orientation and teamwork.\n• Able to propose innovative solutions based on project needs.\n• Fluent English/Chinse communication Customer events News & media Who we are Innovation Careers Sustainability Supplying EEO and Affirmative Action Asset management, condition monitoring, field service, energy management or industrial IoT product experience.",
     "job_apply_link": "https://careers.abb/global/en/job/JR00053489/Software-Engineer-Full-Stack-Electrification-Service-Software",
     "id": "abb-software-engineer-full-stack-electrification-service-software-location-xiamen"
-  },
-  {
-    "employer_name": "ABB",
-    "job_title": "IS Solution Engineer for Integration",
-    "job_city": "Available in one of 2 locations",
-    "job_state": "US",
-    "job_posted_at": "1h",
-    "job_description": "• Customer events News & media Who we are Innovation Careers Sustainability Supplying EEO and Affirmative Action.",
-    "job_apply_link": "https://careers.abb/global/en/job/JR00054770/IS-Solution-Engineer-for-Integration",
-    "id": "abb-is-solution-engineer-for-integration-available-in-one-of-2-locations"
   },
   {
     "employer_name": "Apple",
     "job_title": "Embedded Software Engineer, Vision Products Software",
     "job_city": "Sunnyvale",
     "job_state": "US",
-    "job_posted_at": "2w",
+    "job_posted_at": "3w",
     "job_description": "• Minimum QualificationsBS in Computer Science, Computer Engineering, or equivalent experience.\n• Accomplished programming skill in C/C++.\n• Experience developing kernel drivers, embedded software, or system frameworks.\n• Strong analytical and debugging skills with experience resolving problems that span the hardware/software boundary.\n• Excellent written and verbal communication skills, both one-on-one and in group settingsExperience designing or delivering systems spanning multiple technical domains (e.\n• Familiarity with Gen AI coding tools, and experience using them for design, code generation, testing, and debugging.\n• Strong knowledge of operating system internals, silicon architecture, and embedded systems.\n• , media pipelines, networking, storage, etc.",
     "job_apply_link": "https://jobs.apple.com/en-us/details/200697861-3956/embedded-software-engineer-vision-products-software?team=SFTWR",
     "id": "apple-embedded-software-engineer-vision-products-software-sunnyvale"
@@ -1714,7 +1694,7 @@
     "job_title": "Embedded Software Engineer, Vision Products Software",
     "job_city": "Boulder",
     "job_state": "US",
-    "job_posted_at": "2w",
+    "job_posted_at": "3w",
     "job_description": "• Minimum QualificationsBS in Computer Science, Computer Engineering, or equivalent experience.\n• Accomplished programming skill in C/C++.\n• Experience developing kernel drivers, embedded software, or system frameworks.\n• Strong analytical and debugging skills with experience resolving problems that span the hardware/software boundary.\n• Excellent written and verbal communication skills, both one-on-one and in group settingsExperience designing or delivering systems spanning multiple technical domains (e.\n• Familiarity with Gen AI coding tools, and experience using them for design, code generation, testing, and debugging.\n• Strong knowledge of operating system internals, silicon architecture, and embedded systems.\n• , media pipelines, networking, storage, etc.",
     "job_apply_link": "https://jobs.apple.com/en-us/details/200697861-0365/embedded-software-engineer-vision-products-software?team=SFTWR",
     "id": "apple-embedded-software-engineer-vision-products-software-boulder"
@@ -1744,7 +1724,7 @@
     "job_title": "Systems Software Engineer",
     "job_city": "San Diego",
     "job_state": "US",
-    "job_posted_at": "6d",
+    "job_posted_at": "1w",
     "job_description": "• Minimum QualificationsBS in CS/CE/EE and 0-2 years of software engineer career experienceExpertise in at least one of C++/Objective-C/SwiftExperience developing drivers/applications in Unix, Linux, or macOS.",
     "job_apply_link": "https://jobs.apple.com/en-us/details/200700499-3543/systems-software-engineer?team=HRDWR",
     "id": "apple-systems-software-engineer-san-diego"
@@ -1774,7 +1754,7 @@
     "job_title": "Software Engineer, Commerce Engineering",
     "job_city": "Seattle",
     "job_state": "US",
-    "job_posted_at": "1d",
+    "job_posted_at": "2d",
     "job_description": "• Minimum Qualifications2+ years of experience developing large-scale applications using object-oriented languagesProficiency in Java or a comparable object-oriented languageUnderstanding of relational databases and data-modeling techniquesAbility to work independently and drive projects from inception through production deploymentStrong written and verbal communication skills for effective collaboration in cross-functional environmentsExperience building, debugging, or maintaining distributed or high-scale backend systemsBS in Computer Science or equivalent.",
     "job_apply_link": "https://jobs.apple.com/en-us/details/200702797-3337/software-engineer-commerce-engineering?team=SFTWR",
     "id": "apple-software-engineer-commerce-engineering-seattle"
@@ -1801,26 +1781,6 @@
   },
   {
     "employer_name": "Apple",
-    "job_title": "Camera Embedded Software Engineer",
-    "job_city": "Cupertino",
-    "job_state": "US",
-    "job_posted_at": "1w",
-    "job_description": "• Minimum QualificationsBS and a minimum of 3 years relevant industry experience3+ years of embedded software development experienceProficiency in C/C++Proficiency in development of multi-thread software within embedded RTOS systemExperience building or adapting AI-driven workflows (e.\n• Automating log/crash triage, code review, test generation, or documentation) and judging the quality of AI outputAbility to critically validate AI-generated code for correctness, safety and performance in resource-constrained, real-time embedded environments.",
-    "job_apply_link": "https://jobs.apple.com/en-us/details/200699340-0836/camera-embedded-software-engineer?team=HRDWR",
-    "id": "apple-camera-embedded-software-engineer-cupertino"
-  },
-  {
-    "employer_name": "Apple",
-    "job_title": "Web UI Software Engineer",
-    "job_city": "Cupertino",
-    "job_state": "US",
-    "job_posted_at": "3w",
-    "job_description": "• Minimum Qualifications3+ years delivering production-grade, customer-facing web software with measurable quality and performance outcomesAdvanced proficiency in TypeScript and modern JavaScript frameworks applied in production environmentsDemonstrated ability to drive ambiguous deliverables independently, with accountability at milestones rather than requiring step-by-step directionSolid grounding in CS fundamentals — algorithms, data structures, system design — applied to real architectural decisionsBachelors degree in engineering or computer science or relevant experience required.",
-    "job_apply_link": "https://jobs.apple.com/en-us/details/200697725-0836/web-ui-software-engineer?team=SFTWR",
-    "id": "apple-web-ui-software-engineer-cupertino"
-  },
-  {
-    "employer_name": "Apple",
     "job_title": "Embedded Software Infrastructure Engineer",
     "job_city": "Cupertino",
     "job_state": "US",
@@ -1831,20 +1791,20 @@
   },
   {
     "employer_name": "Apple",
-    "job_title": "File Systems Software Engineer",
+    "job_title": "Camera Embedded Software Engineer",
     "job_city": "Cupertino",
     "job_state": "US",
     "job_posted_at": "1w",
-    "job_description": "• Minimum QualificationsExcellent C and C++ programming skills, experience with software debuggers (e.\n• GDB, LLDB), compilers and linkersSolid understanding of storage specific data structures, operating systems internals, storage performance evaluationGenuine passion for file systems technology, data security, privacy, and strong commitment towards developing testability, reliabilityBachelors in Computer Science/Electrical Engineering or equivalent experience/skills.",
-    "job_apply_link": "https://jobs.apple.com/en-us/details/200699591-0836/file-systems-software-engineer?team=SFTWR",
-    "id": "apple-file-systems-software-engineer-cupertino"
+    "job_description": "• Minimum QualificationsBS and a minimum of 10 years relevant industry experience10+ years of embedded software development experienceProficiency in C/C++Proficiency in development of multi-thread software within embedded RTOS systemHands-on experience using AI-assisted development tools (e.\n• Coding assistants, agentic AI tools) to speed up software development, debugging and testing.",
+    "job_apply_link": "https://jobs.apple.com/en-us/details/200701285-0836/camera-embedded-software-engineer?team=HRDWR",
+    "id": "apple-camera-embedded-software-engineer-cupertino"
   },
   {
     "employer_name": "Apple",
     "job_title": "Compute Runtime Software Engineer",
     "job_city": "Seattle",
     "job_state": "US",
-    "job_posted_at": "2d",
+    "job_posted_at": "3d",
     "job_description": "• Minimum QualificationsBachelor's Degree in Computer Science, or equivalent related experience.\n• At least 3+ years of Software design and development experience in infrastructure engineering (compute, storage and network virtualization), containerization, or systems programming, with strong fundamentalsProgramming proficiency in C, C++, Swift or GoFamiliarity with some or all of the following topics: Linux containerization, Linux filesystems, Image distribution, Content storage, Kernel and container securityAbility to contribute to design docs and technical discussions, and to write clear, well-tested code.",
     "job_apply_link": "https://jobs.apple.com/en-us/details/200702418-3337/compute-runtime-software-engineer?team=SFTWR",
     "id": "apple-compute-runtime-software-engineer-seattle"
@@ -1871,63 +1831,43 @@
   },
   {
     "employer_name": "Apple",
-    "job_title": "Software Engineer: DevOps/Automation Engineer",
-    "job_city": "Cupertino",
-    "job_state": "US",
-    "job_posted_at": "1w",
-    "job_description": "• Minimum QualificationsBS in Computer Science or related field and 10+ yrs of relevant industry experience.",
-    "job_apply_link": "https://jobs.apple.com/en-us/details/200698779-0836/software-engineer-devops-automation-engineer?team=HRDWR",
-    "id": "apple-software-engineer-devops-automation-engineer-cupertino"
-  },
-  {
-    "employer_name": "Apple",
-    "job_title": "Software Engineer: DevOps/Automation Engineer",
-    "job_city": "San Diego",
-    "job_state": "US",
-    "job_posted_at": "1w",
-    "job_description": "• Minimum QualificationsBS in Computer Science or related field and 10+ yrs of relevant industry experience.",
-    "job_apply_link": "https://jobs.apple.com/en-us/details/200698779-3543/software-engineer-devops-automation-engineer?team=HRDWR",
-    "id": "apple-software-engineer-devops-automation-engineer-san-diego"
-  },
-  {
-    "employer_name": "Apple",
-    "job_title": "Software Engineer: DevOps/Automation Engineer",
-    "job_city": "Austin",
-    "job_state": "US",
-    "job_posted_at": "1w",
-    "job_description": "• Minimum QualificationsBS in Computer Science or related field and 10+ yrs of relevant industry experience.",
-    "job_apply_link": "https://jobs.apple.com/en-us/details/200698779-0157/software-engineer-devops-automation-engineer?team=HRDWR",
-    "id": "apple-software-engineer-devops-automation-engineer-austin"
-  },
-  {
-    "employer_name": "Apple",
-    "job_title": "Software Engineer, Apple Services Engineering",
-    "job_city": "Seattle",
-    "job_state": "US",
-    "job_posted_at": "2w",
-    "job_description": "• Minimum Qualifications3+ years of industry experience developing software in Java, C, or C++Experience working with distributed NoSQL and relational database technologiesExpertise in synchronous and asynchronous network application I/O frameworksExpertise in programming in concurrent and multi-threaded environmentsIndustry experience building and operating large-scale multi-tiered distributed systemsBachelor’s degree in an engineering-related field or equivalent related experience.",
-    "job_apply_link": "https://jobs.apple.com/en-us/details/200697977-3337/software-engineer-apple-services-engineering?team=SFTWR",
-    "id": "apple-software-engineer-apple-services-engineering-seattle"
-  },
-  {
-    "employer_name": "Apple",
     "job_title": "Software Engineer, Apple Services Engineering",
     "job_city": "San Francisco",
     "job_state": "US",
-    "job_posted_at": "2w",
+    "job_posted_at": "3w",
     "job_description": "• Minimum Qualifications3+ years of industry experience developing software in Java, C, or C++Experience working with distributed NoSQL and relational database technologiesExpertise in synchronous and asynchronous network application I/O frameworksExpertise in programming in concurrent and multi-threaded environmentsIndustry experience building and operating large-scale multi-tiered distributed systemsBachelor’s degree in an engineering-related field or equivalent related experience.",
     "job_apply_link": "https://jobs.apple.com/en-us/details/200697977-3577/software-engineer-apple-services-engineering?team=SFTWR",
     "id": "apple-software-engineer-apple-services-engineering-san-francisco"
   },
   {
     "employer_name": "Apple",
+    "job_title": "Software Engineer, Apple Services Engineering",
+    "job_city": "Seattle",
+    "job_state": "US",
+    "job_posted_at": "3w",
+    "job_description": "• Minimum Qualifications3+ years of industry experience developing software in Java, C, or C++Experience working with distributed NoSQL and relational database technologiesExpertise in synchronous and asynchronous network application I/O frameworksExpertise in programming in concurrent and multi-threaded environmentsIndustry experience building and operating large-scale multi-tiered distributed systemsBachelor’s degree in an engineering-related field or equivalent related experience.",
+    "job_apply_link": "https://jobs.apple.com/en-us/details/200697977-3337/software-engineer-apple-services-engineering?team=SFTWR",
+    "id": "apple-software-engineer-apple-services-engineering-seattle"
+  },
+  {
+    "employer_name": "Apple",
     "job_title": "Software Quality Engineer, Retail Engineering, IS&T",
     "job_city": "Austin",
     "job_state": "US",
-    "job_posted_at": "1w",
+    "job_posted_at": "2w",
     "job_description": "• Minimum QualificationsBachelor Degree in Computer Science or equivalent3+ years of experience in software quality assurance, including functional testing of web, mobile, and/or enterprise applications.\n• Experience developing test plans, designing and executing test cases, identifying defects, and assessing quality risks.\n• Hands-on experience with REST API testing using tools such as Postman or similarExperience using Playwright and TestNG for functional testing and test executionExperience with UI automation tools such as Selenium, Appium, or Playwright.",
     "job_apply_link": "https://jobs.apple.com/en-us/details/200698292-0157/software-quality-engineer-retail-engineering-is-t?team=CORSV",
     "id": "apple-software-quality-engineer-retail-engineering-is-t-austin"
+  },
+  {
+    "employer_name": "Apple",
+    "job_title": "Software Development Engineer - Test",
+    "job_city": "Sunnyvale",
+    "job_state": "US",
+    "job_posted_at": "2w",
+    "job_description": "• Minimum QualificationsBS in Computer Science or related with minimum 3+ years in software or application testing with strong Python and test automation experienceSoftware development/test automation experience, with high proficiency in PythonExperience with Swift programming and developing iOS test automation with Xcode UI automation frameworkAuthor detailed test plans that cover all functionality and edge cases of a systemExperience collaborating with cross-functional teams, guaranteeing complete test coverage and a flawless end user experience.",
+    "job_apply_link": "https://jobs.apple.com/en-us/details/200688638-3956/software-development-engineer-test?team=HRDWR",
+    "id": "apple-software-development-engineer-test-sunnyvale"
   },
   {
     "employer_name": "Apple",
@@ -2098,25 +2038,5 @@
     "job_description": "• Experienced Professionals.",
     "job_apply_link": "https://careers.arm.com/job/austin/layout-designer/33099/104057300592",
     "id": "arm-layout-designer-austin"
-  },
-  {
-    "employer_name": "Google",
-    "job_title": "Digital Editor, AI Developer Marketing",
-    "job_city": "Mountain View",
-    "job_state": "CA",
-    "job_posted_at": "1h",
-    "job_description": "software engineering job for the role Digital Editor, AI Developer Marketing",
-    "job_apply_link": "https://www.google.com/about/careers/applications/jobs/results//jobs/results/102191468235367110-digital-editor-ai-developer-marketing?location=United%20States&target_level=EARLY&target_level=MID&target_level=INTERN_AND_APPRENTICE&q=software%20engineering&page=10",
-    "id": "google-digital-editor-ai-developer-marketing-mountain-view"
-  },
-  {
-    "employer_name": "Google",
-    "job_title": "Cloud Platforms and Infrastructure Engineer, TPU/GPU",
-    "job_city": "Austin",
-    "job_state": "TX",
-    "job_posted_at": "1h",
-    "job_description": "software engineering job for the role Cloud Platforms and Infrastructure Engineer, TPU/GPU",
-    "job_apply_link": "https://www.google.com/about/careers/applications/jobs/results//jobs/results/109200545624793798-cloud-platforms-and-infrastructure-engineer-tpugpu?location=United%20States&target_level=EARLY&target_level=MID&target_level=INTERN_AND_APPRENTICE&q=software%20engineering&page=10",
-    "id": "google-cloud-platforms-and-infrastructure-engineer-tpu-gpu-austin"
   }
 ]
