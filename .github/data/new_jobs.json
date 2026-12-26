@@ -1251,53 +1251,13 @@
   },
   {
     "employer_name": "ABB",
-    "job_title": "System Drives Field Service Technician",
-    "job_city": "Location",
-    "job_state": "United States of America",
-    "job_posted_at": "1h",
-    "job_description": "• Customer events News & media Who we are Innovation Careers Sustainability Supplying EEO and Affirmative Action.",
-    "job_apply_link": "https://careers.abb/global/en/job/JR00034560/System-Drives-Field-Service-Technician",
-    "id": "abb-system-drives-field-service-technician-location"
-  },
-  {
-    "employer_name": "ABB",
-    "job_title": "Drives Field Service Technician-WI",
-    "job_city": "Location",
-    "job_state": "United States of America",
-    "job_posted_at": "1h",
-    "job_description": "• Customer events News & media Who we are Innovation Careers Sustainability Supplying EEO and Affirmative Action.",
-    "job_apply_link": "https://careers.abb/global/en/job/JR00045462/Drives-Field-Service-Technician-WI",
-    "id": "abb-drives-field-service-technician-wi-location"
-  },
-  {
-    "employer_name": "ABB",
-    "job_title": "Digital Engineer - Process Performance Optimization",
-    "job_city": "Available in one of 2 locations",
+    "job_title": "Field Service Engineer, Data Centers - ELSE",
+    "job_city": "Available in one of 5 locations",
     "job_state": "US",
     "job_posted_at": "1h",
     "job_description": "• Customer events News & media Who we are Innovation Careers Sustainability Supplying EEO and Affirmative Action.",
-    "job_apply_link": "https://careers.abb/global/en/job/JR00046431/Digital-Engineer-Process-Performance-Optimization",
-    "id": "abb-digital-engineer-process-performance-optimization-available-in-one-of-2-locations"
-  },
-  {
-    "employer_name": "ABB",
-    "job_title": "Associate Demand Field Service Technician",
-    "job_city": "Location Cleveland",
-    "job_state": "Ohio",
-    "job_posted_at": "1h",
-    "job_description": "• Customer events News & media Who we are Innovation Careers Sustainability Supplying EEO and Affirmative Action.",
-    "job_apply_link": "https://careers.abb/global/en/job/JR00037045/Associate-Demand-Field-Service-Technician",
-    "id": "abb-associate-demand-field-service-technician-location-cleveland"
-  },
-  {
-    "employer_name": "ABB",
-    "job_title": "QCS Field Service Technician -Spring Grove PA",
-    "job_city": "Location",
-    "job_state": "United States of America",
-    "job_posted_at": "1h",
-    "job_description": "• Customer events News & media Who we are Innovation Careers Sustainability Supplying EEO and Affirmative Action.",
-    "job_apply_link": "https://careers.abb/global/en/job/JR00050777/QCS-Field-Service-Technician-Spring-Grove-PA",
-    "id": "abb-qcs-field-service-technician-spring-grove-pa-location"
+    "job_apply_link": "https://careers.abb/global/en/job/JR00046427/Field-Service-Engineer-Data-Centers-ELSE",
+    "id": "abb-field-service-engineer-data-centers-else-available-in-one-of-5-locations"
   },
   {
     "employer_name": "ABB",
@@ -1308,46 +1268,6 @@
     "job_description": "• Customer events News & media Who we are Innovation Careers Sustainability Supplying EEO and Affirmative Action.",
     "job_apply_link": "https://careers.abb/global/en/job/JR00047243/Field-Service-Technician",
     "id": "abb-field-service-technician-available-in-one-of-4-locations"
-  },
-  {
-    "employer_name": "ABB",
-    "job_title": "Lean Challenge Manufacturing Intern - Summer",
-    "job_city": "Location Selmer",
-    "job_state": "Tennessee",
-    "job_posted_at": "1h",
-    "job_description": "• Customer events News & media Who we are Innovation Careers Sustainability Supplying EEO and Affirmative Action.",
-    "job_apply_link": "https://careers.abb/global/en/job/JR00056233/Lean-Challenge-Manufacturing-Intern-Summer-2027",
-    "id": "abb-lean-challenge-manufacturing-intern-summer-location-selmer"
-  },
-  {
-    "employer_name": "ABB",
-    "job_title": "Manufacturing Process Engineer - 2nd Shift",
-    "job_city": "Location Senatobia",
-    "job_state": "Mississippi",
-    "job_posted_at": "1h",
-    "job_description": "• Customer events News & media Who we are Innovation Careers Sustainability Supplying EEO and Affirmative Action.",
-    "job_apply_link": "https://careers.abb/global/en/job/JR00042125/Manufacturing-Process-Engineer-2nd-Shift",
-    "id": "abb-manufacturing-process-engineer-2nd-shift-location-senatobia"
-  },
-  {
-    "employer_name": "ABB",
-    "job_title": "Manufacturing Engineer",
-    "job_city": "Location Westville",
-    "job_state": "Oklahoma",
-    "job_posted_at": "1h",
-    "job_description": "• Customer events News & media Who we are Innovation Careers Sustainability Supplying EEO and Affirmative Action.",
-    "job_apply_link": "https://careers.abb/global/en/job/JR00055161/Manufacturing-Engineer",
-    "id": "abb-manufacturing-engineer-location-westville"
-  },
-  {
-    "employer_name": "ABB",
-    "job_title": "Computer Engineering Intern - Summer",
-    "job_city": "Location Greenville",
-    "job_state": "South Carolina",
-    "job_posted_at": "1h",
-    "job_description": "• Customer events News & media Who we are Innovation Careers Sustainability Supplying EEO and Affirmative Action.",
-    "job_apply_link": "https://careers.abb/global/en/job/JR00048883/Computer-Engineering-Intern-Summer-2027",
-    "id": "abb-computer-engineering-intern-summer-location-greenville"
   },
   {
     "employer_name": "ABB",
@@ -1371,6 +1291,36 @@
   },
   {
     "employer_name": "ABB",
+    "job_title": "Drives Field Service Technician-WI",
+    "job_city": "Location",
+    "job_state": "United States of America",
+    "job_posted_at": "1h",
+    "job_description": "• Customer events News & media Who we are Innovation Careers Sustainability Supplying EEO and Affirmative Action.",
+    "job_apply_link": "https://careers.abb/global/en/job/JR00045462/Drives-Field-Service-Technician-WI",
+    "id": "abb-drives-field-service-technician-wi-location"
+  },
+  {
+    "employer_name": "ABB",
+    "job_title": "Manufacturing Engineer",
+    "job_city": "Location Westville",
+    "job_state": "Oklahoma",
+    "job_posted_at": "1h",
+    "job_description": "• Customer events News & media Who we are Innovation Careers Sustainability Supplying EEO and Affirmative Action.",
+    "job_apply_link": "https://careers.abb/global/en/job/JR00055161/Manufacturing-Engineer",
+    "id": "abb-manufacturing-engineer-location-westville"
+  },
+  {
+    "employer_name": "ABB",
+    "job_title": "M&G Field Service Technician",
+    "job_city": "Location",
+    "job_state": "United States of America",
+    "job_posted_at": "1h",
+    "job_description": "• Customer events News & media Who we are Innovation Careers Sustainability Supplying EEO and Affirmative Action.",
+    "job_apply_link": "https://careers.abb/global/en/job/JR00053940/M-G-Field-Service-Technician",
+    "id": "abb-m-g-field-service-technician-location"
+  },
+  {
+    "employer_name": "ABB",
     "job_title": "Trade Compliance Analyst",
     "job_city": "Location Fort Smith",
     "job_state": "Arkansas",
@@ -1378,186 +1328,6 @@
     "job_description": "• Customer events News & media Who we are Innovation Careers Sustainability Supplying EEO and Affirmative Action.",
     "job_apply_link": "https://careers.abb/global/en/job/JR00053066/Trade-Compliance-Analyst",
     "id": "abb-trade-compliance-analyst-location-fort-smith"
-  },
-  {
-    "employer_name": "ABB",
-    "job_title": "Manufacturing Engineer",
-    "job_city": "Location Columbus",
-    "job_state": "Mississippi",
-    "job_posted_at": "1h",
-    "job_description": "• Customer events News & media Who we are Innovation Careers Sustainability Supplying EEO and Affirmative Action.",
-    "job_apply_link": "https://careers.abb/global/en/job/JR00054209/Manufacturing-Engineer",
-    "id": "abb-manufacturing-engineer-location-columbus"
-  },
-  {
-    "employer_name": "ABB",
-    "job_title": "R&D Engineer - Lighting Panels Care Engineer",
-    "job_city": "Available in one of 2 locations",
-    "job_state": "US",
-    "job_posted_at": "1h",
-    "job_description": "• Customer events News & media Who we are Innovation Careers Sustainability Supplying EEO and Affirmative Action.",
-    "job_apply_link": "https://careers.abb/global/en/job/JR00056337/R-D-Engineer-Lighting-Panels-Care-Engineer",
-    "id": "abb-r-d-engineer-lighting-panels-care-engineer-available-in-one-of-2-locations"
-  },
-  {
-    "employer_name": "ABB",
-    "job_title": "R&D Engineer - MV Switchgear",
-    "job_city": "Location Mebane",
-    "job_state": "North Carolina",
-    "job_posted_at": "1h",
-    "job_description": "• Customer events News & media Who we are Innovation Careers Sustainability Supplying EEO and Affirmative Action.",
-    "job_apply_link": "https://careers.abb/global/en/job/JR00054549/R-D-Engineer-MV-Switchgear",
-    "id": "abb-r-d-engineer-mv-switchgear-location-mebane"
-  },
-  {
-    "employer_name": "ABB",
-    "job_title": "Associate Project Engineer",
-    "job_city": "Location Mebane",
-    "job_state": "North Carolina",
-    "job_posted_at": "1h",
-    "job_description": "• Customer events News & media Who we are Innovation Careers Sustainability Supplying EEO and Affirmative Action.",
-    "job_apply_link": "https://careers.abb/global/en/job/JR00049161/Associate-Project-Engineer",
-    "id": "abb-associate-project-engineer-location-mebane"
-  },
-  {
-    "employer_name": "ABB",
-    "job_title": "Associate Mechanical Design Engineer",
-    "job_city": "Location Mebane",
-    "job_state": "North Carolina",
-    "job_posted_at": "1h",
-    "job_description": "• Customer events News & media Who we are Innovation Careers Sustainability Supplying EEO and Affirmative Action.",
-    "job_apply_link": "https://careers.abb/global/en/job/JR00052221/Associate-Mechanical-Design-Engineer",
-    "id": "abb-associate-mechanical-design-engineer-location-mebane"
-  },
-  {
-    "employer_name": "ABB",
-    "job_title": "ELSP- Buyer",
-    "job_city": "Location Mebane",
-    "job_state": "North Carolina",
-    "job_posted_at": "1h",
-    "job_description": "• Customer events News & media Who we are Innovation Careers Sustainability Supplying EEO and Affirmative Action.",
-    "job_apply_link": "https://careers.abb/global/en/job/JR00056839/ELSP-Buyer",
-    "id": "abb-elsp-buyer-location-mebane"
-  },
-  {
-    "employer_name": "ABB",
-    "job_title": "R&D Engineer",
-    "job_city": "Location Richmond",
-    "job_state": "Virginia",
-    "job_posted_at": "1h",
-    "job_description": "• Customer events News & media Who we are Innovation Careers Sustainability Supplying EEO and Affirmative Action.",
-    "job_apply_link": "https://careers.abb/global/en/job/JR00033927/R-D-Engineer",
-    "id": "abb-r-d-engineer-location-richmond"
-  },
-  {
-    "employer_name": "ABB",
-    "job_title": "R&D Engineer II -- Electromechanical Design",
-    "job_city": "Location Richmond",
-    "job_state": "Virginia",
-    "job_posted_at": "1h",
-    "job_description": "• Customer events News & media Who we are Innovation Careers Sustainability Supplying EEO and Affirmative Action.",
-    "job_apply_link": "https://careers.abb/global/en/job/JR00049012/R-D-Engineer-II-Electromechanical-Design",
-    "id": "abb-r-d-engineer-ii-electromechanical-design-location-richmond"
-  },
-  {
-    "employer_name": "ABB",
-    "job_title": "Quality Control Engineer",
-    "job_city": "Location Richmond",
-    "job_state": "Virginia",
-    "job_posted_at": "1h",
-    "job_description": "• Customer events News & media Who we are Innovation Careers Sustainability Supplying EEO and Affirmative Action.",
-    "job_apply_link": "https://careers.abb/global/en/job/JR00041357/Quality-Control-Engineer",
-    "id": "abb-quality-control-engineer-location-richmond"
-  },
-  {
-    "employer_name": "ABB",
-    "job_title": "R&D Power System Control Engineer",
-    "job_city": "Location Richmond",
-    "job_state": "Virginia",
-    "job_posted_at": "1h",
-    "job_description": "• Customer events News & media Who we are Innovation Careers Sustainability Supplying EEO and Affirmative Action.",
-    "job_apply_link": "https://careers.abb/global/en/job/JR00047750/R-D-Power-System-Control-Engineer",
-    "id": "abb-r-d-power-system-control-engineer-location-richmond"
-  },
-  {
-    "employer_name": "ABB",
-    "job_title": "Quality Technician",
-    "job_city": "Location Richmond",
-    "job_state": "Virginia",
-    "job_posted_at": "1h",
-    "job_description": "• Customer events News & media Who we are Innovation Careers Sustainability Supplying EEO and Affirmative Action.",
-    "job_apply_link": "https://careers.abb/global/en/job/JR00055485/Quality-Technician",
-    "id": "abb-quality-technician-location-richmond"
-  },
-  {
-    "employer_name": "ABB",
-    "job_title": "Field Service Engineer, Data Centers - ELSE",
-    "job_city": "Available in one of 5 locations",
-    "job_state": "US",
-    "job_posted_at": "1h",
-    "job_description": "• Customer events News & media Who we are Innovation Careers Sustainability Supplying EEO and Affirmative Action.",
-    "job_apply_link": "https://careers.abb/global/en/job/JR00046427/Field-Service-Engineer-Data-Centers-ELSE",
-    "id": "abb-field-service-engineer-data-centers-else-available-in-one-of-5-locations"
-  },
-  {
-    "employer_name": "ABB",
-    "job_title": "Grid Resilience and DC Distribution Engineer",
-    "job_city": "Location Raleigh",
-    "job_state": "North Carolina",
-    "job_posted_at": "1h",
-    "job_description": "• Customer events News & media Who we are Innovation Careers Sustainability Supplying EEO and Affirmative Action.",
-    "job_apply_link": "https://careers.abb/global/en/job/JR00056994/Grid-Resilience-and-DC-Distribution-Engineer",
-    "id": "abb-grid-resilience-and-dc-distribution-engineer-location-raleigh"
-  },
-  {
-    "employer_name": "ABB",
-    "job_title": "Power Electronics Scientist",
-    "job_city": "Location Raleigh",
-    "job_state": "North Carolina",
-    "job_posted_at": "1h",
-    "job_description": "• Customer events News & media Who we are Innovation Careers Sustainability Supplying EEO and Affirmative Action.",
-    "job_apply_link": "https://careers.abb/global/en/job/JR00046300/Power-Electronics-Scientist",
-    "id": "abb-power-electronics-scientist-location-raleigh"
-  },
-  {
-    "employer_name": "ABB",
-    "job_title": "Software Developer",
-    "job_city": "Location Pinetops",
-    "job_state": "North Carolina",
-    "job_posted_at": "1h",
-    "job_description": "• Customer events News & media Who we are Innovation Careers Sustainability Supplying EEO and Affirmative Action.",
-    "job_apply_link": "https://careers.abb/global/en/job/JR00054543/Software-Developer",
-    "id": "abb-software-developer-location-pinetops"
-  },
-  {
-    "employer_name": "ABB",
-    "job_title": "Production Engineering Technician - 2nd shift",
-    "job_city": "Location Pinetops",
-    "job_state": "North Carolina",
-    "job_posted_at": "1h",
-    "job_description": "• Customer events News & media Who we are Innovation Careers Sustainability Supplying EEO and Affirmative Action.",
-    "job_apply_link": "https://careers.abb/global/en/job/JR00052187/Production-Engineering-Technician-2nd-shift",
-    "id": "abb-production-engineering-technician-2nd-shift-location-pinetops"
-  },
-  {
-    "employer_name": "ABB",
-    "job_title": "Production Engineering Technician - 3rd shift",
-    "job_city": "Location Pinetops",
-    "job_state": "North Carolina",
-    "job_posted_at": "1h",
-    "job_description": "• Customer events News & media Who we are Innovation Careers Sustainability Supplying EEO and Affirmative Action.",
-    "job_apply_link": "https://careers.abb/global/en/job/JR00052188/Production-Engineering-Technician-3rd-shift",
-    "id": "abb-production-engineering-technician-3rd-shift-location-pinetops"
-  },
-  {
-    "employer_name": "ABB",
-    "job_title": "R&D Engineer",
-    "job_city": "Location Bloomfield",
-    "job_state": "Connecticut",
-    "job_posted_at": "1h",
-    "job_description": "• Customer events News & media Who we are Innovation Careers Sustainability Supplying EEO and Affirmative Action.",
-    "job_apply_link": "https://careers.abb/global/en/job/JR00051230/R-D-Engineer",
-    "id": "abb-r-d-engineer-location-bloomfield"
   },
   {
     "employer_name": "ABB",
@@ -1571,11 +1341,21 @@
   },
   {
     "employer_name": "ABB",
+    "job_title": "Digital Engineer - Process Performance Optimization",
+    "job_city": "Available in one of 2 locations",
+    "job_state": "US",
+    "job_posted_at": "1h",
+    "job_description": "• Customer events News & media Who we are Innovation Careers Sustainability Supplying EEO and Affirmative Action.",
+    "job_apply_link": "https://careers.abb/global/en/job/JR00046431/Digital-Engineer-Process-Performance-Optimization",
+    "id": "abb-digital-engineer-process-performance-optimization-available-in-one-of-2-locations"
+  },
+  {
+    "employer_name": "ABB",
     "job_title": "Associate Project Engineer",
     "job_city": "Location Houston",
     "job_state": "Texas",
     "job_posted_at": "1h",
-    "job_description": "• Support the physical and electronic setup, modification, and configuration of computers and system networks to meet customer and contract requirements.\n• Assist proposal teams with estimating labor hours and equipment requirements, and provide on-site commissioning support.\n• Supplemental benefits – 100% employee paid (Accident insurance, hospital indemnity, critical illness, pet insuranceParental Leave – up to 6 weeksEmployee Assistance ProgramHealth Advocate support resources for mental/behavioral health, general health navigation and virtual health, and infertility/adoptionEmployee discount program Bachelor’s degree in Electrical Engineering, Computer Engineering, or another engineering discipline.\n• Less than a year experience required configuring computer systems and/or networks.\n• Knowledge of and/or experience administering Information Systems and virtual environments is preferred.\n• Solid technical knowledge of Windows configuration and administration, operating system fundamentals, and network components and infrastructure, including networking hardware and basic networking theory, preferred.\n• Expertise in virtualization, routing, and firewalls preferred.\n• Strong communication, teamwork, and leadership skills.",
+    "job_description": "• Customer events News & media Who we are Innovation Careers Sustainability Supplying EEO and Affirmative Action.",
     "job_apply_link": "https://careers.abb/global/en/job/JR00050950/Associate-Project-Engineer",
     "id": "abb-associate-project-engineer-location-houston"
   },
@@ -1601,13 +1381,93 @@
   },
   {
     "employer_name": "ABB",
+    "job_title": "System Drives Field Service Technician",
+    "job_city": "Location",
+    "job_state": "United States of America",
+    "job_posted_at": "1h",
+    "job_description": "• Customer events News & media Who we are Innovation Careers Sustainability Supplying EEO and Affirmative Action.",
+    "job_apply_link": "https://careers.abb/global/en/job/JR00034560/System-Drives-Field-Service-Technician",
+    "id": "abb-system-drives-field-service-technician-location"
+  },
+  {
+    "employer_name": "ABB",
+    "job_title": "Manufacturing Process Engineer - 2nd Shift",
+    "job_city": "Location Senatobia",
+    "job_state": "Mississippi",
+    "job_posted_at": "1h",
+    "job_description": "• Customer events News & media Who we are Innovation Careers Sustainability Supplying EEO and Affirmative Action.",
+    "job_apply_link": "https://careers.abb/global/en/job/JR00042125/Manufacturing-Process-Engineer-2nd-Shift",
+    "id": "abb-manufacturing-process-engineer-2nd-shift-location-senatobia"
+  },
+  {
+    "employer_name": "ABB",
+    "job_title": "Lean Challenge Manufacturing Intern - Summer",
+    "job_city": "Location Selmer",
+    "job_state": "Tennessee",
+    "job_posted_at": "1h",
+    "job_description": "• Customer events News & media Who we are Innovation Careers Sustainability Supplying EEO and Affirmative Action.",
+    "job_apply_link": "https://careers.abb/global/en/job/JR00056233/Lean-Challenge-Manufacturing-Intern-Summer-2027",
+    "id": "abb-lean-challenge-manufacturing-intern-summer-location-selmer"
+  },
+  {
+    "employer_name": "ABB",
+    "job_title": "Manufacturing Engineer",
+    "job_city": "Location Columbus",
+    "job_state": "Mississippi",
+    "job_posted_at": "1h",
+    "job_description": "• Customer events News & media Who we are Innovation Careers Sustainability Supplying EEO and Affirmative Action.",
+    "job_apply_link": "https://careers.abb/global/en/job/JR00054209/Manufacturing-Engineer",
+    "id": "abb-manufacturing-engineer-location-columbus"
+  },
+  {
+    "employer_name": "ABB",
+    "job_title": "Associate Demand Field Service Technician",
+    "job_city": "Location Cleveland",
+    "job_state": "Ohio",
+    "job_posted_at": "1h",
+    "job_description": "• Customer events News & media Who we are Innovation Careers Sustainability Supplying EEO and Affirmative Action.",
+    "job_apply_link": "https://careers.abb/global/en/job/JR00037045/Associate-Demand-Field-Service-Technician",
+    "id": "abb-associate-demand-field-service-technician-location-cleveland"
+  },
+  {
+    "employer_name": "ABB",
+    "job_title": "QCS Field Service Technician -Spring Grove PA",
+    "job_city": "Location",
+    "job_state": "United States of America",
+    "job_posted_at": "1h",
+    "job_description": "• Customer events News & media Who we are Innovation Careers Sustainability Supplying EEO and Affirmative Action.",
+    "job_apply_link": "https://careers.abb/global/en/job/JR00050777/QCS-Field-Service-Technician-Spring-Grove-PA",
+    "id": "abb-qcs-field-service-technician-spring-grove-pa-location"
+  },
+  {
+    "employer_name": "ABB",
     "job_title": "Software Engineer (Full Stack / Electrification Service Software)",
     "job_city": "Location Xiamen",
     "job_state": "Fujian",
     "job_posted_at": "1h",
-    "job_description": "• Bachelor's degree or above in Computer Science, Software Engineering or a related major, or equivalent engineering capability.\n• 5+ years of software engineering experience, plus production delivery experience in complex B2B or industrial software.\n• Solid backend engineering and architecture skills.\n• AI product delivery experience, with capabilities in evaluation, permissions, citations and latency design.\n• Experience delivering in customer intranet, private cloud, weak-network or offline environments.\n• Good problem analysis and solving skills, result orientation and teamwork.\n• Able to propose innovative solutions based on project needs.\n• Fluent English/Chinse communication Customer events News & media Who we are Innovation Careers Sustainability Supplying EEO and Affirmative Action Asset management, condition monitoring, field service, energy management or industrial IoT product experience.",
+    "job_description": "• Customer events News & media Who we are Innovation Careers Sustainability Supplying EEO and Affirmative Action.",
     "job_apply_link": "https://careers.abb/global/en/job/JR00053489/Software-Engineer-Full-Stack-Electrification-Service-Software",
     "id": "abb-software-engineer-full-stack-electrification-service-software-location-xiamen"
+  },
+  {
+    "employer_name": "ABB",
+    "job_title": "Software Developer",
+    "job_city": "Location Pinetops",
+    "job_state": "North Carolina",
+    "job_posted_at": "1h",
+    "job_description": "• Customer events News & media Who we are Innovation Careers Sustainability Supplying EEO and Affirmative Action.",
+    "job_apply_link": "https://careers.abb/global/en/job/JR00054543/Software-Developer",
+    "id": "abb-software-developer-location-pinetops"
+  },
+  {
+    "employer_name": "ABB",
+    "job_title": "IS Solution Engineer for Integration",
+    "job_city": "Available in one of 2 locations",
+    "job_state": "US",
+    "job_posted_at": "1h",
+    "job_description": "• Customer events News & media Who we are Innovation Careers Sustainability Supplying EEO and Affirmative Action.",
+    "job_apply_link": "https://careers.abb/global/en/job/JR00054770/IS-Solution-Engineer-for-Integration",
+    "id": "abb-is-solution-engineer-for-integration-available-in-one-of-2-locations"
   },
   {
     "employer_name": "ABB",
@@ -1615,7 +1475,7 @@
     "job_city": "Location Saint Neots",
     "job_state": "Cambridgeshire",
     "job_posted_at": "1h",
-    "job_description": "• Degree in Electronic Engineering or another relevant technical disciplineYou have at least two years of experience in electronic hardware and embedded software development, with experience in measurement product designExperience of analog and digital electronic hardware designPractical experience in soldering & prototypingExperience of embedded programming in C.\n• Python, C++, C#, LabView would be considered an advantage.\n• You are comfortable communicating in English, both written and spoken.\n• You are eligible to work in the United Kingdom.\n• Customer events News & media Who we are Innovation Careers Sustainability Supplying EEO and Affirmative Action Designing, developing, and testing industrial products, including electronic hardware and embedded software solutions.\n• Developing embedded software in C and C++ using real-time operating systems.\n• Creating electronic schematics and PCB layouts using Altium CADEnsuring products and documentation meet internal and external standardsSupporting existing products through component lifecycle management, root cause analysis, troubleshooting, and technical improvements.\n• Planning, documenting, and delivering engineering work while maintaining compliance with quality, safety, environmental, and ethical standards.",
+    "job_description": "• Customer events News & media Who we are Innovation Careers Sustainability Supplying EEO and Affirmative Action.",
     "job_apply_link": "https://careers.abb/global/en/job/JR00050786/Electronics-Embedded-Software-Engineer",
     "id": "abb-electronics-embedded-software-engineer-location-saint-neots"
   },
@@ -1625,7 +1485,7 @@
     "job_city": "Available in one of 2 locations",
     "job_state": "US",
     "job_posted_at": "1h",
-    "job_description": "• An academic background in computer science, software engineering, artificial intelligence, or a related field, or equivalent practical skills.\n• One to three years of experience in software development, data applications, or AI-related work.\n• Outstanding recent graduates with equivalent practical skills will also be considered.\n• Strong problem-solving, proactive learning, documentation, and business communication skills.\n• Identify business needs across departments within the Hub’s three MUs and deliver AI applications that create tangible business value.\n• Customer events News & media Who we are Innovation Careers Sustainability Supplying EEO and Affirmative Action Compare approved cloud-based and locally deployed models in terms of task performance, latency, cost, data handling requirements, and maintenance needs.\n• Ensure that the platform and applications strictly comply with data compliance requirements.\n• Engage with business departments to clarify target users, data requirements, scope, constraints, and acceptance criteria.",
+    "job_description": "• Customer events News & media Who we are Innovation Careers Sustainability Supplying EEO and Affirmative Action.",
     "job_apply_link": "https://careers.abb/global/en/job/JR00055965/AI-Application-Engineer",
     "id": "abb-ai-application-engineer-available-in-one-of-2-locations"
   },
@@ -1638,6 +1498,126 @@
     "job_description": "• Customer events News & media Who we are Innovation Careers Sustainability Supplying EEO and Affirmative Action.",
     "job_apply_link": "https://careers.abb/global/en/job/JR00047028/Research-Scientist-in-Operational-Technology-OT-Cybersecurity-80-100",
     "id": "abb-research-scientist-in-operational-technology-ot-cybersecurity-80-100-location-baden-daettwil"
+  },
+  {
+    "employer_name": "ABB",
+    "job_title": "R&D Control Engineer",
+    "job_city": "Location Dalmine",
+    "job_state": "Bergamo",
+    "job_posted_at": "1h",
+    "job_description": "• Customer events News & media Who we are Innovation Careers Sustainability Supplying EEO and Affirmative Action.",
+    "job_apply_link": "https://careers.abb/global/en/job/JR00055411/R-D-Control-Engineer",
+    "id": "abb-r-d-control-engineer-location-dalmine"
+  },
+  {
+    "employer_name": "ABB",
+    "job_title": "Power Electronics Support Engineer (f/m/d)",
+    "job_city": "Location Minden",
+    "job_state": "North Rhine-Westphalia",
+    "job_posted_at": "1h",
+    "job_description": "• Customer events News & media Who we are Innovation Careers Sustainability Supplying EEO and Affirmative Action.",
+    "job_apply_link": "https://careers.abb/global/en/job/JR00056454/Power-Electronics-Support-Engineer-f-m-d",
+    "id": "abb-power-electronics-support-engineer-f-m-d-location-minden"
+  },
+  {
+    "employer_name": "ABB",
+    "job_title": "Working student (m/f/d) in the Development of Pole Parts",
+    "job_city": "Location Ratingen",
+    "job_state": "North Rhine-Westphalia",
+    "job_posted_at": "1h",
+    "job_description": "• Customer events News & media Who we are Innovation Careers Sustainability Supplying EEO and Affirmative Action.",
+    "job_apply_link": "https://careers.abb/global/en/job/JR00046368/Working-student-m-f-d-in-the-Development-of-Pole-Parts",
+    "id": "abb-working-student-m-f-d-in-the-development-of-pole-parts-location-ratingen"
+  },
+  {
+    "employer_name": "ABB",
+    "job_title": "Grid Resilience and DC Distribution Engineer",
+    "job_city": "Location Raleigh",
+    "job_state": "North Carolina",
+    "job_posted_at": "1h",
+    "job_description": "• Customer events News & media Who we are Innovation Careers Sustainability Supplying EEO and Affirmative Action.",
+    "job_apply_link": "https://careers.abb/global/en/job/JR00056994/Grid-Resilience-and-DC-Distribution-Engineer",
+    "id": "abb-grid-resilience-and-dc-distribution-engineer-location-raleigh"
+  },
+  {
+    "employer_name": "ABB",
+    "job_title": "Test Automation Engineer",
+    "job_city": "Location Hangzhou",
+    "job_state": "Zhejiang",
+    "job_posted_at": "1h",
+    "job_description": "• Customer events News & media Who we are Innovation Careers Sustainability Supplying EEO and Affirmative Action.",
+    "job_apply_link": "https://careers.abb/global/en/job/JR00050709/Test-Automation-Engineer",
+    "id": "abb-test-automation-engineer-location-hangzhou"
+  },
+  {
+    "employer_name": "ABB",
+    "job_title": "Computer Engineering Intern - Summer",
+    "job_city": "Location Greenville",
+    "job_state": "South Carolina",
+    "job_posted_at": "1h",
+    "job_description": "• Customer events News & media Who we are Innovation Careers Sustainability Supplying EEO and Affirmative Action.",
+    "job_apply_link": "https://careers.abb/global/en/job/JR00048883/Computer-Engineering-Intern-Summer-2027",
+    "id": "abb-computer-engineering-intern-summer-location-greenville"
+  },
+  {
+    "employer_name": "ABB",
+    "job_title": "Robotics Applications Engineer",
+    "job_city": "Location Sant Quirze del Valles",
+    "job_state": "Barcelona",
+    "job_posted_at": "1h",
+    "job_description": "• Customer events News & media Who we are Innovation Careers Sustainability Supplying EEO and Affirmative Action.",
+    "job_apply_link": "https://careers.abb/global/en/job/JR00037569/Robotics-Applications-Engineer",
+    "id": "abb-robotics-applications-engineer-location-sant-quirze-del-valles"
+  },
+  {
+    "employer_name": "ABB",
+    "job_title": "Graduate Project Engineer",
+    "job_city": "Location Saint Neots",
+    "job_state": "Cambridgeshire",
+    "job_posted_at": "1h",
+    "job_description": "• Customer events News & media Who we are Innovation Careers Sustainability Supplying EEO and Affirmative Action.",
+    "job_apply_link": "https://careers.abb/global/en/job/JR00056827/Graduate-Project-Engineer",
+    "id": "abb-graduate-project-engineer-location-saint-neots"
+  },
+  {
+    "employer_name": "ABB",
+    "job_title": "R&D Hardware Developer (f/m/d) – Functional Safety & Embedded Systems",
+    "job_city": "Available in one of 2 locations",
+    "job_state": "US",
+    "job_posted_at": "1h",
+    "job_description": "• Customer events News & media Who we are Innovation Careers Sustainability Supplying EEO and Affirmative Action.",
+    "job_apply_link": "https://careers.abb/global/en/job/JR00054882/R-D-Hardware-Developer-f-m-d-Functional-Safety-Embedded-Systems",
+    "id": "abb-r-d-hardware-developer-f-m-d-functional-safety-embedded-systems-available-in-one-of-2-locations"
+  },
+  {
+    "employer_name": "ABB",
+    "job_title": "Trainee/Project Support - Talent Pool",
+    "job_city": "Available in one of 2 locations",
+    "job_state": "US",
+    "job_posted_at": "1h",
+    "job_description": "• Customer events News & media Who we are Innovation Careers Sustainability Supplying EEO and Affirmative Action.",
+    "job_apply_link": "https://careers.abb/global/en/job/JR00025610/Trainee-Project-Support-Talent-Pool",
+    "id": "abb-trainee-project-support-talent-pool-available-in-one-of-2-locations"
+  },
+  {
+    "employer_name": "ABB",
+    "job_title": "R&D Engineer",
+    "job_city": "Location Nashik",
+    "job_state": "Mahārāshtra",
+    "job_posted_at": "1h",
+    "job_description": "• Customer events News & media Who we are Innovation Careers Sustainability Supplying EEO and Affirmative Action.",
+    "job_apply_link": "https://careers.abb/global/en/job/JR00044810/R-D-Engineer",
+    "id": "abb-r-d-engineer-location-nashik"
+  },
+  {
+    "employer_name": "ABB",
+    "job_title": "AI Research & Development Engineer (f/m/d)",
+    "job_city": "Location Mannheim",
+    "job_state": "Baden-Wurttemberg",
+    "job_posted_at": "1h",
+    "job_description": "• Customer events News & media Who we are Innovation Careers Sustainability Supplying EEO and Affirmative Action.",
+    "job_apply_link": "https://careers.abb/global/en/job/JR00056055/AI-Research-Development-Engineer-f-m-d",
+    "id": "abb-ai-research-development-engineer-f-m-d-location-mannheim"
   },
   {
     "employer_name": "Apple",
@@ -1661,23 +1641,23 @@
   },
   {
     "employer_name": "Apple",
-    "job_title": "Software Engineer, Commerce Engineering",
-    "job_city": "Seattle",
+    "job_title": "Finance Software Engineer",
+    "job_city": "Austin",
     "job_state": "US",
-    "job_posted_at": "3d",
-    "job_description": "• Minimum Qualifications2+ years of experience developing large-scale applications using object-oriented languagesProficiency in Java or a comparable object-oriented languageUnderstanding of relational databases and data-modeling techniquesAbility to work independently and drive projects from inception through production deploymentStrong written and verbal communication skills for effective collaboration in cross-functional environmentsExperience building, debugging, or maintaining distributed or high-scale backend systemsBS in Computer Science or equivalent.",
-    "job_apply_link": "https://jobs.apple.com/en-us/details/200702797-3337/software-engineer-commerce-engineering?team=SFTWR",
-    "id": "apple-software-engineer-commerce-engineering-seattle"
+    "job_posted_at": "1w",
+    "job_description": "• Minimum QualificationsUndergraduate or Masters degree in Computer Science, MIS, Engineering, Mathematics orother quantitative discipline required5+ years relevant software engineering experienceSolid technical foundation and experience with designing, developing, testing, deploying andsupporting applications and automation solutions, preferably in a highly agile environmentStrong knowledge of Software Development Lifecycle and Software Quality Control in anAgile environmentDemonstrated proficiency with: Web development with LAMP (Linux, Apache, Mysql, PHPand alternatives), Knowledge of JavaScript libraries (React, VueJS), Object-orientedprogramming languages (Python), SQL and the ability to analyze and operate on very largedata sets, APIs and Microservices (GraphQL, REST), Relational Databases (MySQL, Postgres,etc), Unix Shell Scripting, Code management on Git.",
+    "job_apply_link": "https://jobs.apple.com/en-us/details/200699584-0157/finance-software-engineer?team=CORSV",
+    "id": "apple-finance-software-engineer-austin"
   },
   {
     "employer_name": "Apple",
-    "job_title": "Software Engineer, Accessibility",
+    "job_title": "Systems Software Engineer",
     "job_city": "Cupertino",
     "job_state": "US",
-    "job_posted_at": "1w",
-    "job_description": "• Minimum QualificationsBachelor of Science in Computer Science3+ years of relevant work experienceExperience with at least one of the following languages and related development tools: Objective C, Swift, C++, or CAbility to create and understand maintain and perform Object-Oriented software designs.",
-    "job_apply_link": "https://jobs.apple.com/en-us/details/200700596-0836/software-engineer-accessibility?team=SFTWR",
-    "id": "apple-software-engineer-accessibility-cupertino"
+    "job_posted_at": "3w",
+    "job_description": "• Minimum QualificationsBachelor's degree in Computer Science, Computer Engineering, or a related field, or equivalent practical experience.\n• Experience building, debugging, and shipping production-quality software.\n• Strong data analysis skills, with the ability to draw clear conclusions from real-world data and use them to guide decisions.\n• Experience using AI coding tools as part of your regular workflow, with the ability to critically review, verify, and debug AI-generated code.\n• Strong foundation in operating systems, computer architecture, data structures, and algorithms.\n• Proficiency in at least one programming language such as C, C++, or Swift.\n• Eagerness to learn how complex software systems work and how they interact with the systems around them.",
+    "job_apply_link": "https://jobs.apple.com/en-us/details/200697244-0836/systems-software-engineer?team=SFTWR",
+    "id": "apple-systems-software-engineer-cupertino"
   },
   {
     "employer_name": "Apple",
@@ -1688,16 +1668,6 @@
     "job_description": "• Minimum QualificationsBS in CS/CE/EE and 0-2 years of software engineer career experienceExpertise in at least one of C++/Objective-C/SwiftExperience developing drivers/applications in Unix, Linux, or macOS.",
     "job_apply_link": "https://jobs.apple.com/en-us/details/200700499-3543/systems-software-engineer?team=HRDWR",
     "id": "apple-systems-software-engineer-san-diego"
-  },
-  {
-    "employer_name": "Apple",
-    "job_title": "Software Engineer (Platform Software Engineer), G&A Solutions Engineering (GSE)",
-    "job_city": "",
-    "job_state": "US",
-    "job_posted_at": "2w",
-    "job_description": "• Minimum Qualifications4 years of professional backend or platform engineering, building scalable distributed systems4 years experience in building or contributing to components of a configuration-driven or metadata-driven platform used by multiple teams: metadata models, multi-tenancy, extensibility and versioned APIs4 years of professional development in TypeScript or Java (21+) and Spring Boot (or equivalent), microservices patterns and async programming: virtual threads, coroutines or reactive programming4 years of working knowledge of distributed systems: consistency, fault tolerance, partitioning and failure-mode analysisBS/MS in Computer Science, Computer Engineering, or a related field, or equivalent practical experience.",
-    "job_apply_link": "https://jobs.apple.com/en-us/details/200693547-0240/software-engineer-platform-software-engineer-g-a-solutions-engineering-gse?team=SFTWR",
-    "id": "apple-software-engineer-platform-software-engineer-g-a-solutions-engineering-gse-"
   },
   {
     "employer_name": "Apple",
@@ -1732,12 +1702,32 @@
   {
     "employer_name": "Apple",
     "job_title": "Software Engineer: DevOps/Automation Engineer",
+    "job_city": "Cupertino",
+    "job_state": "US",
+    "job_posted_at": "2w",
+    "job_description": "• Minimum QualificationsBS in Computer Science or related field and 10+ yrs of relevant industry experience.",
+    "job_apply_link": "https://jobs.apple.com/en-us/details/200698779-0836/software-engineer-devops-automation-engineer?team=HRDWR",
+    "id": "apple-software-engineer-devops-automation-engineer-cupertino"
+  },
+  {
+    "employer_name": "Apple",
+    "job_title": "Software Engineer: DevOps/Automation Engineer",
     "job_city": "San Diego",
     "job_state": "US",
     "job_posted_at": "2w",
     "job_description": "• Minimum QualificationsBS in Computer Science or related field and 10+ yrs of relevant industry experience.",
     "job_apply_link": "https://jobs.apple.com/en-us/details/200698779-3543/software-engineer-devops-automation-engineer?team=HRDWR",
     "id": "apple-software-engineer-devops-automation-engineer-san-diego"
+  },
+  {
+    "employer_name": "Apple",
+    "job_title": "Software Engineer: DevOps/Automation Engineer",
+    "job_city": "Austin",
+    "job_state": "US",
+    "job_posted_at": "2w",
+    "job_description": "• Minimum QualificationsBS in Computer Science or related field and 10+ yrs of relevant industry experience.",
+    "job_apply_link": "https://jobs.apple.com/en-us/details/200698779-0157/software-engineer-devops-automation-engineer?team=HRDWR",
+    "id": "apple-software-engineer-devops-automation-engineer-austin"
   },
   {
     "employer_name": "Apple",
@@ -1751,13 +1741,23 @@
   },
   {
     "employer_name": "Apple",
-    "job_title": "Software Engineer, cloudOS Services",
-    "job_city": "Seattle",
+    "job_title": "Software Engineer, Accessibility",
+    "job_city": "Cupertino",
     "job_state": "US",
     "job_posted_at": "1w",
-    "job_description": "• Minimum Qualifications5+ years of software engineering experienceProficiency with at least one general purpose programming/scripting language such as Go or PythonFamiliarity with orchestration tools such as Docker, Nomad, KubernetesExperience with macOS, another UNIX variant, or LinuxExperience with large server deployments (in remote locations is a plus)Ability to collaborate effectively with teams located in different geographies and time zonesB.\n• In Computer Engineering or Computer Science.",
-    "job_apply_link": "https://jobs.apple.com/en-us/details/200699891-3337/software-engineer-cloudos-services?team=SFTWR",
-    "id": "apple-software-engineer-cloudos-services-seattle"
+    "job_description": "• Minimum QualificationsBachelor of Science in Computer Science3+ years of relevant work experienceExperience with at least one of the following languages and related development tools: Objective C, Swift, C++, or CAbility to create and understand maintain and perform Object-Oriented software designs.",
+    "job_apply_link": "https://jobs.apple.com/en-us/details/200700596-0836/software-engineer-accessibility?team=SFTWR",
+    "id": "apple-software-engineer-accessibility-cupertino"
+  },
+  {
+    "employer_name": "Apple",
+    "job_title": "System Software Performance Engineer, Home Platforms Software",
+    "job_city": "Cupertino",
+    "job_state": "US",
+    "job_posted_at": "1w",
+    "job_description": "• Minimum Qualifications5+ years of professional software engineering experience, ideally including OS-level or performance engineering work.\n• Strong C, C++ or Objective-C programming skills.\n• Experience with Python, full stack and cloud technologies to build performance frameworks and infrastructure.\n• Experience drawing conclusions from large amounts of data and presenting them to engineering leadership.\n• Bachelor’s degree in Computer Science or a related field, or equivalent work experience.\n• 10+ years of relevant industry experience.\n• Strong understanding of low-level hardware-software interaction.\n• Broad understanding of OS architecture, from kernel to user interface.",
+    "job_apply_link": "https://jobs.apple.com/en-us/details/200699620-0836/system-software-performance-engineer-home-platforms-software?team=SFTWR",
+    "id": "apple-system-software-performance-engineer-home-platforms-software-cupertino"
   },
   {
     "employer_name": "Apple",
@@ -1791,16 +1791,6 @@
   },
   {
     "employer_name": "Apple",
-    "job_title": "Software Engineer, Apple Services Engineering",
-    "job_city": "Seattle",
-    "job_state": "US",
-    "job_posted_at": "3w",
-    "job_description": "• Minimum Qualifications3+ years of industry experience developing software in Java, C, or C++Experience working with distributed NoSQL and relational database technologiesExpertise in synchronous and asynchronous network application I/O frameworksExpertise in programming in concurrent and multi-threaded environmentsIndustry experience building and operating large-scale multi-tiered distributed systemsBachelor’s degree in an engineering-related field or equivalent related experience.",
-    "job_apply_link": "https://jobs.apple.com/en-us/details/200697977-3337/software-engineer-apple-services-engineering?team=SFTWR",
-    "id": "apple-software-engineer-apple-services-engineering-seattle"
-  },
-  {
-    "employer_name": "Apple",
     "job_title": "Software Engineer, Applied Networking Security",
     "job_city": "San Diego",
     "job_state": "US",
@@ -1811,6 +1801,16 @@
   },
   {
     "employer_name": "Apple",
+    "job_title": "Software Engineer, Enterprise Technology Services",
+    "job_city": "Austin",
+    "job_state": "US",
+    "job_posted_at": "2w",
+    "job_description": "• Minimum Qualifications3+ years experience in application development with proven track record of developing highly reliable and scalable systems.\n• Experience in building solutions using GenAI.\n• Strong analysis, problem solving, and troubleshooting skillsExperience in Customizing Automation solutions - Gen AI, Process Automation platforms to function effectively in the business function's unique environment.\n• Experience as a technical thought leader, influencing leadership decision-making through data-driven insights and executive storytelling.\n• Good understanding of object oriented techniques, algorithms, Java design patterns and reusable component design.",
+    "job_apply_link": "https://jobs.apple.com/en-us/details/200647370-0157/software-engineer-enterprise-technology-services?team=SFTWR",
+    "id": "apple-software-engineer-enterprise-technology-services-austin"
+  },
+  {
+    "employer_name": "Apple",
     "job_title": "Incubation Software Engineer - Proactive",
     "job_city": "Cupertino",
     "job_state": "US",
@@ -1818,6 +1818,16 @@
     "job_description": "• Minimum QualificationsStrong software engineering fundamentals and systems design skills.\n• Experience developing applications or frameworks using Apple technologies.\n• Strong collaboration and communication skillsAbility to work effectively in ambiguous and exploratory environments.",
     "job_apply_link": "https://jobs.apple.com/en-us/details/200698026-0836/incubation-software-engineer-proactive?team=SFTWR",
     "id": "apple-incubation-software-engineer-proactive-cupertino"
+  },
+  {
+    "employer_name": "Apple",
+    "job_title": "Software Engineer - Storage Substrate",
+    "job_city": "San Francisco",
+    "job_state": "US",
+    "job_posted_at": "2w",
+    "job_description": "• Minimum QualificationsStrong problem-solving skills rooted in data structures, distributed systems, and concurrency.\n• 3+ years of professional experience building and operating distributed systems.\n• Excellent written and verbal communication skills.\n• BS in Computer Science, or equivalent experience.\n• Demonstrated ownership and history of delivering production systems.\n• Proficiency in one or more systems languages: Java, Rust, asynchronous and thread-safe programming.",
+    "job_apply_link": "https://jobs.apple.com/en-us/details/200691280-3577/software-engineer-storage-substrate?team=SFTWR",
+    "id": "apple-software-engineer-storage-substrate-san-francisco"
   },
   {
     "employer_name": "Apple",
@@ -1841,6 +1851,36 @@
   },
   {
     "employer_name": "Apple",
+    "job_title": "AR/VR Software Engineer - Spatial System UI, Vision Products Software",
+    "job_city": "Boulder",
+    "job_state": "US",
+    "job_posted_at": "1w",
+    "job_description": "• Minimum QualificationsBS in Computer Science or equivalent experience0-3 years of professional software development experienceExperience with Swift through internships, projects, or professional workExperience building UI with SwiftUI or UIKitComfortable and eager to use AI and agentic development tools in your daily work, with the judgment to review, test, and own the code they help produceStrong communication and collaboration skillsAttention to detail, creativity, and passion for craft.",
+    "job_apply_link": "https://jobs.apple.com/en-us/details/200696147-0365/ar-vr-software-engineer-spatial-system-ui-vision-products-software?team=SFTWR",
+    "id": "apple-ar-vr-software-engineer-spatial-system-ui-vision-products-software-boulder"
+  },
+  {
+    "employer_name": "Apple",
+    "job_title": "Software Engineer, cloudOS Services",
+    "job_city": "Seattle",
+    "job_state": "US",
+    "job_posted_at": "1w",
+    "job_description": "• Minimum Qualifications5+ years of software engineering experienceProficiency with at least one general purpose programming/scripting language such as Go or PythonFamiliarity with orchestration tools such as Docker, Nomad, KubernetesExperience with macOS, another UNIX variant, or LinuxExperience with large server deployments (in remote locations is a plus)Ability to collaborate effectively with teams located in different geographies and time zonesB.\n• In Computer Engineering or Computer Science.",
+    "job_apply_link": "https://jobs.apple.com/en-us/details/200699891-3337/software-engineer-cloudos-services?team=SFTWR",
+    "id": "apple-software-engineer-cloudos-services-seattle"
+  },
+  {
+    "employer_name": "Apple",
+    "job_title": "Web UI Software Engineer",
+    "job_city": "Cupertino",
+    "job_state": "US",
+    "job_posted_at": "3w",
+    "job_description": "• Minimum Qualifications3+ years delivering production-grade, customer-facing web software with measurable quality and performance outcomesAdvanced proficiency in TypeScript and modern JavaScript frameworks applied in production environmentsDemonstrated ability to drive ambiguous deliverables independently, with accountability at milestones rather than requiring step-by-step directionSolid grounding in CS fundamentals — algorithms, data structures, system design — applied to real architectural decisionsBachelors degree in engineering or computer science or relevant experience required.",
+    "job_apply_link": "https://jobs.apple.com/en-us/details/200697725-0836/web-ui-software-engineer?team=SFTWR",
+    "id": "apple-web-ui-software-engineer-cupertino"
+  },
+  {
+    "employer_name": "Apple",
     "job_title": "Software Development Engineer in Test",
     "job_city": "Cupertino",
     "job_state": "US",
@@ -1851,13 +1891,13 @@
   },
   {
     "employer_name": "Apple",
-    "job_title": "AR/VR Software Engineer - Spatial System UI, Vision Products Software",
-    "job_city": "Boulder",
+    "job_title": "Software Quality Engineer, Retail Engineering, IS&T",
+    "job_city": "Austin",
     "job_state": "US",
-    "job_posted_at": "1w",
-    "job_description": "• Minimum QualificationsBS in Computer Science or equivalent experience0-3 years of professional software development experienceExperience with Swift through internships, projects, or professional workExperience building UI with SwiftUI or UIKitComfortable and eager to use AI and agentic development tools in your daily work, with the judgment to review, test, and own the code they help produceStrong communication and collaboration skillsAttention to detail, creativity, and passion for craft.",
-    "job_apply_link": "https://jobs.apple.com/en-us/details/200696147-0365/ar-vr-software-engineer-spatial-system-ui-vision-products-software?team=SFTWR",
-    "id": "apple-ar-vr-software-engineer-spatial-system-ui-vision-products-software-boulder"
+    "job_posted_at": "2w",
+    "job_description": "• Minimum QualificationsBachelor Degree in Computer Science or equivalent3+ years of experience in software quality assurance, including functional testing of web, mobile, and/or enterprise applications.\n• Experience developing test plans, designing and executing test cases, identifying defects, and assessing quality risks.\n• Hands-on experience with REST API testing using tools such as Postman or similarExperience using Playwright and TestNG for functional testing and test executionExperience with UI automation tools such as Selenium, Appium, or Playwright.",
+    "job_apply_link": "https://jobs.apple.com/en-us/details/200698292-0157/software-quality-engineer-retail-engineering-is-t?team=CORSV",
+    "id": "apple-software-quality-engineer-retail-engineering-is-t-austin"
   },
   {
     "employer_name": "Arm",
