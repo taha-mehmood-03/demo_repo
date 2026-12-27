@@ -1471,21 +1471,11 @@
   },
   {
     "employer_name": "ABB",
-    "job_title": "Manufacturing Engineer",
-    "job_city": "Location Westville",
-    "job_state": "Oklahoma",
-    "job_posted_at": "1h",
-    "job_description": "• Customer events News & media Who we are Innovation Careers Sustainability Supplying EEO and Affirmative Action.",
-    "job_apply_link": "https://careers.abb/global/en/job/JR00055161/Manufacturing-Engineer",
-    "id": "abb-manufacturing-engineer-location-westville"
-  },
-  {
-    "employer_name": "ABB",
     "job_title": "R&D Software Engineer",
     "job_city": "Location Bartlesville",
     "job_state": "Oklahoma",
     "job_posted_at": "1h",
-    "job_description": "• Customer events News & media Who we are Innovation Careers Sustainability Supplying EEO and Affirmative Action.",
+    "job_description": "• Customer events News & media Who we are Innovation Careers Sustainability Supplying EEO and Affirmative Action Candidate Log in GlobalEnter location or LanguageClear textCzech German English (Global) SelectedEnglish (United States) Spanish (Global) Finnish French (Canada) French (Global) Italian (Global) Dutch Polish Portuguese (Global) Swedish Chinese (China) Saved jobs(0) Candidate Log in GlobalEnter location or LanguageClear textCzech German English (Global) SelectedEnglish (United States) Spanish (Global) Finnish French (Canada) French (Global) Italian (Global) Dutch Polish Portuguese (Global) Swedish Chinese (China).",
     "job_apply_link": "https://careers.abb/global/en/job/JR00047145/R-D-Software-Engineer",
     "id": "abb-r-d-software-engineer-location-bartlesville"
   },
@@ -1555,7 +1545,7 @@
     "job_city": "Location Arecibo",
     "job_state": "Puerto Rico",
     "job_posted_at": "1h",
-    "job_description": "• Customer events News & media Who we are Innovation Careers Sustainability Supplying EEO and Affirmative Action.",
+    "job_description": "• Customer events News & media Who we are Innovation Careers Sustainability Supplying EEO and Affirmative Action Candidate Log in GlobalEnter location or LanguageClear textCzech German English (Global) SelectedEnglish (United States) Spanish (Global) Finnish French (Canada) French (Global) Italian (Global) Dutch Polish Portuguese (Global) Swedish Chinese (China) Saved jobs(0) Candidate Log in GlobalEnter location or LanguageClear textCzech German English (Global) SelectedEnglish (United States) Spanish (Global) Finnish French (Canada) French (Global) Italian (Global) Dutch Polish Portuguese (Global) Swedish Chinese (China).",
     "job_apply_link": "https://careers.abb/global/en/job/JR00049154/Spring-Intern",
     "id": "abb-spring-intern-location-arecibo"
   },
@@ -1585,7 +1575,7 @@
     "job_city": "Location Saint Neots",
     "job_state": "Cambridgeshire",
     "job_posted_at": "1h",
-    "job_description": "• Customer events News & media Who we are Innovation Careers Sustainability Supplying EEO and Affirmative Action.",
+    "job_description": "• Degree in Electronic Engineering or another relevant technical disciplineYou have at least two years of experience in electronic hardware and embedded software development, with experience in measurement product designExperience of analog and digital electronic hardware designPractical experience in soldering & prototypingExperience of embedded programming in C.\n• Python, C++, C#, LabView would be considered an advantage.\n• You are comfortable communicating in English, both written and spoken.\n• You are eligible to work in the United Kingdom.\n• Customer events News & media Who we are Innovation Careers Sustainability Supplying EEO and Affirmative Action R&D Senior Engineer (f/m/d) - Product Owner Location Minden, North Rhine-Westphalia, Germany Category Research & Development R&D Principal Engineer - FW Developer (f/m/d) Location Minden, North Rhine-Westphalia, Germany Category Research & Development Senior Test Engineer Location Stonehouse, Gloucestershire, United Kingdom Category Research & Development Senior Mechanical Design Engineer Location Stonehouse, Gloucestershire, United Kingdom Category Research & Development R&D Engineer Available in one of 2 locations Category Research & Development R&D Centre Lead - Electrical Design Location Nottingham, Nottinghamshire, United Kingdom Category Research & Development R&D Project Manager / Release Owner - Hardware Development (f/m/d) Location Minden, North Rhine-Westphalia, Germany Category Research & Development Ingenieur (w/m/d) im Hochspannungsprüffeld Location Ratingen, North Rhine-Westphalia, Germany Category Research & Development R&D Prüf- und Qualitätsingenieur (m/w/d) – Hochleistungslabor Location Ratingen, North Rhine-Westphalia, Germany Category Research & Development Designing, developing, and testing industrial products, including electronic hardware and embedded software solutions.\n• Developing embedded software in C and C++ using real-time operating systems.\n• Creating electronic schematics and PCB layouts using Altium CADEnsuring products and documentation meet internal and external standardsSupporting existing products through component lifecycle management, root cause analysis, troubleshooting, and technical improvements.\n• Planning, documenting, and delivering engineering work while maintaining compliance with quality, safety, environmental, and ethical standards.",
     "job_apply_link": "https://careers.abb/global/en/job/JR00050786/Electronics-Embedded-Software-Engineer",
     "id": "abb-electronics-embedded-software-engineer-location-saint-neots"
   },
@@ -1595,7 +1585,7 @@
     "job_city": "Available in one of 2 locations",
     "job_state": "US",
     "job_posted_at": "1h",
-    "job_description": "• Customer events News & media Who we are Innovation Careers Sustainability Supplying EEO and Affirmative Action.",
+    "job_description": "• An academic background in computer science, software engineering, artificial intelligence, or a related field, or equivalent practical skills.\n• One to three years of experience in software development, data applications, or AI-related work.\n• Outstanding recent graduates with equivalent practical skills will also be considered.\n• Strong problem-solving, proactive learning, documentation, and business communication skills.\n• Identify business needs across departments within the Hub’s three MUs and deliver AI applications that create tangible business value.\n• Customer events News & media Who we are Innovation Careers Sustainability Supplying EEO and Affirmative Action Compare approved cloud-based and locally deployed models in terms of task performance, latency, cost, data handling requirements, and maintenance needs.\n• Ensure that the platform and applications strictly comply with data compliance requirements.\n• Engage with business departments to clarify target users, data requirements, scope, constraints, and acceptance criteria.",
     "job_apply_link": "https://careers.abb/global/en/job/JR00055965/AI-Application-Engineer",
     "id": "abb-ai-application-engineer-available-in-one-of-2-locations"
   },
@@ -1641,6 +1631,26 @@
   },
   {
     "employer_name": "Apple",
+    "job_title": "Embedded Software Engineer, Vision Products Software",
+    "job_city": "Sunnyvale",
+    "job_state": "US",
+    "job_posted_at": "3w",
+    "job_description": "• Minimum QualificationsBS in Computer Science, Computer Engineering, or equivalent experience.\n• Accomplished programming skill in C/C++.\n• Experience developing kernel drivers, embedded software, or system frameworks.\n• Strong analytical and debugging skills with experience resolving problems that span the hardware/software boundary.\n• Excellent written and verbal communication skills, both one-on-one and in group settingsExperience designing or delivering systems spanning multiple technical domains (e.\n• Familiarity with Gen AI coding tools, and experience using them for design, code generation, testing, and debugging.\n• Strong knowledge of operating system internals, silicon architecture, and embedded systems.\n• , media pipelines, networking, storage, etc.",
+    "job_apply_link": "https://jobs.apple.com/en-us/details/200697861-3956/embedded-software-engineer-vision-products-software?team=SFTWR",
+    "id": "apple-embedded-software-engineer-vision-products-software-sunnyvale"
+  },
+  {
+    "employer_name": "Apple",
+    "job_title": "Camera Embedded Software Engineer",
+    "job_city": "Cupertino",
+    "job_state": "US",
+    "job_posted_at": "2w",
+    "job_description": "• Minimum QualificationsBS and a minimum of 3 years relevant industry experience3+ years of embedded software development experienceProficiency in C/C++Proficiency in development of multi-thread software within embedded RTOS systemHands-on experience using AI-assisted development tools (e.\n• Coding assistants, agentic AI tools) to speed up software development, debugging and testing.",
+    "job_apply_link": "https://jobs.apple.com/en-us/details/200699190-0836/camera-embedded-software-engineer?team=HRDWR",
+    "id": "apple-camera-embedded-software-engineer-cupertino"
+  },
+  {
+    "employer_name": "Apple",
     "job_title": "Software Engineer, Production Systems",
     "job_city": "San Diego",
     "job_state": "US",
@@ -1661,13 +1671,23 @@
   },
   {
     "employer_name": "Apple",
-    "job_title": "Camera Embedded Software Engineer",
+    "job_title": "Software Engineer: DevOps/Automation Engineer",
     "job_city": "Cupertino",
     "job_state": "US",
     "job_posted_at": "2w",
-    "job_description": "• Minimum QualificationsBS and a minimum of 3 years relevant industry experience3+ years of embedded software development experienceProficiency in C/C++Proficiency in development of multi-thread software within embedded RTOS systemHands-on experience using AI-assisted development tools (e.\n• Coding assistants, agentic AI tools) to speed up software development, debugging and testing.",
-    "job_apply_link": "https://jobs.apple.com/en-us/details/200699190-0836/camera-embedded-software-engineer?team=HRDWR",
-    "id": "apple-camera-embedded-software-engineer-cupertino"
+    "job_description": "• Minimum QualificationsBS in Computer Science or related field and 10+ yrs of relevant industry experience.",
+    "job_apply_link": "https://jobs.apple.com/en-us/details/200698779-0836/software-engineer-devops-automation-engineer?team=HRDWR",
+    "id": "apple-software-engineer-devops-automation-engineer-cupertino"
+  },
+  {
+    "employer_name": "Apple",
+    "job_title": "Software Engineer: DevOps/Automation Engineer",
+    "job_city": "San Diego",
+    "job_state": "US",
+    "job_posted_at": "2w",
+    "job_description": "• Minimum QualificationsBS in Computer Science or related field and 10+ yrs of relevant industry experience.",
+    "job_apply_link": "https://jobs.apple.com/en-us/details/200698779-3543/software-engineer-devops-automation-engineer?team=HRDWR",
+    "id": "apple-software-engineer-devops-automation-engineer-san-diego"
   },
   {
     "employer_name": "Apple",
@@ -1681,26 +1701,6 @@
   },
   {
     "employer_name": "Apple",
-    "job_title": "Software Engineer: DevOps/Automation Engineer",
-    "job_city": "Cupertino",
-    "job_state": "US",
-    "job_posted_at": "2w",
-    "job_description": "• Minimum QualificationsBS in Computer Science or related field and 10+ yrs of relevant industry experience.",
-    "job_apply_link": "https://jobs.apple.com/en-us/details/200698779-0836/software-engineer-devops-automation-engineer?team=HRDWR",
-    "id": "apple-software-engineer-devops-automation-engineer-cupertino"
-  },
-  {
-    "employer_name": "Apple",
-    "job_title": "Embedded Software Engineer, Vision Products Software",
-    "job_city": "Sunnyvale",
-    "job_state": "US",
-    "job_posted_at": "3w",
-    "job_description": "• Minimum QualificationsBS in Computer Science, Computer Engineering, or equivalent experience.\n• Accomplished programming skill in C/C++.\n• Experience developing kernel drivers, embedded software, or system frameworks.\n• Strong analytical and debugging skills with experience resolving problems that span the hardware/software boundary.\n• Excellent written and verbal communication skills, both one-on-one and in group settingsExperience designing or delivering systems spanning multiple technical domains (e.\n• Familiarity with Gen AI coding tools, and experience using them for design, code generation, testing, and debugging.\n• Strong knowledge of operating system internals, silicon architecture, and embedded systems.\n• , media pipelines, networking, storage, etc.",
-    "job_apply_link": "https://jobs.apple.com/en-us/details/200697861-3956/embedded-software-engineer-vision-products-software?team=SFTWR",
-    "id": "apple-embedded-software-engineer-vision-products-software-sunnyvale"
-  },
-  {
-    "employer_name": "Apple",
     "job_title": "Software Engineer, Apple Services Engineering",
     "job_city": "San Francisco",
     "job_state": "US",
@@ -1708,6 +1708,36 @@
     "job_description": "• Minimum Qualifications3+ years of industry experience developing software in Java, C, or C++Experience working with distributed NoSQL and relational database technologiesExpertise in synchronous and asynchronous network application I/O frameworksExpertise in programming in concurrent and multi-threaded environmentsIndustry experience building and operating large-scale multi-tiered distributed systemsBachelor’s degree in an engineering-related field or equivalent related experience.",
     "job_apply_link": "https://jobs.apple.com/en-us/details/200697977-3577/software-engineer-apple-services-engineering?team=SFTWR",
     "id": "apple-software-engineer-apple-services-engineering-san-francisco"
+  },
+  {
+    "employer_name": "Apple",
+    "job_title": "Systems Software Engineer",
+    "job_city": "Cupertino",
+    "job_state": "US",
+    "job_posted_at": "3w",
+    "job_description": "• Minimum QualificationsBachelor's degree in Computer Science, Computer Engineering, or a related field, or equivalent practical experience.\n• Experience building, debugging, and shipping production-quality software.\n• Strong data analysis skills, with the ability to draw clear conclusions from real-world data and use them to guide decisions.\n• Experience using AI coding tools as part of your regular workflow, with the ability to critically review, verify, and debug AI-generated code.\n• Strong foundation in operating systems, computer architecture, data structures, and algorithms.\n• Proficiency in at least one programming language such as C, C++, or Swift.\n• Eagerness to learn how complex software systems work and how they interact with the systems around them.",
+    "job_apply_link": "https://jobs.apple.com/en-us/details/200697244-0836/systems-software-engineer?team=SFTWR",
+    "id": "apple-systems-software-engineer-cupertino"
+  },
+  {
+    "employer_name": "Apple",
+    "job_title": "Software Engineer, Accessibility",
+    "job_city": "Cupertino",
+    "job_state": "US",
+    "job_posted_at": "1w",
+    "job_description": "• Minimum QualificationsBachelor of Science in Computer Science3+ years of relevant work experienceExperience with at least one of the following languages and related development tools: Objective C, Swift, C++, or CAbility to create and understand maintain and perform Object-Oriented software designs.",
+    "job_apply_link": "https://jobs.apple.com/en-us/details/200700596-0836/software-engineer-accessibility?team=SFTWR",
+    "id": "apple-software-engineer-accessibility-cupertino"
+  },
+  {
+    "employer_name": "Apple",
+    "job_title": "Systems Software Engineer",
+    "job_city": "San Diego",
+    "job_state": "US",
+    "job_posted_at": "1w",
+    "job_description": "• Minimum QualificationsBS in CS/CE/EE and 0-2 years of software engineer career experienceExpertise in at least one of C++/Objective-C/SwiftExperience developing drivers/applications in Unix, Linux, or macOS.",
+    "job_apply_link": "https://jobs.apple.com/en-us/details/200700499-3543/systems-software-engineer?team=HRDWR",
+    "id": "apple-systems-software-engineer-san-diego"
   },
   {
     "employer_name": "Apple",
@@ -1808,16 +1838,6 @@
     "job_description": "• Minimum Qualifications5+ years of software engineering experienceProficiency with at least one general purpose programming/scripting language such as Go or PythonFamiliarity with orchestration tools such as Docker, Nomad, KubernetesExperience with macOS, another UNIX variant, or LinuxExperience with large server deployments (in remote locations is a plus)Ability to collaborate effectively with teams located in different geographies and time zonesB.\n• In Computer Engineering or Computer Science.",
     "job_apply_link": "https://jobs.apple.com/en-us/details/200699891-3337/software-engineer-cloudos-services?team=SFTWR",
     "id": "apple-software-engineer-cloudos-services-seattle"
-  },
-  {
-    "employer_name": "Apple",
-    "job_title": "Web UI Software Engineer",
-    "job_city": "Cupertino",
-    "job_state": "US",
-    "job_posted_at": "3w",
-    "job_description": "• Minimum Qualifications3+ years delivering production-grade, customer-facing web software with measurable quality and performance outcomesAdvanced proficiency in TypeScript and modern JavaScript frameworks applied in production environmentsDemonstrated ability to drive ambiguous deliverables independently, with accountability at milestones rather than requiring step-by-step directionSolid grounding in CS fundamentals — algorithms, data structures, system design — applied to real architectural decisionsBachelors degree in engineering or computer science or relevant experience required.",
-    "job_apply_link": "https://jobs.apple.com/en-us/details/200697725-0836/web-ui-software-engineer?team=SFTWR",
-    "id": "apple-web-ui-software-engineer-cupertino"
   },
   {
     "employer_name": "Apple",
