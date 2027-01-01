@@ -521,16 +521,6 @@
   },
   {
     "employer_name": "BAE Systems",
-    "job_title": "UI Full Stack Software Developer",
-    "job_city": "2 Locations",
-    "job_state": "US",
-    "job_posted_at": "1w",
-    "job_description": "• Full Stack Mission Essential System Developerlocations2 Locationsposted onPosted 30+ Days AgoR0237863 Front End Software Developer, SeniorlocationsAnnapolis Junction, MDposted onPosted 30+ Days AgoR0252943 AI-Assisted Tooling Software Engineer, SeniorlocationsLaurel, MDposted onPosted 9 Days AgoR0234280 Software Lead and Integration ManagerlocationsPeterson AFB, COposted onPosted 22 Days AgoR0255001 Full Stack Software Engineer, SeniorlocationsLaurel, MDposted onPosted 15 Days AgoR0255459 AI Platform Engineer, SeniorlocationsLaurel, MDposted onPosted 2 Days AgoR0234072.",
-    "job_apply_link": "https://bah.wd1.myworkdayjobs.com/en-US/BAH_Jobs/job/Fort-Meade-MD/UI-Full-Stack-Software-Developer_R0237666?q=software+engineering",
-    "id": "bae-systems-ui-full-stack-software-developer-2-locations"
-  },
-  {
-    "employer_name": "BAE Systems",
     "job_title": "Modeling & Simulation Engineer",
     "job_city": "2 Locations",
     "job_state": "US",
@@ -538,6 +528,16 @@
     "job_description": "• Full Stack Mission Essential System Developerlocations2 Locationsposted onPosted 30+ Days AgoR0237863 Front End Software Developer, SeniorlocationsAnnapolis Junction, MDposted onPosted 30+ Days AgoR0252943 AI-Assisted Tooling Software Engineer, SeniorlocationsLaurel, MDposted onPosted 9 Days AgoR0234280 Software Lead and Integration ManagerlocationsPeterson AFB, COposted onPosted 22 Days AgoR0255001 Full Stack Software Engineer, SeniorlocationsLaurel, MDposted onPosted 15 Days AgoR0255459 AI Platform Engineer, SeniorlocationsLaurel, MDposted onPosted 2 Days AgoR0234072.",
     "job_apply_link": "https://bah.wd1.myworkdayjobs.com/en-US/BAH_Jobs/job/Rome-NY/Modeling---Simulation-Engineer_R0255028?q=software+engineering",
     "id": "bae-systems-modeling-simulation-engineer-2-locations"
+  },
+  {
+    "employer_name": "BAE Systems",
+    "job_title": "UI Full Stack Software Developer",
+    "job_city": "2 Locations",
+    "job_state": "US",
+    "job_posted_at": "1w",
+    "job_description": "• Full Stack Mission Essential System Developerlocations2 Locationsposted onPosted 30+ Days AgoR0237863 Front End Software Developer, SeniorlocationsAnnapolis Junction, MDposted onPosted 30+ Days AgoR0252943 AI-Assisted Tooling Software Engineer, SeniorlocationsLaurel, MDposted onPosted 9 Days AgoR0234280 Software Lead and Integration ManagerlocationsPeterson AFB, COposted onPosted 22 Days AgoR0255001 Full Stack Software Engineer, SeniorlocationsLaurel, MDposted onPosted 15 Days AgoR0255459 AI Platform Engineer, SeniorlocationsLaurel, MDposted onPosted 2 Days AgoR0234072.",
+    "job_apply_link": "https://bah.wd1.myworkdayjobs.com/en-US/BAH_Jobs/job/Fort-Meade-MD/UI-Full-Stack-Software-Developer_R0237666?q=software+engineering",
+    "id": "bae-systems-ui-full-stack-software-developer-2-locations"
   },
   {
     "employer_name": "BAE Systems",
@@ -1081,83 +1081,113 @@
   },
   {
     "employer_name": "ABB",
-    "job_title": "R&D Engineer",
-    "job_city": "Location Richmond",
-    "job_state": "Virginia",
+    "job_title": "Digital Automation & Control Engineer",
+    "job_city": "Available in one of 184 locations",
+    "job_state": "US",
     "job_posted_at": "1h",
     "job_description": "• Customer events News & media Who we are Innovation Careers Sustainability Supplying EEO and Affirmative Action.",
-    "job_apply_link": "https://careers.abb/global/en/job/JR00033927/R-D-Engineer",
-    "id": "abb-r-d-engineer-location-richmond"
+    "job_apply_link": "https://careers.abb/global/en/job/JR00053582/Digital-Automation-Control-Engineer",
+    "id": "abb-digital-automation-control-engineer-available-in-one-of-184-locations"
   },
   {
     "employer_name": "ABB",
-    "job_title": "R&D Engineer II -- Electromechanical Design",
-    "job_city": "Location Richmond",
-    "job_state": "Virginia",
+    "job_title": "Drives Field Service Technician-WI",
+    "job_city": "Location",
+    "job_state": "United States of America",
     "job_posted_at": "1h",
     "job_description": "• Customer events News & media Who we are Innovation Careers Sustainability Supplying EEO and Affirmative Action.",
-    "job_apply_link": "https://careers.abb/global/en/job/JR00049012/R-D-Engineer-II-Electromechanical-Design",
-    "id": "abb-r-d-engineer-ii-electromechanical-design-location-richmond"
+    "job_apply_link": "https://careers.abb/global/en/job/JR00045462/Drives-Field-Service-Technician-WI",
+    "id": "abb-drives-field-service-technician-wi-location"
   },
   {
     "employer_name": "ABB",
-    "job_title": "Quality Control Engineer",
-    "job_city": "Location Richmond",
-    "job_state": "Virginia",
+    "job_title": "R&D Software Engineer",
+    "job_city": "Location Bartlesville",
+    "job_state": "Oklahoma",
     "job_posted_at": "1h",
     "job_description": "• Customer events News & media Who we are Innovation Careers Sustainability Supplying EEO and Affirmative Action.",
-    "job_apply_link": "https://careers.abb/global/en/job/JR00041357/Quality-Control-Engineer",
-    "id": "abb-quality-control-engineer-location-richmond"
+    "job_apply_link": "https://careers.abb/global/en/job/JR00047145/R-D-Software-Engineer",
+    "id": "abb-r-d-software-engineer-location-bartlesville"
   },
   {
     "employer_name": "ABB",
-    "job_title": "Quality Technician",
-    "job_city": "Location Richmond",
-    "job_state": "Virginia",
+    "job_title": "Manufacturing Engineer",
+    "job_city": "Location Westville",
+    "job_state": "Oklahoma",
     "job_posted_at": "1h",
     "job_description": "• Customer events News & media Who we are Innovation Careers Sustainability Supplying EEO and Affirmative Action.",
-    "job_apply_link": "https://careers.abb/global/en/job/JR00055485/Quality-Technician",
-    "id": "abb-quality-technician-location-richmond"
+    "job_apply_link": "https://careers.abb/global/en/job/JR00055161/Manufacturing-Engineer",
+    "id": "abb-manufacturing-engineer-location-westville"
   },
   {
     "employer_name": "ABB",
-    "job_title": "R&D Engineer",
-    "job_city": "Location Hackettstown",
-    "job_state": "New Jersey",
+    "job_title": "Lean Challenge Manufacturing Intern - Summer",
+    "job_city": "Location Selmer",
+    "job_state": "Tennessee",
     "job_posted_at": "1h",
     "job_description": "• Customer events News & media Who we are Innovation Careers Sustainability Supplying EEO and Affirmative Action.",
-    "job_apply_link": "https://careers.abb/global/en/job/JR00050920/R-D-Engineer",
-    "id": "abb-r-d-engineer-location-hackettstown"
+    "job_apply_link": "https://careers.abb/global/en/job/JR00056233/Lean-Challenge-Manufacturing-Intern-Summer-2027",
+    "id": "abb-lean-challenge-manufacturing-intern-summer-location-selmer"
   },
   {
     "employer_name": "ABB",
-    "job_title": "Software Developer",
-    "job_city": "Location Pinetops",
-    "job_state": "North Carolina",
+    "job_title": "Manufacturing Process Engineer - 2nd Shift",
+    "job_city": "Location Senatobia",
+    "job_state": "Mississippi",
     "job_posted_at": "1h",
     "job_description": "• Customer events News & media Who we are Innovation Careers Sustainability Supplying EEO and Affirmative Action.",
-    "job_apply_link": "https://careers.abb/global/en/job/JR00054543/Software-Developer",
-    "id": "abb-software-developer-location-pinetops"
+    "job_apply_link": "https://careers.abb/global/en/job/JR00042125/Manufacturing-Process-Engineer-2nd-Shift",
+    "id": "abb-manufacturing-process-engineer-2nd-shift-location-senatobia"
   },
   {
     "employer_name": "ABB",
-    "job_title": "Production Engineering Technician - 2nd shift",
-    "job_city": "Location Pinetops",
-    "job_state": "North Carolina",
+    "job_title": "Robotics Applications Engineer - Electronics and Assembly",
+    "job_city": "Location Dallas",
+    "job_state": "Texas",
     "job_posted_at": "1h",
     "job_description": "• Customer events News & media Who we are Innovation Careers Sustainability Supplying EEO and Affirmative Action.",
-    "job_apply_link": "https://careers.abb/global/en/job/JR00052187/Production-Engineering-Technician-2nd-shift",
-    "id": "abb-production-engineering-technician-2nd-shift-location-pinetops"
+    "job_apply_link": "https://careers.abb/global/en/job/JR00051649/Robotics-Applications-Engineer-Electronics-and-Assembly",
+    "id": "abb-robotics-applications-engineer-electronics-and-assembly-location-dallas"
   },
   {
     "employer_name": "ABB",
-    "job_title": "Production Engineering Technician - 3rd shift",
-    "job_city": "Location Pinetops",
-    "job_state": "North Carolina",
+    "job_title": "QCS Field Service Technician -Spring Grove PA",
+    "job_city": "Location",
+    "job_state": "United States of America",
     "job_posted_at": "1h",
     "job_description": "• Customer events News & media Who we are Innovation Careers Sustainability Supplying EEO and Affirmative Action.",
-    "job_apply_link": "https://careers.abb/global/en/job/JR00052188/Production-Engineering-Technician-3rd-shift",
-    "id": "abb-production-engineering-technician-3rd-shift-location-pinetops"
+    "job_apply_link": "https://careers.abb/global/en/job/JR00050777/QCS-Field-Service-Technician-Spring-Grove-PA",
+    "id": "abb-qcs-field-service-technician-spring-grove-pa-location"
+  },
+  {
+    "employer_name": "ABB",
+    "job_title": "Computer Engineering Intern - Summer",
+    "job_city": "Location Greenville",
+    "job_state": "South Carolina",
+    "job_posted_at": "1h",
+    "job_description": "• Customer events News & media Who we are Innovation Careers Sustainability Supplying EEO and Affirmative Action.",
+    "job_apply_link": "https://careers.abb/global/en/job/JR00048883/Computer-Engineering-Intern-Summer-2027",
+    "id": "abb-computer-engineering-intern-summer-location-greenville"
+  },
+  {
+    "employer_name": "ABB",
+    "job_title": "M&G Field Service Technician",
+    "job_city": "Location",
+    "job_state": "United States of America",
+    "job_posted_at": "1h",
+    "job_description": "• Customer events News & media Who we are Innovation Careers Sustainability Supplying EEO and Affirmative Action.",
+    "job_apply_link": "https://careers.abb/global/en/job/JR00053940/M-G-Field-Service-Technician",
+    "id": "abb-m-g-field-service-technician-location"
+  },
+  {
+    "employer_name": "ABB",
+    "job_title": "Associate Project Engineer",
+    "job_city": "Location Houston",
+    "job_state": "Texas",
+    "job_posted_at": "1h",
+    "job_description": "• Customer events News & media Who we are Innovation Careers Sustainability Supplying EEO and Affirmative Action.",
+    "job_apply_link": "https://careers.abb/global/en/job/JR00050950/Associate-Project-Engineer",
+    "id": "abb-associate-project-engineer-location-houston"
   },
   {
     "employer_name": "ABB",
@@ -1231,23 +1261,83 @@
   },
   {
     "employer_name": "ABB",
-    "job_title": "QCS Field Service Technician -Spring Grove PA",
-    "job_city": "Location",
-    "job_state": "United States of America",
+    "job_title": "R&D Engineer",
+    "job_city": "Location Richmond",
+    "job_state": "Virginia",
     "job_posted_at": "1h",
     "job_description": "• Customer events News & media Who we are Innovation Careers Sustainability Supplying EEO and Affirmative Action.",
-    "job_apply_link": "https://careers.abb/global/en/job/JR00050777/QCS-Field-Service-Technician-Spring-Grove-PA",
-    "id": "abb-qcs-field-service-technician-spring-grove-pa-location"
+    "job_apply_link": "https://careers.abb/global/en/job/JR00033927/R-D-Engineer",
+    "id": "abb-r-d-engineer-location-richmond"
   },
   {
     "employer_name": "ABB",
-    "job_title": "Digital Engineer - Process Performance Optimization",
-    "job_city": "Available in one of 2 locations",
-    "job_state": "US",
+    "job_title": "R&D Engineer II -- Electromechanical Design",
+    "job_city": "Location Richmond",
+    "job_state": "Virginia",
     "job_posted_at": "1h",
     "job_description": "• Customer events News & media Who we are Innovation Careers Sustainability Supplying EEO and Affirmative Action.",
-    "job_apply_link": "https://careers.abb/global/en/job/JR00046431/Digital-Engineer-Process-Performance-Optimization",
-    "id": "abb-digital-engineer-process-performance-optimization-available-in-one-of-2-locations"
+    "job_apply_link": "https://careers.abb/global/en/job/JR00049012/R-D-Engineer-II-Electromechanical-Design",
+    "id": "abb-r-d-engineer-ii-electromechanical-design-location-richmond"
+  },
+  {
+    "employer_name": "ABB",
+    "job_title": "Quality Control Engineer",
+    "job_city": "Location Richmond",
+    "job_state": "Virginia",
+    "job_posted_at": "1h",
+    "job_description": "• Customer events News & media Who we are Innovation Careers Sustainability Supplying EEO and Affirmative Action.",
+    "job_apply_link": "https://careers.abb/global/en/job/JR00041357/Quality-Control-Engineer",
+    "id": "abb-quality-control-engineer-location-richmond"
+  },
+  {
+    "employer_name": "ABB",
+    "job_title": "Quality Technician",
+    "job_city": "Location Richmond",
+    "job_state": "Virginia",
+    "job_posted_at": "1h",
+    "job_description": "• Customer events News & media Who we are Innovation Careers Sustainability Supplying EEO and Affirmative Action.",
+    "job_apply_link": "https://careers.abb/global/en/job/JR00055485/Quality-Technician",
+    "id": "abb-quality-technician-location-richmond"
+  },
+  {
+    "employer_name": "ABB",
+    "job_title": "Software Developer",
+    "job_city": "Location Pinetops",
+    "job_state": "North Carolina",
+    "job_posted_at": "1h",
+    "job_description": "• Customer events News & media Who we are Innovation Careers Sustainability Supplying EEO and Affirmative Action.",
+    "job_apply_link": "https://careers.abb/global/en/job/JR00054543/Software-Developer",
+    "id": "abb-software-developer-location-pinetops"
+  },
+  {
+    "employer_name": "ABB",
+    "job_title": "Production Engineering Technician - 2nd shift",
+    "job_city": "Location Pinetops",
+    "job_state": "North Carolina",
+    "job_posted_at": "1h",
+    "job_description": "• Customer events News & media Who we are Innovation Careers Sustainability Supplying EEO and Affirmative Action.",
+    "job_apply_link": "https://careers.abb/global/en/job/JR00052187/Production-Engineering-Technician-2nd-shift",
+    "id": "abb-production-engineering-technician-2nd-shift-location-pinetops"
+  },
+  {
+    "employer_name": "ABB",
+    "job_title": "Production Engineering Technician - 3rd shift",
+    "job_city": "Location Pinetops",
+    "job_state": "North Carolina",
+    "job_posted_at": "1h",
+    "job_description": "• Customer events News & media Who we are Innovation Careers Sustainability Supplying EEO and Affirmative Action.",
+    "job_apply_link": "https://careers.abb/global/en/job/JR00052188/Production-Engineering-Technician-3rd-shift",
+    "id": "abb-production-engineering-technician-3rd-shift-location-pinetops"
+  },
+  {
+    "employer_name": "ABB",
+    "job_title": "R&D Engineer",
+    "job_city": "Location Hackettstown",
+    "job_state": "New Jersey",
+    "job_posted_at": "1h",
+    "job_description": "• Customer events News & media Who we are Innovation Careers Sustainability Supplying EEO and Affirmative Action.",
+    "job_apply_link": "https://careers.abb/global/en/job/JR00050920/R-D-Engineer",
+    "id": "abb-r-d-engineer-location-hackettstown"
   },
   {
     "employer_name": "ABB",
@@ -1261,83 +1351,23 @@
   },
   {
     "employer_name": "ABB",
-    "job_title": "Computer Engineering Intern - Summer",
-    "job_city": "Location Greenville",
-    "job_state": "South Carolina",
+    "job_title": "Power Electronics Support Engineer (f/m/d)",
+    "job_city": "Location Minden",
+    "job_state": "North Rhine-Westphalia",
     "job_posted_at": "1h",
     "job_description": "• Customer events News & media Who we are Innovation Careers Sustainability Supplying EEO and Affirmative Action.",
-    "job_apply_link": "https://careers.abb/global/en/job/JR00048883/Computer-Engineering-Intern-Summer-2027",
-    "id": "abb-computer-engineering-intern-summer-location-greenville"
+    "job_apply_link": "https://careers.abb/global/en/job/JR00056454/Power-Electronics-Support-Engineer-f-m-d",
+    "id": "abb-power-electronics-support-engineer-f-m-d-location-minden"
   },
   {
     "employer_name": "ABB",
-    "job_title": "Lean Challenge Manufacturing Intern - Summer",
-    "job_city": "Location Selmer",
-    "job_state": "Tennessee",
+    "job_title": "Digital Engineer - Process Performance Optimization",
+    "job_city": "Available in one of 2 locations",
+    "job_state": "US",
     "job_posted_at": "1h",
     "job_description": "• Customer events News & media Who we are Innovation Careers Sustainability Supplying EEO and Affirmative Action.",
-    "job_apply_link": "https://careers.abb/global/en/job/JR00056233/Lean-Challenge-Manufacturing-Intern-Summer-2027",
-    "id": "abb-lean-challenge-manufacturing-intern-summer-location-selmer"
-  },
-  {
-    "employer_name": "ABB",
-    "job_title": "Drives Field Service Technician-WI",
-    "job_city": "Location",
-    "job_state": "United States of America",
-    "job_posted_at": "1h",
-    "job_description": "• Customer events News & media Who we are Innovation Careers Sustainability Supplying EEO and Affirmative Action.",
-    "job_apply_link": "https://careers.abb/global/en/job/JR00045462/Drives-Field-Service-Technician-WI",
-    "id": "abb-drives-field-service-technician-wi-location"
-  },
-  {
-    "employer_name": "ABB",
-    "job_title": "Manufacturing Process Engineer - 2nd Shift",
-    "job_city": "Location Senatobia",
-    "job_state": "Mississippi",
-    "job_posted_at": "1h",
-    "job_description": "• Customer events News & media Who we are Innovation Careers Sustainability Supplying EEO and Affirmative Action.",
-    "job_apply_link": "https://careers.abb/global/en/job/JR00042125/Manufacturing-Process-Engineer-2nd-Shift",
-    "id": "abb-manufacturing-process-engineer-2nd-shift-location-senatobia"
-  },
-  {
-    "employer_name": "ABB",
-    "job_title": "Manufacturing Engineer",
-    "job_city": "Location Westville",
-    "job_state": "Oklahoma",
-    "job_posted_at": "1h",
-    "job_description": "• Customer events News & media Who we are Innovation Careers Sustainability Supplying EEO and Affirmative Action.",
-    "job_apply_link": "https://careers.abb/global/en/job/JR00055161/Manufacturing-Engineer",
-    "id": "abb-manufacturing-engineer-location-westville"
-  },
-  {
-    "employer_name": "ABB",
-    "job_title": "R&D Software Engineer",
-    "job_city": "Location Bartlesville",
-    "job_state": "Oklahoma",
-    "job_posted_at": "1h",
-    "job_description": "• Customer events News & media Who we are Innovation Careers Sustainability Supplying EEO and Affirmative Action.",
-    "job_apply_link": "https://careers.abb/global/en/job/JR00047145/R-D-Software-Engineer",
-    "id": "abb-r-d-software-engineer-location-bartlesville"
-  },
-  {
-    "employer_name": "ABB",
-    "job_title": "Robotics Applications Engineer - Electronics and Assembly",
-    "job_city": "Location Dallas",
-    "job_state": "Texas",
-    "job_posted_at": "1h",
-    "job_description": "• Customer events News & media Who we are Innovation Careers Sustainability Supplying EEO and Affirmative Action.",
-    "job_apply_link": "https://careers.abb/global/en/job/JR00051649/Robotics-Applications-Engineer-Electronics-and-Assembly",
-    "id": "abb-robotics-applications-engineer-electronics-and-assembly-location-dallas"
-  },
-  {
-    "employer_name": "ABB",
-    "job_title": "Associate Project Engineer",
-    "job_city": "Location Houston",
-    "job_state": "Texas",
-    "job_posted_at": "1h",
-    "job_description": "• Customer events News & media Who we are Innovation Careers Sustainability Supplying EEO and Affirmative Action.",
-    "job_apply_link": "https://careers.abb/global/en/job/JR00050950/Associate-Project-Engineer",
-    "id": "abb-associate-project-engineer-location-houston"
+    "job_apply_link": "https://careers.abb/global/en/job/JR00046431/Digital-Engineer-Process-Performance-Optimization",
+    "id": "abb-digital-engineer-process-performance-optimization-available-in-one-of-2-locations"
   },
   {
     "employer_name": "ABB",
@@ -1348,26 +1378,6 @@
     "job_description": "• Customer events News & media Who we are Innovation Careers Sustainability Supplying EEO and Affirmative Action.",
     "job_apply_link": "https://careers.abb/global/en/job/JR00045531/Project-Engineer",
     "id": "abb-project-engineer-location-houston"
-  },
-  {
-    "employer_name": "ABB",
-    "job_title": "M&G Field Service Technician",
-    "job_city": "Location",
-    "job_state": "United States of America",
-    "job_posted_at": "1h",
-    "job_description": "• Customer events News & media Who we are Innovation Careers Sustainability Supplying EEO and Affirmative Action.",
-    "job_apply_link": "https://careers.abb/global/en/job/JR00053940/M-G-Field-Service-Technician",
-    "id": "abb-m-g-field-service-technician-location"
-  },
-  {
-    "employer_name": "ABB",
-    "job_title": "Spring Intern",
-    "job_city": "Location Arecibo",
-    "job_state": "Puerto Rico",
-    "job_posted_at": "1h",
-    "job_description": "• Customer events News & media Who we are Innovation Careers Sustainability Supplying EEO and Affirmative Action.",
-    "job_apply_link": "https://careers.abb/global/en/job/JR00049154/Spring-Intern",
-    "id": "abb-spring-intern-location-arecibo"
   },
   {
     "employer_name": "ABB",
@@ -1395,7 +1405,7 @@
     "job_city": "Available in one of 4 locations",
     "job_state": "US",
     "job_posted_at": "1h",
-    "job_description": "• Customer events News & media Who we are Innovation Careers Sustainability Supplying EEO and Affirmative Action Candidate Log in GlobalEnter location or LanguageClear textCzech German English (Global) SelectedEnglish (United States) Spanish (Global) Finnish French (Canada) French (Global) Italian (Global) Dutch Polish Portuguese (Global) Swedish Chinese (China) Saved jobs(0) Candidate Log in GlobalEnter location or LanguageClear textCzech German English (Global) SelectedEnglish (United States) Spanish (Global) Finnish French (Canada) French (Global) Italian (Global) Dutch Polish Portuguese (Global) Swedish Chinese (China).",
+    "job_description": "• Customer events News & media Who we are Innovation Careers Sustainability Supplying EEO and Affirmative Action.",
     "job_apply_link": "https://careers.abb/global/en/job/JR00055750/Embedded-Software-Engineer",
     "id": "abb-embedded-software-engineer-available-in-one-of-4-locations"
   },
@@ -1408,16 +1418,6 @@
     "job_description": "• Customer events News & media Who we are Innovation Careers Sustainability Supplying EEO and Affirmative Action.",
     "job_apply_link": "https://careers.abb/global/en/job/JR00055411/R-D-Control-Engineer",
     "id": "abb-r-d-control-engineer-location-dalmine"
-  },
-  {
-    "employer_name": "ABB",
-    "job_title": "Power Electronics Support Engineer (f/m/d)",
-    "job_city": "Location Minden",
-    "job_state": "North Rhine-Westphalia",
-    "job_posted_at": "1h",
-    "job_description": "• Customer events News & media Who we are Innovation Careers Sustainability Supplying EEO and Affirmative Action.",
-    "job_apply_link": "https://careers.abb/global/en/job/JR00056454/Power-Electronics-Support-Engineer-f-m-d",
-    "id": "abb-power-electronics-support-engineer-f-m-d-location-minden"
   },
   {
     "employer_name": "ABB",
@@ -1448,16 +1448,6 @@
     "job_description": "• Customer events News & media Who we are Innovation Careers Sustainability Supplying EEO and Affirmative Action.",
     "job_apply_link": "https://careers.abb/global/en/job/JR00037569/Robotics-Applications-Engineer",
     "id": "abb-robotics-applications-engineer-location-sant-quirze-del-valles"
-  },
-  {
-    "employer_name": "Synopsys",
-    "job_title": "Summer 2027: Applied AI Engineering Internship",
-    "job_city": "Morrisville",
-    "job_state": "North Carolina",
-    "job_posted_at": "2d",
-    "job_description": "• Prepare and analyze project data: checking quality, documenting assumptions, and following applicable data protection and security requirements.\n• Currently pursuing a Master’s degree in Computer Science, Electrical Engineering, Data Science, or Artificial Intelligence/Machine Learning (or a closely related technical field).\n• Foundational programming skills, including the ability to write, test, and debug code for data analysis and AI prototyping.\n• Strong collaboration and communication skills: able to share learnings clearly, ask thoughtful questions, and work effectively with cross-functional partners.\n• Candidates living in proximity to Morrisville will be preferred.\n• Working Model: In Office (5 days per week)Full-Time/Part-Time: Full-TimeStart Date: May 2027Compensation: Salary range is between USD $41-$46 per hour Synopsys Academic & Research Alliances (SARA) Contact Us Executive Briefing Center Interoperability Manage Subscriptions News Releases Services Sitemap University Program Sitemap Modify Preferences Privacy Trademark & Brands Security Copyright Summer 2027: EDA AI Engineering Internship Sunnyvale, California Summer 2027: Applied AI Engineering Internship Morrisville, North Carolina ASIC Digital Design / Verification Engineer, Principal ~Architect Hsinchu, Taiwan LPDDR IP Design Staff Engineer Bengaluru, India About Us Careers Corporate Governance & Ethics Ecosystem Partners Investor Relations Leadership Office Locations Responsible Business Strategic Acquisitions.\n• Company About Us Careers Corporate Governance & Ethics Ecosystem Partners Investor Relations Leadership Office Locations Responsible Business Strategic Acquisitions Resources Synopsys Academic & Research Alliances (SARA) Contact Us Executive Briefing Center Interoperability Manage Subscriptions News Releases Services Sitemap University Program Learn What is an AI Accelerator.\n• What is AI Chip Design What are Chiplets.",
-    "job_apply_link": "https://careers.synopsys.com/search-jobs/job/morrisville/summer-2027-applied-ai-engineering-internship/44408/105297098992",
-    "id": "synopsys-summer-2027-applied-ai-engineering-internship-morrisville"
   },
   {
     "employer_name": "Arm",
@@ -1588,6 +1578,16 @@
     "job_description": "• Experienced Professionals.",
     "job_apply_link": "https://careers.arm.com/job/austin/memory-design-engineer/33099/99370792288",
     "id": "arm-memory-design-engineer-austin"
+  },
+  {
+    "employer_name": "Arm",
+    "job_title": "Intern, Research Scientist, AI",
+    "job_city": "Seattle",
+    "job_state": "Washington",
+    "job_posted_at": "1d",
+    "job_description": "• Experienced Professionals Intern, Seattle, Washington, United States Category Software Engineering, Intern.",
+    "job_apply_link": "https://careers.arm.com/job/seattle/intern-research-scientist-ai/33099/103208989872",
+    "id": "arm-intern-research-scientist-ai-seattle"
   },
   {
     "employer_name": "Arm",
