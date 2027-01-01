@@ -521,16 +521,6 @@
   },
   {
     "employer_name": "BAE Systems",
-    "job_title": "Modeling & Simulation Engineer",
-    "job_city": "2 Locations",
-    "job_state": "US",
-    "job_posted_at": "3w",
-    "job_description": "• Full Stack Mission Essential System Developerlocations2 Locationsposted onPosted 30+ Days AgoR0237863 Front End Software Developer, SeniorlocationsAnnapolis Junction, MDposted onPosted 30+ Days AgoR0252943 AI-Assisted Tooling Software Engineer, SeniorlocationsLaurel, MDposted onPosted 9 Days AgoR0234280 Software Lead and Integration ManagerlocationsPeterson AFB, COposted onPosted 22 Days AgoR0255001 Full Stack Software Engineer, SeniorlocationsLaurel, MDposted onPosted 15 Days AgoR0255459 AI Platform Engineer, SeniorlocationsLaurel, MDposted onPosted 2 Days AgoR0234072.",
-    "job_apply_link": "https://bah.wd1.myworkdayjobs.com/en-US/BAH_Jobs/job/Rome-NY/Modeling---Simulation-Engineer_R0255028?q=software+engineering",
-    "id": "bae-systems-modeling-simulation-engineer-2-locations"
-  },
-  {
-    "employer_name": "BAE Systems",
     "job_title": "UI Full Stack Software Developer",
     "job_city": "2 Locations",
     "job_state": "US",
@@ -538,6 +528,16 @@
     "job_description": "• Full Stack Mission Essential System Developerlocations2 Locationsposted onPosted 30+ Days AgoR0237863 Front End Software Developer, SeniorlocationsAnnapolis Junction, MDposted onPosted 30+ Days AgoR0252943 AI-Assisted Tooling Software Engineer, SeniorlocationsLaurel, MDposted onPosted 9 Days AgoR0234280 Software Lead and Integration ManagerlocationsPeterson AFB, COposted onPosted 22 Days AgoR0255001 Full Stack Software Engineer, SeniorlocationsLaurel, MDposted onPosted 15 Days AgoR0255459 AI Platform Engineer, SeniorlocationsLaurel, MDposted onPosted 2 Days AgoR0234072.",
     "job_apply_link": "https://bah.wd1.myworkdayjobs.com/en-US/BAH_Jobs/job/Fort-Meade-MD/UI-Full-Stack-Software-Developer_R0237666?q=software+engineering",
     "id": "bae-systems-ui-full-stack-software-developer-2-locations"
+  },
+  {
+    "employer_name": "BAE Systems",
+    "job_title": "Modeling & Simulation Engineer",
+    "job_city": "2 Locations",
+    "job_state": "US",
+    "job_posted_at": "3w",
+    "job_description": "• Full Stack Mission Essential System Developerlocations2 Locationsposted onPosted 30+ Days AgoR0237863 Front End Software Developer, SeniorlocationsAnnapolis Junction, MDposted onPosted 30+ Days AgoR0252943 AI-Assisted Tooling Software Engineer, SeniorlocationsLaurel, MDposted onPosted 9 Days AgoR0234280 Software Lead and Integration ManagerlocationsPeterson AFB, COposted onPosted 22 Days AgoR0255001 Full Stack Software Engineer, SeniorlocationsLaurel, MDposted onPosted 15 Days AgoR0255459 AI Platform Engineer, SeniorlocationsLaurel, MDposted onPosted 2 Days AgoR0234072.",
+    "job_apply_link": "https://bah.wd1.myworkdayjobs.com/en-US/BAH_Jobs/job/Rome-NY/Modeling---Simulation-Engineer_R0255028?q=software+engineering",
+    "id": "bae-systems-modeling-simulation-engineer-2-locations"
   },
   {
     "employer_name": "BAE Systems",
@@ -685,7 +685,7 @@
     "job_city": "2 Locations",
     "job_state": "US",
     "job_posted_at": "3w",
-    "job_description": "• Knowledge Managerlocations2 Locationsposted onPosted 22 Days AgoR0254182 Software and Systems Engineer, SeniorlocationsChantilly, VAposted onPosted 30+ Days AgoR0251910 Software Developer, SeniorlocationsHerndon, VAposted onPosted 30+ Days AgoR0243767 Software Developer, SeniorlocationsHerndon, VAposted onPosted 30+ Days AgoR0245084 Software Functional Leadlocations2 Locationsposted onPosted 30+ Days AgoR0253912.",
+    "job_description": "• Knowledge Managerlocations2 Locationsposted onPosted 22 Days AgoR0254182 Software and Systems Engineer, SeniorlocationsChantilly, VAposted onPosted 30+ Days AgoR0251910 Software Developer, SeniorlocationsHerndon, VAposted onPosted 30+ Days AgoR0243767 Software Developer, SeniorlocationsHerndon, VAposted onPosted 30+ Days AgoR0245084.",
     "job_apply_link": "https://bah.wd1.myworkdayjobs.com/en-US/BAH_Jobs/job/Aurora-CO/SharePoint-Power-App-Developer_R0254846?q=software+engineering",
     "id": "bae-systems-sharepoint-power-app-developer-2-locations"
   },
@@ -695,7 +695,7 @@
     "job_city": "Atlanta",
     "job_state": "GA",
     "job_posted_at": "1w",
-    "job_description": "• Knowledge Managerlocations2 Locationsposted onPosted 22 Days AgoR0254182 Software and Systems Engineer, SeniorlocationsChantilly, VAposted onPosted 30+ Days AgoR0251910 Software Developer, SeniorlocationsHerndon, VAposted onPosted 30+ Days AgoR0243767 Software Developer, SeniorlocationsHerndon, VAposted onPosted 30+ Days AgoR0245084 Software Functional Leadlocations2 Locationsposted onPosted 30+ Days AgoR0253912.",
+    "job_description": "• Knowledge Managerlocations2 Locationsposted onPosted 22 Days AgoR0254182 Software and Systems Engineer, SeniorlocationsChantilly, VAposted onPosted 30+ Days AgoR0251910 Software Developer, SeniorlocationsHerndon, VAposted onPosted 30+ Days AgoR0243767 Software Developer, SeniorlocationsHerndon, VAposted onPosted 30+ Days AgoR0245084.",
     "job_apply_link": "https://bah.wd1.myworkdayjobs.com/en-US/BAH_Jobs/job/Atlanta-GA/Front-End-Developer_R0255695?q=software+engineering",
     "id": "bae-systems-front-end-developer-atlanta"
   },
@@ -705,9 +705,19 @@
     "job_city": "Washington",
     "job_state": "DC",
     "job_posted_at": "3d",
-    "job_description": "• Knowledge Managerlocations2 Locationsposted onPosted 22 Days AgoR0254182 Software and Systems Engineer, SeniorlocationsChantilly, VAposted onPosted 30+ Days AgoR0251910 Software Developer, SeniorlocationsHerndon, VAposted onPosted 30+ Days AgoR0243767 Software Developer, SeniorlocationsHerndon, VAposted onPosted 30+ Days AgoR0245084 Software Functional Leadlocations2 Locationsposted onPosted 30+ Days AgoR0253912.",
+    "job_description": "• Knowledge Managerlocations2 Locationsposted onPosted 22 Days AgoR0254182 Software and Systems Engineer, SeniorlocationsChantilly, VAposted onPosted 30+ Days AgoR0251910 Software Developer, SeniorlocationsHerndon, VAposted onPosted 30+ Days AgoR0243767 Software Developer, SeniorlocationsHerndon, VAposted onPosted 30+ Days AgoR0245084.",
     "job_apply_link": "https://bah.wd1.myworkdayjobs.com/en-US/BAH_Jobs/job/Washington-DC/Scientific-Software-Engineer_R0254902?q=software+engineering",
     "id": "bae-systems-scientific-engineer-washington"
+  },
+  {
+    "employer_name": "BAE Systems",
+    "job_title": "Software and Systems Engineer, Mid",
+    "job_city": "Chantilly",
+    "job_state": "VA",
+    "job_posted_at": "1d",
+    "job_description": "• Knowledge Managerlocations2 Locationsposted onPosted 22 Days AgoR0254182 Software and Systems Engineer, SeniorlocationsChantilly, VAposted onPosted 30+ Days AgoR0251910 Software Developer, SeniorlocationsHerndon, VAposted onPosted 30+ Days AgoR0243767 Software Developer, SeniorlocationsHerndon, VAposted onPosted 30+ Days AgoR0245084.",
+    "job_apply_link": "https://bah.wd1.myworkdayjobs.com/en-US/BAH_Jobs/job/Chantilly-VA/Software-and-Systems-Engineer--Mid_R0256123?q=software+engineering",
+    "id": "bae-systems-software-and-systems-engineer-mid-chantilly"
   },
   {
     "employer_name": "BAE Systems",
@@ -715,7 +725,7 @@
     "job_city": "Dahlgren",
     "job_state": "VA",
     "job_posted_at": "4w",
-    "job_description": "• Knowledge Managerlocations2 Locationsposted onPosted 22 Days AgoR0254182 Software and Systems Engineer, SeniorlocationsChantilly, VAposted onPosted 30+ Days AgoR0251910 Software Developer, SeniorlocationsHerndon, VAposted onPosted 30+ Days AgoR0243767 Software Developer, SeniorlocationsHerndon, VAposted onPosted 30+ Days AgoR0245084 Software Functional Leadlocations2 Locationsposted onPosted 30+ Days AgoR0253912.",
+    "job_description": "• Knowledge Managerlocations2 Locationsposted onPosted 22 Days AgoR0254182 Software and Systems Engineer, SeniorlocationsChantilly, VAposted onPosted 30+ Days AgoR0251910 Software Developer, SeniorlocationsHerndon, VAposted onPosted 30+ Days AgoR0243767 Software Developer, SeniorlocationsHerndon, VAposted onPosted 30+ Days AgoR0245084.",
     "job_apply_link": "https://bah.wd1.myworkdayjobs.com/en-US/BAH_Jobs/job/Dahlgren-VA/Software-Developer_R0254360-1?q=software+engineering",
     "id": "bae-systems-software-developer-dahlgren"
   },
@@ -725,7 +735,7 @@
     "job_city": "2 Locations",
     "job_state": "US",
     "job_posted_at": "3w",
-    "job_description": "• Knowledge Managerlocations2 Locationsposted onPosted 22 Days AgoR0254182 Software and Systems Engineer, SeniorlocationsChantilly, VAposted onPosted 30+ Days AgoR0251910 Software Developer, SeniorlocationsHerndon, VAposted onPosted 30+ Days AgoR0243767 Software Developer, SeniorlocationsHerndon, VAposted onPosted 30+ Days AgoR0245084 Software Functional Leadlocations2 Locationsposted onPosted 30+ Days AgoR0253912.",
+    "job_description": "• Knowledge Managerlocations2 Locationsposted onPosted 22 Days AgoR0254182 Software and Systems Engineer, SeniorlocationsChantilly, VAposted onPosted 30+ Days AgoR0251910 Software Developer, SeniorlocationsHerndon, VAposted onPosted 30+ Days AgoR0243767 Software Developer, SeniorlocationsHerndon, VAposted onPosted 30+ Days AgoR0245084.",
     "job_apply_link": "https://bah.wd1.myworkdayjobs.com/en-US/BAH_Jobs/job/Belcamp-MD/Software-Developer_R0247611?q=software+engineering",
     "id": "bae-systems-software-developer-2-locations"
   },
@@ -735,7 +745,7 @@
     "job_city": "Huntsville",
     "job_state": "AL",
     "job_posted_at": "1w",
-    "job_description": "• Knowledge Managerlocations2 Locationsposted onPosted 22 Days AgoR0254182 Software and Systems Engineer, SeniorlocationsChantilly, VAposted onPosted 30+ Days AgoR0251910 Software Developer, SeniorlocationsHerndon, VAposted onPosted 30+ Days AgoR0243767 Software Developer, SeniorlocationsHerndon, VAposted onPosted 30+ Days AgoR0245084 Software Functional Leadlocations2 Locationsposted onPosted 30+ Days AgoR0253912.",
+    "job_description": "• Knowledge Managerlocations2 Locationsposted onPosted 22 Days AgoR0254182 Software and Systems Engineer, SeniorlocationsChantilly, VAposted onPosted 30+ Days AgoR0251910 Software Developer, SeniorlocationsHerndon, VAposted onPosted 30+ Days AgoR0243767 Software Developer, SeniorlocationsHerndon, VAposted onPosted 30+ Days AgoR0245084.",
     "job_apply_link": "https://bah.wd1.myworkdayjobs.com/en-US/BAH_Jobs/job/Huntsville-AL/Software-Developer_R0250389?q=software+engineering",
     "id": "bae-systems-software-developer-huntsville"
   },
@@ -745,7 +755,7 @@
     "job_city": "Aberdeen Proving Ground",
     "job_state": "MD",
     "job_posted_at": "1w",
-    "job_description": "• Knowledge Managerlocations2 Locationsposted onPosted 22 Days AgoR0254182 Software and Systems Engineer, SeniorlocationsChantilly, VAposted onPosted 30+ Days AgoR0251910 Software Developer, SeniorlocationsHerndon, VAposted onPosted 30+ Days AgoR0243767 Software Developer, SeniorlocationsHerndon, VAposted onPosted 30+ Days AgoR0245084 Software Functional Leadlocations2 Locationsposted onPosted 30+ Days AgoR0253912.",
+    "job_description": "• Knowledge Managerlocations2 Locationsposted onPosted 22 Days AgoR0254182 Software and Systems Engineer, SeniorlocationsChantilly, VAposted onPosted 30+ Days AgoR0251910 Software Developer, SeniorlocationsHerndon, VAposted onPosted 30+ Days AgoR0243767 Software Developer, SeniorlocationsHerndon, VAposted onPosted 30+ Days AgoR0245084.",
     "job_apply_link": "https://bah.wd1.myworkdayjobs.com/en-US/BAH_Jobs/job/Aberdeen-Proving-Ground-MD/Software-Developer_R0255617?q=software+engineering",
     "id": "bae-systems-software-developer-aberdeen-proving-ground"
   },
@@ -755,7 +765,7 @@
     "job_city": "San Diego",
     "job_state": "CA",
     "job_posted_at": "1w",
-    "job_description": "• Knowledge Managerlocations2 Locationsposted onPosted 22 Days AgoR0254182 Software and Systems Engineer, SeniorlocationsChantilly, VAposted onPosted 30+ Days AgoR0251910 Software Developer, SeniorlocationsHerndon, VAposted onPosted 30+ Days AgoR0243767 Software Developer, SeniorlocationsHerndon, VAposted onPosted 30+ Days AgoR0245084 Software Functional Leadlocations2 Locationsposted onPosted 30+ Days AgoR0253912.",
+    "job_description": "• Knowledge Managerlocations2 Locationsposted onPosted 22 Days AgoR0254182 Software and Systems Engineer, SeniorlocationsChantilly, VAposted onPosted 30+ Days AgoR0251910 Software Developer, SeniorlocationsHerndon, VAposted onPosted 30+ Days AgoR0243767 Software Developer, SeniorlocationsHerndon, VAposted onPosted 30+ Days AgoR0245084.",
     "job_apply_link": "https://bah.wd1.myworkdayjobs.com/en-US/BAH_Jobs/job/San-Diego-CA/Network-Engineer_R0249715?q=software+engineering",
     "id": "bae-systems-software-defined-network-engineer-san-diego"
   },
@@ -765,7 +775,7 @@
     "job_city": "Huntsville",
     "job_state": "AL",
     "job_posted_at": "3w",
-    "job_description": "• Knowledge Managerlocations2 Locationsposted onPosted 22 Days AgoR0254182 Software and Systems Engineer, SeniorlocationsChantilly, VAposted onPosted 30+ Days AgoR0251910 Software Developer, SeniorlocationsHerndon, VAposted onPosted 30+ Days AgoR0243767 Software Developer, SeniorlocationsHerndon, VAposted onPosted 30+ Days AgoR0245084 Software Functional Leadlocations2 Locationsposted onPosted 30+ Days AgoR0253912.",
+    "job_description": "• Knowledge Managerlocations2 Locationsposted onPosted 22 Days AgoR0254182 Software and Systems Engineer, SeniorlocationsChantilly, VAposted onPosted 30+ Days AgoR0251910 Software Developer, SeniorlocationsHerndon, VAposted onPosted 30+ Days AgoR0243767 Software Developer, SeniorlocationsHerndon, VAposted onPosted 30+ Days AgoR0245084.",
     "job_apply_link": "https://bah.wd1.myworkdayjobs.com/en-US/BAH_Jobs/job/Huntsville-AL/Software-Developer-SME_R0248851-1?q=software+engineering",
     "id": "bae-systems-software-developer-sme-huntsville"
   },
@@ -775,7 +785,7 @@
     "job_city": "Dayton",
     "job_state": "OH",
     "job_posted_at": "4w",
-    "job_description": "• Software Developer, SeniorlocationsAberdeen Proving Ground, MDposted onPosted 30+ Days AgoR0252317 Palantir Mission Integration Leadlocations4 Locationsposted onPosted 16 Days AgoR0255399 Application Developer, SeniorlocationsWashington, DCposted onPosted 15 Days AgoR0254452 Application Developer, SeniorlocationsWashington, DCposted onPosted 15 Days AgoR0254453 Software Developer, SeniorlocationsHuntsville, ALposted onPosted 30+ Days AgoR0250384 Software Developer, SeniorlocationsWashington, DCposted onPosted 30+ Days AgoR0253997.",
+    "job_description": "• Software Developer, SeniorlocationsAberdeen Proving Ground, MDposted onPosted 30+ Days AgoR0252317 Application Developer, SeniorlocationsWashington, DCposted onPosted 15 Days AgoR0254452 Application Developer, SeniorlocationsWashington, DCposted onPosted 15 Days AgoR0254453 Software Developer, SeniorlocationsHuntsville, ALposted onPosted 30+ Days AgoR0250384 Software Developer, SeniorlocationsWashington, DCposted onPosted 30+ Days AgoR0253997 Software Functional Leadlocations2 Locationsposted onPosted 30+ Days AgoR0253912.",
     "job_apply_link": "https://bah.wd1.myworkdayjobs.com/en-US/BAH_Jobs/job/Dayton-OH/Software-Developer--Mid_R0254573?q=software+engineering",
     "id": "bae-systems-software-developer-mid-dayton"
   },
@@ -785,7 +795,7 @@
     "job_city": "Aberdeen Proving Ground",
     "job_state": "MD",
     "job_posted_at": "1w",
-    "job_description": "• Software Developer, SeniorlocationsAberdeen Proving Ground, MDposted onPosted 30+ Days AgoR0252317 Palantir Mission Integration Leadlocations4 Locationsposted onPosted 16 Days AgoR0255399 Application Developer, SeniorlocationsWashington, DCposted onPosted 15 Days AgoR0254452 Application Developer, SeniorlocationsWashington, DCposted onPosted 15 Days AgoR0254453 Software Developer, SeniorlocationsHuntsville, ALposted onPosted 30+ Days AgoR0250384 Software Developer, SeniorlocationsWashington, DCposted onPosted 30+ Days AgoR0253997.",
+    "job_description": "• Software Developer, SeniorlocationsAberdeen Proving Ground, MDposted onPosted 30+ Days AgoR0252317 Application Developer, SeniorlocationsWashington, DCposted onPosted 15 Days AgoR0254452 Application Developer, SeniorlocationsWashington, DCposted onPosted 15 Days AgoR0254453 Software Developer, SeniorlocationsHuntsville, ALposted onPosted 30+ Days AgoR0250384 Software Developer, SeniorlocationsWashington, DCposted onPosted 30+ Days AgoR0253997 Software Functional Leadlocations2 Locationsposted onPosted 30+ Days AgoR0253912.",
     "job_apply_link": "https://bah.wd1.myworkdayjobs.com/en-US/BAH_Jobs/job/Aberdeen-Proving-Ground-MD/Software-Developer--Mid_R0255839?q=software+engineering",
     "id": "bae-systems-software-developer-mid-aberdeen-proving-ground"
   },
@@ -795,7 +805,7 @@
     "job_city": "Oxnard",
     "job_state": "CA",
     "job_posted_at": "4w",
-    "job_description": "• Software Developer, SeniorlocationsAberdeen Proving Ground, MDposted onPosted 30+ Days AgoR0252317 Palantir Mission Integration Leadlocations4 Locationsposted onPosted 16 Days AgoR0255399 Application Developer, SeniorlocationsWashington, DCposted onPosted 15 Days AgoR0254452 Application Developer, SeniorlocationsWashington, DCposted onPosted 15 Days AgoR0254453 Software Developer, SeniorlocationsHuntsville, ALposted onPosted 30+ Days AgoR0250384 Software Developer, SeniorlocationsWashington, DCposted onPosted 30+ Days AgoR0253997.",
+    "job_description": "• Software Developer, SeniorlocationsAberdeen Proving Ground, MDposted onPosted 30+ Days AgoR0252317 Application Developer, SeniorlocationsWashington, DCposted onPosted 15 Days AgoR0254452 Application Developer, SeniorlocationsWashington, DCposted onPosted 15 Days AgoR0254453 Software Developer, SeniorlocationsHuntsville, ALposted onPosted 30+ Days AgoR0250384 Software Developer, SeniorlocationsWashington, DCposted onPosted 30+ Days AgoR0253997 Software Functional Leadlocations2 Locationsposted onPosted 30+ Days AgoR0253912.",
     "job_apply_link": "https://bah.wd1.myworkdayjobs.com/en-US/BAH_Jobs/job/Oxnard-CA/Maritime-Software-Integration-and-DevOps-Engineer_R0252944?q=software+engineering",
     "id": "bae-systems-maritime-software-integration-and-devops-engineer-oxnard"
   },
@@ -805,7 +815,7 @@
     "job_city": "Chantilly",
     "job_state": "VA",
     "job_posted_at": "3w",
-    "job_description": "• Software Developer, SeniorlocationsAberdeen Proving Ground, MDposted onPosted 30+ Days AgoR0252317 Palantir Mission Integration Leadlocations4 Locationsposted onPosted 16 Days AgoR0255399 Application Developer, SeniorlocationsWashington, DCposted onPosted 15 Days AgoR0254452 Application Developer, SeniorlocationsWashington, DCposted onPosted 15 Days AgoR0254453 Software Developer, SeniorlocationsHuntsville, ALposted onPosted 30+ Days AgoR0250384 Software Developer, SeniorlocationsWashington, DCposted onPosted 30+ Days AgoR0253997.",
+    "job_description": "• Software Developer, SeniorlocationsAberdeen Proving Ground, MDposted onPosted 30+ Days AgoR0252317 Application Developer, SeniorlocationsWashington, DCposted onPosted 15 Days AgoR0254452 Application Developer, SeniorlocationsWashington, DCposted onPosted 15 Days AgoR0254453 Software Developer, SeniorlocationsHuntsville, ALposted onPosted 30+ Days AgoR0250384 Software Developer, SeniorlocationsWashington, DCposted onPosted 30+ Days AgoR0253997 Software Functional Leadlocations2 Locationsposted onPosted 30+ Days AgoR0253912.",
     "job_apply_link": "https://bah.wd1.myworkdayjobs.com/en-US/BAH_Jobs/job/Chantilly-VA/Full-Stack-Developer_R0254611?q=software+engineering",
     "id": "bae-systems-full-stack-software-developer-chantilly"
   },
@@ -815,7 +825,7 @@
     "job_city": "Washington",
     "job_state": "DC",
     "job_posted_at": "2d",
-    "job_description": "• Software Developer, SeniorlocationsAberdeen Proving Ground, MDposted onPosted 30+ Days AgoR0252317 Palantir Mission Integration Leadlocations4 Locationsposted onPosted 16 Days AgoR0255399 Application Developer, SeniorlocationsWashington, DCposted onPosted 15 Days AgoR0254452 Application Developer, SeniorlocationsWashington, DCposted onPosted 15 Days AgoR0254453 Software Developer, SeniorlocationsHuntsville, ALposted onPosted 30+ Days AgoR0250384 Software Developer, SeniorlocationsWashington, DCposted onPosted 30+ Days AgoR0253997.",
+    "job_description": "• Software Developer, SeniorlocationsAberdeen Proving Ground, MDposted onPosted 30+ Days AgoR0252317 Application Developer, SeniorlocationsWashington, DCposted onPosted 15 Days AgoR0254452 Application Developer, SeniorlocationsWashington, DCposted onPosted 15 Days AgoR0254453 Software Developer, SeniorlocationsHuntsville, ALposted onPosted 30+ Days AgoR0250384 Software Developer, SeniorlocationsWashington, DCposted onPosted 30+ Days AgoR0253997 Software Functional Leadlocations2 Locationsposted onPosted 30+ Days AgoR0253912.",
     "job_apply_link": "https://bah.wd1.myworkdayjobs.com/en-US/BAH_Jobs/job/Washington-DC/Application-Developer--Mid_R0255441?q=software+engineering",
     "id": "bae-systems-application-developer-mid-washington"
   },
@@ -825,7 +835,7 @@
     "job_city": "Virginia Beach",
     "job_state": "VA",
     "job_posted_at": "1w",
-    "job_description": "• Software Developer, SeniorlocationsAberdeen Proving Ground, MDposted onPosted 30+ Days AgoR0252317 Palantir Mission Integration Leadlocations4 Locationsposted onPosted 16 Days AgoR0255399 Application Developer, SeniorlocationsWashington, DCposted onPosted 15 Days AgoR0254452 Application Developer, SeniorlocationsWashington, DCposted onPosted 15 Days AgoR0254453 Software Developer, SeniorlocationsHuntsville, ALposted onPosted 30+ Days AgoR0250384 Software Developer, SeniorlocationsWashington, DCposted onPosted 30+ Days AgoR0253997.",
+    "job_description": "• Software Developer, SeniorlocationsAberdeen Proving Ground, MDposted onPosted 30+ Days AgoR0252317 Application Developer, SeniorlocationsWashington, DCposted onPosted 15 Days AgoR0254452 Application Developer, SeniorlocationsWashington, DCposted onPosted 15 Days AgoR0254453 Software Developer, SeniorlocationsHuntsville, ALposted onPosted 30+ Days AgoR0250384 Software Developer, SeniorlocationsWashington, DCposted onPosted 30+ Days AgoR0253997 Software Functional Leadlocations2 Locationsposted onPosted 30+ Days AgoR0253912.",
     "job_apply_link": "https://bah.wd1.myworkdayjobs.com/en-US/BAH_Jobs/job/Virginia-Beach-VA/Special-Operations-Integration-Engineer_R0255650?q=software+engineering",
     "id": "bae-systems-special-operations-integration-engineer-virginia-beach"
   },
@@ -835,7 +845,7 @@
     "job_city": "College Park",
     "job_state": "MD",
     "job_posted_at": "2w",
-    "job_description": "• DevOps Engineer, MidlocationsCollege Park, MDposted onPosted 15 Days AgoR0255461 Naval Hardware and Software Configuration Management LeadlocationsWashington, DCposted onPosted 30+ Days AgoR0251831 Naval Hardware and Software Configuration Management LeadlocationsWashington, DCposted onPosted 9 Days AgoR0255904 Cybersecurity Test Engineer, JuniorlocationsRome, NYposted onPosted 30+ Days AgoR0253386 Mobile CNO Developer, Leadlocations2 Locationsposted onPosted 10 Days AgoR0255754 SIGINT Analyst, SeniorlocationsFort Meade, MDposted onPosted 28 Days AgoR0254752 CNO Developer, Seniorlocations2 Locationsposted onPosted 3 Days AgoR0255753 Chief Engineerlocations2 Locationsposted onPosted 30+ Days AgoR0231539.",
+    "job_description": "• DevOps Engineer, MidlocationsCollege Park, MDposted onPosted 15 Days AgoR0255461 Naval Hardware and Software Configuration Management LeadlocationsWashington, DCposted onPosted 30+ Days AgoR0251831 Naval Hardware and Software Configuration Management LeadlocationsWashington, DCposted onPosted 9 Days AgoR0255904 Palantir Mission Integration Leadlocations4 Locationsposted onPosted 16 Days AgoR0255399 Cybersecurity Test Engineer, JuniorlocationsRome, NYposted onPosted 30+ Days AgoR0253386 Mobile CNO Developer, Leadlocations2 Locationsposted onPosted 10 Days AgoR0255754 SIGINT Analyst, SeniorlocationsFort Meade, MDposted onPosted 28 Days AgoR0254752 CNO Developer, Seniorlocations2 Locationsposted onPosted 3 Days AgoR0255753 Chief Engineerlocations2 Locationsposted onPosted 30+ Days AgoR0231539.",
     "job_apply_link": "https://bah.wd1.myworkdayjobs.com/en-US/BAH_Jobs/job/College-Park-MD/DevOps-Engineer--Mid_R0255461?q=software+engineering",
     "id": "bae-systems-devops-engineer-mid-college-park"
   },
@@ -845,7 +855,7 @@
     "job_city": "Port Hueneme",
     "job_state": "CA",
     "job_posted_at": "3w",
-    "job_description": "• DevOps Engineer, MidlocationsCollege Park, MDposted onPosted 15 Days AgoR0255461 Naval Hardware and Software Configuration Management LeadlocationsWashington, DCposted onPosted 30+ Days AgoR0251831 Naval Hardware and Software Configuration Management LeadlocationsWashington, DCposted onPosted 9 Days AgoR0255904 Cybersecurity Test Engineer, JuniorlocationsRome, NYposted onPosted 30+ Days AgoR0253386 Mobile CNO Developer, Leadlocations2 Locationsposted onPosted 10 Days AgoR0255754 SIGINT Analyst, SeniorlocationsFort Meade, MDposted onPosted 28 Days AgoR0254752 CNO Developer, Seniorlocations2 Locationsposted onPosted 3 Days AgoR0255753 Chief Engineerlocations2 Locationsposted onPosted 30+ Days AgoR0231539.",
+    "job_description": "• DevOps Engineer, MidlocationsCollege Park, MDposted onPosted 15 Days AgoR0255461 Naval Hardware and Software Configuration Management LeadlocationsWashington, DCposted onPosted 30+ Days AgoR0251831 Naval Hardware and Software Configuration Management LeadlocationsWashington, DCposted onPosted 9 Days AgoR0255904 Palantir Mission Integration Leadlocations4 Locationsposted onPosted 16 Days AgoR0255399 Cybersecurity Test Engineer, JuniorlocationsRome, NYposted onPosted 30+ Days AgoR0253386 Mobile CNO Developer, Leadlocations2 Locationsposted onPosted 10 Days AgoR0255754 SIGINT Analyst, SeniorlocationsFort Meade, MDposted onPosted 28 Days AgoR0254752 CNO Developer, Seniorlocations2 Locationsposted onPosted 3 Days AgoR0255753 Chief Engineerlocations2 Locationsposted onPosted 30+ Days AgoR0231539.",
     "job_apply_link": "https://bah.wd1.myworkdayjobs.com/en-US/BAH_Jobs/job/Port-Hueneme-CA/Software-and-Documentation-Support-Engineer--Mid_R0254790?q=software+engineering",
     "id": "bae-systems-software-and-documentation-support-engineer-mid-port-hueneme"
   },
@@ -855,7 +865,7 @@
     "job_city": "Tampa",
     "job_state": "FL",
     "job_posted_at": "2w",
-    "job_description": "• DevOps Engineer, MidlocationsCollege Park, MDposted onPosted 15 Days AgoR0255461 Naval Hardware and Software Configuration Management LeadlocationsWashington, DCposted onPosted 30+ Days AgoR0251831 Naval Hardware and Software Configuration Management LeadlocationsWashington, DCposted onPosted 9 Days AgoR0255904 Cybersecurity Test Engineer, JuniorlocationsRome, NYposted onPosted 30+ Days AgoR0253386 Mobile CNO Developer, Leadlocations2 Locationsposted onPosted 10 Days AgoR0255754 SIGINT Analyst, SeniorlocationsFort Meade, MDposted onPosted 28 Days AgoR0254752 CNO Developer, Seniorlocations2 Locationsposted onPosted 3 Days AgoR0255753 Chief Engineerlocations2 Locationsposted onPosted 30+ Days AgoR0231539.",
+    "job_description": "• DevOps Engineer, MidlocationsCollege Park, MDposted onPosted 15 Days AgoR0255461 Naval Hardware and Software Configuration Management LeadlocationsWashington, DCposted onPosted 30+ Days AgoR0251831 Naval Hardware and Software Configuration Management LeadlocationsWashington, DCposted onPosted 9 Days AgoR0255904 Palantir Mission Integration Leadlocations4 Locationsposted onPosted 16 Days AgoR0255399 Cybersecurity Test Engineer, JuniorlocationsRome, NYposted onPosted 30+ Days AgoR0253386 Mobile CNO Developer, Leadlocations2 Locationsposted onPosted 10 Days AgoR0255754 SIGINT Analyst, SeniorlocationsFort Meade, MDposted onPosted 28 Days AgoR0254752 CNO Developer, Seniorlocations2 Locationsposted onPosted 3 Days AgoR0255753 Chief Engineerlocations2 Locationsposted onPosted 30+ Days AgoR0231539.",
     "job_apply_link": "https://bah.wd1.myworkdayjobs.com/en-US/BAH_Jobs/job/Tampa-FL/Offensive-Cybersecurity-Engineer_R0255244-1?q=software+engineering",
     "id": "bae-systems-offensive-cybersecurity-engineer-tampa"
   },
@@ -865,7 +875,7 @@
     "job_city": "6 Locations",
     "job_state": "US",
     "job_posted_at": "1w",
-    "job_description": "• DevOps Engineer, MidlocationsCollege Park, MDposted onPosted 15 Days AgoR0255461 Naval Hardware and Software Configuration Management LeadlocationsWashington, DCposted onPosted 30+ Days AgoR0251831 Naval Hardware and Software Configuration Management LeadlocationsWashington, DCposted onPosted 9 Days AgoR0255904 Cybersecurity Test Engineer, JuniorlocationsRome, NYposted onPosted 30+ Days AgoR0253386 Mobile CNO Developer, Leadlocations2 Locationsposted onPosted 10 Days AgoR0255754 SIGINT Analyst, SeniorlocationsFort Meade, MDposted onPosted 28 Days AgoR0254752 CNO Developer, Seniorlocations2 Locationsposted onPosted 3 Days AgoR0255753 Chief Engineerlocations2 Locationsposted onPosted 30+ Days AgoR0231539.",
+    "job_description": "• DevOps Engineer, MidlocationsCollege Park, MDposted onPosted 15 Days AgoR0255461 Naval Hardware and Software Configuration Management LeadlocationsWashington, DCposted onPosted 30+ Days AgoR0251831 Naval Hardware and Software Configuration Management LeadlocationsWashington, DCposted onPosted 9 Days AgoR0255904 Palantir Mission Integration Leadlocations4 Locationsposted onPosted 16 Days AgoR0255399 Cybersecurity Test Engineer, JuniorlocationsRome, NYposted onPosted 30+ Days AgoR0253386 Mobile CNO Developer, Leadlocations2 Locationsposted onPosted 10 Days AgoR0255754 SIGINT Analyst, SeniorlocationsFort Meade, MDposted onPosted 28 Days AgoR0254752 CNO Developer, Seniorlocations2 Locationsposted onPosted 3 Days AgoR0255753 Chief Engineerlocations2 Locationsposted onPosted 30+ Days AgoR0231539.",
     "job_apply_link": "https://bah.wd1.myworkdayjobs.com/en-US/BAH_Jobs/job/El-Segundo-CA/Cyber-Warfare-Engineer_R0252931-1?q=software+engineering",
     "id": "bae-systems-cyber-warfare-engineer-6-locations"
   },
@@ -875,7 +885,7 @@
     "job_city": "Hill AFB",
     "job_state": "UT",
     "job_posted_at": "1w",
-    "job_description": "• DevOps Engineer, MidlocationsCollege Park, MDposted onPosted 15 Days AgoR0255461 Naval Hardware and Software Configuration Management LeadlocationsWashington, DCposted onPosted 30+ Days AgoR0251831 Naval Hardware and Software Configuration Management LeadlocationsWashington, DCposted onPosted 9 Days AgoR0255904 Cybersecurity Test Engineer, JuniorlocationsRome, NYposted onPosted 30+ Days AgoR0253386 Mobile CNO Developer, Leadlocations2 Locationsposted onPosted 10 Days AgoR0255754 SIGINT Analyst, SeniorlocationsFort Meade, MDposted onPosted 28 Days AgoR0254752 CNO Developer, Seniorlocations2 Locationsposted onPosted 3 Days AgoR0255753 Chief Engineerlocations2 Locationsposted onPosted 30+ Days AgoR0231539.",
+    "job_description": "• DevOps Engineer, MidlocationsCollege Park, MDposted onPosted 15 Days AgoR0255461 Naval Hardware and Software Configuration Management LeadlocationsWashington, DCposted onPosted 30+ Days AgoR0251831 Naval Hardware and Software Configuration Management LeadlocationsWashington, DCposted onPosted 9 Days AgoR0255904 Palantir Mission Integration Leadlocations4 Locationsposted onPosted 16 Days AgoR0255399 Cybersecurity Test Engineer, JuniorlocationsRome, NYposted onPosted 30+ Days AgoR0253386 Mobile CNO Developer, Leadlocations2 Locationsposted onPosted 10 Days AgoR0255754 SIGINT Analyst, SeniorlocationsFort Meade, MDposted onPosted 28 Days AgoR0254752 CNO Developer, Seniorlocations2 Locationsposted onPosted 3 Days AgoR0255753 Chief Engineerlocations2 Locationsposted onPosted 30+ Days AgoR0231539.",
     "job_apply_link": "https://bah.wd1.myworkdayjobs.com/en-US/BAH_Jobs/job/Hill-AFB-UT/Cryptography-Engineer---Analyst_R0255609-1?q=software+engineering",
     "id": "bae-systems-cryptography-engineer-analyst-hill-afb"
   },
@@ -885,7 +895,7 @@
     "job_city": "2 Locations",
     "job_state": "US",
     "job_posted_at": "2w",
-    "job_description": "• DevOps Engineer, MidlocationsCollege Park, MDposted onPosted 15 Days AgoR0255461 Naval Hardware and Software Configuration Management LeadlocationsWashington, DCposted onPosted 30+ Days AgoR0251831 Naval Hardware and Software Configuration Management LeadlocationsWashington, DCposted onPosted 9 Days AgoR0255904 Cybersecurity Test Engineer, JuniorlocationsRome, NYposted onPosted 30+ Days AgoR0253386 Mobile CNO Developer, Leadlocations2 Locationsposted onPosted 10 Days AgoR0255754 SIGINT Analyst, SeniorlocationsFort Meade, MDposted onPosted 28 Days AgoR0254752 CNO Developer, Seniorlocations2 Locationsposted onPosted 3 Days AgoR0255753 Chief Engineerlocations2 Locationsposted onPosted 30+ Days AgoR0231539.",
+    "job_description": "• DevOps Engineer, MidlocationsCollege Park, MDposted onPosted 15 Days AgoR0255461 Naval Hardware and Software Configuration Management LeadlocationsWashington, DCposted onPosted 30+ Days AgoR0251831 Naval Hardware and Software Configuration Management LeadlocationsWashington, DCposted onPosted 9 Days AgoR0255904 Palantir Mission Integration Leadlocations4 Locationsposted onPosted 16 Days AgoR0255399 Cybersecurity Test Engineer, JuniorlocationsRome, NYposted onPosted 30+ Days AgoR0253386 Mobile CNO Developer, Leadlocations2 Locationsposted onPosted 10 Days AgoR0255754 SIGINT Analyst, SeniorlocationsFort Meade, MDposted onPosted 28 Days AgoR0254752 CNO Developer, Seniorlocations2 Locationsposted onPosted 3 Days AgoR0255753 Chief Engineerlocations2 Locationsposted onPosted 30+ Days AgoR0231539.",
     "job_apply_link": "https://bah.wd1.myworkdayjobs.com/en-US/BAH_Jobs/job/Washington-DC/AI-Enablement-Engineer--Mid_R0255118?q=software+engineering",
     "id": "bae-systems-ai-enablement-engineer-mid-2-locations"
   },
@@ -895,7 +905,7 @@
     "job_city": "Lorton",
     "job_state": "VA",
     "job_posted_at": "2w",
-    "job_description": "• DevOps Engineer, MidlocationsCollege Park, MDposted onPosted 15 Days AgoR0255461 Naval Hardware and Software Configuration Management LeadlocationsWashington, DCposted onPosted 30+ Days AgoR0251831 Naval Hardware and Software Configuration Management LeadlocationsWashington, DCposted onPosted 9 Days AgoR0255904 Cybersecurity Test Engineer, JuniorlocationsRome, NYposted onPosted 30+ Days AgoR0253386 Mobile CNO Developer, Leadlocations2 Locationsposted onPosted 10 Days AgoR0255754 SIGINT Analyst, SeniorlocationsFort Meade, MDposted onPosted 28 Days AgoR0254752 CNO Developer, Seniorlocations2 Locationsposted onPosted 3 Days AgoR0255753 Chief Engineerlocations2 Locationsposted onPosted 30+ Days AgoR0231539.",
+    "job_description": "• DevOps Engineer, MidlocationsCollege Park, MDposted onPosted 15 Days AgoR0255461 Naval Hardware and Software Configuration Management LeadlocationsWashington, DCposted onPosted 30+ Days AgoR0251831 Naval Hardware and Software Configuration Management LeadlocationsWashington, DCposted onPosted 9 Days AgoR0255904 Palantir Mission Integration Leadlocations4 Locationsposted onPosted 16 Days AgoR0255399 Cybersecurity Test Engineer, JuniorlocationsRome, NYposted onPosted 30+ Days AgoR0253386 Mobile CNO Developer, Leadlocations2 Locationsposted onPosted 10 Days AgoR0255754 SIGINT Analyst, SeniorlocationsFort Meade, MDposted onPosted 28 Days AgoR0254752 CNO Developer, Seniorlocations2 Locationsposted onPosted 3 Days AgoR0255753 Chief Engineerlocations2 Locationsposted onPosted 30+ Days AgoR0231539.",
     "job_apply_link": "https://bah.wd1.myworkdayjobs.com/en-US/BAH_Jobs/job/Lorton-VA/Autonomy-Engineer_R0249018?q=software+engineering",
     "id": "bae-systems-autonomy-engineer-lorton"
   },
@@ -905,7 +915,7 @@
     "job_city": "Fort Meade",
     "job_state": "MD",
     "job_posted_at": "3w",
-    "job_description": "• DevOps Engineer, MidlocationsCollege Park, MDposted onPosted 15 Days AgoR0255461 Naval Hardware and Software Configuration Management LeadlocationsWashington, DCposted onPosted 30+ Days AgoR0251831 Naval Hardware and Software Configuration Management LeadlocationsWashington, DCposted onPosted 9 Days AgoR0255904 Cybersecurity Test Engineer, JuniorlocationsRome, NYposted onPosted 30+ Days AgoR0253386 Mobile CNO Developer, Leadlocations2 Locationsposted onPosted 10 Days AgoR0255754 SIGINT Analyst, SeniorlocationsFort Meade, MDposted onPosted 28 Days AgoR0254752 CNO Developer, Seniorlocations2 Locationsposted onPosted 3 Days AgoR0255753 Chief Engineerlocations2 Locationsposted onPosted 30+ Days AgoR0231539.",
+    "job_description": "• DevOps Engineer, MidlocationsCollege Park, MDposted onPosted 15 Days AgoR0255461 Naval Hardware and Software Configuration Management LeadlocationsWashington, DCposted onPosted 30+ Days AgoR0251831 Naval Hardware and Software Configuration Management LeadlocationsWashington, DCposted onPosted 9 Days AgoR0255904 Palantir Mission Integration Leadlocations4 Locationsposted onPosted 16 Days AgoR0255399 Cybersecurity Test Engineer, JuniorlocationsRome, NYposted onPosted 30+ Days AgoR0253386 Mobile CNO Developer, Leadlocations2 Locationsposted onPosted 10 Days AgoR0255754 SIGINT Analyst, SeniorlocationsFort Meade, MDposted onPosted 28 Days AgoR0254752 CNO Developer, Seniorlocations2 Locationsposted onPosted 3 Days AgoR0255753 Chief Engineerlocations2 Locationsposted onPosted 30+ Days AgoR0231539.",
     "job_apply_link": "https://bah.wd1.myworkdayjobs.com/en-US/BAH_Jobs/job/Fort-Meade-MD/Applied-AI-Engineer_R0249431?q=software+engineering",
     "id": "bae-systems-applied-ai-engineer-fort-meade"
   },
@@ -915,7 +925,7 @@
     "job_city": "2 Locations",
     "job_state": "US",
     "job_posted_at": "1w",
-    "job_description": "• DevOps Engineer, MidlocationsCollege Park, MDposted onPosted 15 Days AgoR0255461 Naval Hardware and Software Configuration Management LeadlocationsWashington, DCposted onPosted 30+ Days AgoR0251831 Naval Hardware and Software Configuration Management LeadlocationsWashington, DCposted onPosted 9 Days AgoR0255904 Cybersecurity Test Engineer, JuniorlocationsRome, NYposted onPosted 30+ Days AgoR0253386 Mobile CNO Developer, Leadlocations2 Locationsposted onPosted 10 Days AgoR0255754 SIGINT Analyst, SeniorlocationsFort Meade, MDposted onPosted 28 Days AgoR0254752 CNO Developer, Seniorlocations2 Locationsposted onPosted 3 Days AgoR0255753 Chief Engineerlocations2 Locationsposted onPosted 30+ Days AgoR0231539.",
+    "job_description": "• DevOps Engineer, MidlocationsCollege Park, MDposted onPosted 15 Days AgoR0255461 Naval Hardware and Software Configuration Management LeadlocationsWashington, DCposted onPosted 30+ Days AgoR0251831 Naval Hardware and Software Configuration Management LeadlocationsWashington, DCposted onPosted 9 Days AgoR0255904 Palantir Mission Integration Leadlocations4 Locationsposted onPosted 16 Days AgoR0255399 Cybersecurity Test Engineer, JuniorlocationsRome, NYposted onPosted 30+ Days AgoR0253386 Mobile CNO Developer, Leadlocations2 Locationsposted onPosted 10 Days AgoR0255754 SIGINT Analyst, SeniorlocationsFort Meade, MDposted onPosted 28 Days AgoR0254752 CNO Developer, Seniorlocations2 Locationsposted onPosted 3 Days AgoR0255753 Chief Engineerlocations2 Locationsposted onPosted 30+ Days AgoR0231539.",
     "job_apply_link": "https://bah.wd1.myworkdayjobs.com/en-US/BAH_Jobs/job/McLean-VA/Mobile-CNO-Developer_R0255718-1?q=software+engineering",
     "id": "bae-systems-mobile-cno-developer-2-locations"
   },
@@ -925,7 +935,7 @@
     "job_city": "2 Locations",
     "job_state": "US",
     "job_posted_at": "1w",
-    "job_description": "• DevOps Engineer, MidlocationsCollege Park, MDposted onPosted 15 Days AgoR0255461 Naval Hardware and Software Configuration Management LeadlocationsWashington, DCposted onPosted 30+ Days AgoR0251831 Naval Hardware and Software Configuration Management LeadlocationsWashington, DCposted onPosted 9 Days AgoR0255904 Cybersecurity Test Engineer, JuniorlocationsRome, NYposted onPosted 30+ Days AgoR0253386 Mobile CNO Developer, Leadlocations2 Locationsposted onPosted 10 Days AgoR0255754 SIGINT Analyst, SeniorlocationsFort Meade, MDposted onPosted 28 Days AgoR0254752 CNO Developer, Seniorlocations2 Locationsposted onPosted 3 Days AgoR0255753 Chief Engineerlocations2 Locationsposted onPosted 30+ Days AgoR0231539.",
+    "job_description": "• DevOps Engineer, MidlocationsCollege Park, MDposted onPosted 15 Days AgoR0255461 Naval Hardware and Software Configuration Management LeadlocationsWashington, DCposted onPosted 30+ Days AgoR0251831 Naval Hardware and Software Configuration Management LeadlocationsWashington, DCposted onPosted 9 Days AgoR0255904 Palantir Mission Integration Leadlocations4 Locationsposted onPosted 16 Days AgoR0255399 Cybersecurity Test Engineer, JuniorlocationsRome, NYposted onPosted 30+ Days AgoR0253386 Mobile CNO Developer, Leadlocations2 Locationsposted onPosted 10 Days AgoR0255754 SIGINT Analyst, SeniorlocationsFort Meade, MDposted onPosted 28 Days AgoR0254752 CNO Developer, Seniorlocations2 Locationsposted onPosted 3 Days AgoR0255753 Chief Engineerlocations2 Locationsposted onPosted 30+ Days AgoR0231539.",
     "job_apply_link": "https://bah.wd1.myworkdayjobs.com/en-US/BAH_Jobs/job/McLean-VA/CNO-Developer_R0255741?q=software+engineering",
     "id": "bae-systems-cno-developer-2-locations"
   },
@@ -1068,16 +1078,6 @@
     "job_description": "• Program Manager – Product & Program Management (Agentic AI, ValueOps & R&D Transformation)locations2 Locationstime typeFull timeposted onPosted 30+ Days AgoR027898 Principal Kubernetes Solutions ArchitectlocationsGermany-Remote Locationtime typeFull timeposted onPosted 30 Days AgoR026739 Principal Kubernetes Solutions Architectlocations6 Locationstime typeFull timeposted onPosted 30 Days AgoR026714 Principal Kubernetes Solutions Architectlocations6 Locationstime typeFull timeposted onPosted 30 Days AgoR026510 Principal UX Design LeadlocationsUSA-CA - Promontory Etime typeFull timeposted onPosted 30 Days AgoR027894.",
     "job_apply_link": "https://broadcom.wd1.myworkdayjobs.com/en-US/External_Career/job/USA-Pennsylvania-Breinigsville-9999-Hamilton-Blvd/Mfg-Support-Ops-2_R028135?q=software+engineering&locationCountry=bc33aa3152ec42d4995f4791a106ed09",
     "id": "broadcom-mfg-support-ops-usa-pennsylvania-breinigsville-9999-hamilton-blvd"
-  },
-  {
-    "employer_name": "ABB",
-    "job_title": "Digital Automation & Control Engineer",
-    "job_city": "Available in one of 184 locations",
-    "job_state": "US",
-    "job_posted_at": "1h",
-    "job_description": "• Customer events News & media Who we are Innovation Careers Sustainability Supplying EEO and Affirmative Action.",
-    "job_apply_link": "https://careers.abb/global/en/job/JR00053582/Digital-Automation-Control-Engineer",
-    "id": "abb-digital-automation-control-engineer-available-in-one-of-184-locations"
   },
   {
     "employer_name": "ABB",
@@ -1405,7 +1405,7 @@
     "job_city": "Location Dalmine",
     "job_state": "Bergamo",
     "job_posted_at": "1h",
-    "job_description": "• Customer events News & media Who we are Innovation Careers Sustainability Supplying EEO and Affirmative Action Candidate Log in GlobalEnter location or LanguageClear textCzech German English (Global) SelectedEnglish (United States) Spanish (Global) Finnish French (Canada) French (Global) Italian (Global) Dutch Polish Portuguese (Global) Swedish Chinese (China) Saved jobs(0) Candidate Log in GlobalEnter location or LanguageClear textCzech German English (Global) SelectedEnglish (United States) Spanish (Global) Finnish French (Canada) French (Global) Italian (Global) Dutch Polish Portuguese (Global) Swedish Chinese (China).",
+    "job_description": "• Customer events News & media Who we are Innovation Careers Sustainability Supplying EEO and Affirmative Action.",
     "job_apply_link": "https://careers.abb/global/en/job/JR00055411/R-D-Control-Engineer",
     "id": "abb-r-d-control-engineer-location-dalmine"
   },
@@ -1415,7 +1415,7 @@
     "job_city": "Location Minden",
     "job_state": "North Rhine-Westphalia",
     "job_posted_at": "1h",
-    "job_description": "• Project Commissioning Engineer (f/m/d) Location Minden, North Rhine-Westphalia, Germany Category Engineering Senior Electrical Project Engineer (80–100%) Location Untersiggenthal, Aargau, Switzerland Category Engineering Trainee/Project Support - Talent Pool Available in one of 2 locations Category Engineering Global Engineering Process & Traceability Management Lead (80-100%) Location Untersiggenthal, Aargau, Switzerland Category Engineering Automation HW Engineer - Talent Pool Available in one of 2 locations Category Engineering Manager, NEMA Product Competitiveness (flexible location) Available in one of 3 locations Category Engineering Automation Project Engineer Location Plzen, Plzeňský kraj, Czechia Category Engineering Engineering AI Adoption & Implementation Specialist (80-100%) Location Baden, Aargau, Switzerland Category Engineering Project Engineer Available in one of 3 locations Category Engineering Creating, maintaining and updating technical documentation, circuit diagrams, and test and inspection instructions as well as ensuring their currency and completenessActing as the central technical contact between global Engineering and the Production, Test Area, and Service functionsSupporting the manufacturing, testing, and commissioning of our products, analyzing technical problems, and coordinating the implementation of sustainable solutionsAnalyzing software-related error messages, supporting the adaptation of existing software configurations, and ensuring compatibility between different product and software versionsSupporting cross-site engineering projects and promoting structured knowledge transfer between our national and international sitesContributing to the development of new products, the creation of test concepts, and the technical optimization of existing solutionsSupporting the planning, execution, and evaluation of type tests as well as the qualification and validation of our products Completed degree in electrical engineering with a focus on power electronics, or a comparable technical qualification (technician)One to three years practical experience with electrical test and measurement methods, and in the systematic analysis and resolution of technical faultsKnowledge of electrical engineering and power electronics, and a good understanding of electrical circuits, technical drawings, and circuit diagramsUnderstanding of the interaction between, hardware, firmware, and softwareExperience in developing and technically optimizing electrical products, and in creating test concepts and inspection strategiesExperience in product validation in power electronics or railway technologySelf-organized, structured, and solution-oriented way of working, and solid teamwork skillsFluent German and English Customer events News & media Who we are Innovation Careers Sustainability Supplying EEO and Affirmative Action.",
+    "job_description": "• Customer events News & media Who we are Innovation Careers Sustainability Supplying EEO and Affirmative Action.",
     "job_apply_link": "https://careers.abb/global/en/job/JR00056454/Power-Electronics-Support-Engineer-f-m-d",
     "id": "abb-power-electronics-support-engineer-f-m-d-location-minden"
   },
@@ -1425,7 +1425,7 @@
     "job_city": "Location Ratingen",
     "job_state": "North Rhine-Westphalia",
     "job_posted_at": "1h",
-    "job_description": "• Working student (m/f/d) in Industrialization Location Ratingen, North Rhine-Westphalia, Germany Category Administration & Support Working Student (f/m/d) in Production of Circuit Breakers and Pole Parts Location Ratingen, North Rhine-Westphalia, Germany Category Administration & Support Working student (m/f/d) in the field of Circuit Breaker Product Development Location Ratingen, North Rhine-Westphalia, Germany Category Administration & Support Master's Thesis (m/f/d) - Model Predictive Control in Rolling Mill Processes Location Mannheim, Baden-Wurttemberg, Germany Category Administration & Support Duales Studium Elektro- und Informationstechnik - Automation (m/w/d) 2027 Location Ratingen, North Rhine-Westphalia, Germany Category Administration & Support Werkstudent (m/w/d) im Bereich technische Infrastruktur Location Ratingen, North Rhine-Westphalia, Germany Category Administration & Support Working Student (m/f/d) – Mechanical Testing Laboratory Location Ratingen, North Rhine-Westphalia, Germany Category Administration & Support Working Student (f/m/d) in Controlling Business Intelligence & Automation Location Ratingen, North Rhine-Westphalia, Germany Category Administration & Support Working student (m/f/d) Power BI / Power Apps Implementation Location Heidelberg, Baden-Wurttemberg, Germany Category Administration & Support Currently pursuing a degree in Electrical Engineering or Mechanical EngineeringExperience with CAD software, proficient use of Microsoft 365 applications, and knowledge of engineering materials are considered an advantageGood written and spoken German and English language skillsInterest in experimental work, the analysis of technical challenges, and laboratory activitiesAbility to independently familiarize oneself with new technologies and processesSolution-oriented mindset combined with a pragmatic, hands-on approach Customer events News & media Who we are Innovation Careers Sustainability Supplying EEO and Affirmative Action Candidate Log in GlobalEnter location or LanguageClear textCzech German English (Global) SelectedEnglish (United States) Spanish (Global) Finnish French (Canada) French (Global) Italian (Global) Dutch Polish Portuguese (Global) Swedish Chinese (China) Saved jobs(0) Candidate Log in GlobalEnter location or LanguageClear textCzech German English (Global) SelectedEnglish (United States) Spanish (Global) Finnish French (Canada) French (Global) Italian (Global) Dutch Polish Portuguese (Global) Swedish Chinese (China).",
+    "job_description": "• Customer events News & media Who we are Innovation Careers Sustainability Supplying EEO and Affirmative Action.",
     "job_apply_link": "https://careers.abb/global/en/job/JR00046368/Working-student-m-f-d-in-the-Development-of-Pole-Parts",
     "id": "abb-working-student-m-f-d-in-the-development-of-pole-parts-location-ratingen"
   },
@@ -1445,9 +1445,19 @@
     "job_city": "Location Sant Quirze del Valles",
     "job_state": "Barcelona",
     "job_posted_at": "1h",
-    "job_description": "• 1+ year of industrial experience in robotics, autonomous systems, systems engineering, applications engineering, technical support engineering, or related fields.\n• Strong software engineering and debugging skills in Python, with experience troubleshooting complex software systems.\n• Experience working with Linux-based systems and networking fundamentals.\n• Experience with ROS/ROS2.\n• Strong communication and collaboration skills, with experience working across engineering, project, support, or customer-facing teams.\n• Willingness to travel occasionally to customer sites when required.\n• 📱 Company Mobile Phone: Stay connected with a corporate phone – no need to mix work and personal calls.\n• 🎓 Learning & Training: Take advantage of a wide range of learning opportunities grow, upskill, and move forward in your career.",
+    "job_description": "• Customer events News & media Who we are Innovation Careers Sustainability Supplying EEO and Affirmative Action.",
     "job_apply_link": "https://careers.abb/global/en/job/JR00037569/Robotics-Applications-Engineer",
     "id": "abb-robotics-applications-engineer-location-sant-quirze-del-valles"
+  },
+  {
+    "employer_name": "Synopsys",
+    "job_title": "Summer 2027: Applied AI Engineering Internship",
+    "job_city": "Morrisville",
+    "job_state": "North Carolina",
+    "job_posted_at": "2d",
+    "job_description": "• Prepare and analyze project data: checking quality, documenting assumptions, and following applicable data protection and security requirements.\n• Currently pursuing a Master’s degree in Computer Science, Electrical Engineering, Data Science, or Artificial Intelligence/Machine Learning (or a closely related technical field).\n• Foundational programming skills, including the ability to write, test, and debug code for data analysis and AI prototyping.\n• Strong collaboration and communication skills: able to share learnings clearly, ask thoughtful questions, and work effectively with cross-functional partners.\n• Candidates living in proximity to Morrisville will be preferred.\n• Working Model: In Office (5 days per week)Full-Time/Part-Time: Full-TimeStart Date: May 2027Compensation: Salary range is between USD $41-$46 per hour Synopsys Academic & Research Alliances (SARA) Contact Us Executive Briefing Center Interoperability Manage Subscriptions News Releases Services Sitemap University Program Sitemap Modify Preferences Privacy Trademark & Brands Security Copyright Summer 2027: EDA AI Engineering Internship Sunnyvale, California Summer 2027: Applied AI Engineering Internship Morrisville, North Carolina ASIC Digital Design / Verification Engineer, Principal ~Architect Hsinchu, Taiwan LPDDR IP Design Staff Engineer Bengaluru, India About Us Careers Corporate Governance & Ethics Ecosystem Partners Investor Relations Leadership Office Locations Responsible Business Strategic Acquisitions.\n• Company About Us Careers Corporate Governance & Ethics Ecosystem Partners Investor Relations Leadership Office Locations Responsible Business Strategic Acquisitions Resources Synopsys Academic & Research Alliances (SARA) Contact Us Executive Briefing Center Interoperability Manage Subscriptions News Releases Services Sitemap University Program Learn What is an AI Accelerator.\n• What is AI Chip Design What are Chiplets.",
+    "job_apply_link": "https://careers.synopsys.com/search-jobs/job/morrisville/summer-2027-applied-ai-engineering-internship/44408/105297098992",
+    "id": "synopsys-summer-2027-applied-ai-engineering-internship-morrisville"
   },
   {
     "employer_name": "Arm",
@@ -1578,16 +1588,6 @@
     "job_description": "• Experienced Professionals.",
     "job_apply_link": "https://careers.arm.com/job/austin/memory-design-engineer/33099/99370792288",
     "id": "arm-memory-design-engineer-austin"
-  },
-  {
-    "employer_name": "Arm",
-    "job_title": "Intern, Research Scientist, AI",
-    "job_city": "Seattle",
-    "job_state": "Washington",
-    "job_posted_at": "1d",
-    "job_description": "• Experienced Professionals Intern, Seattle, Washington, United States Category Software Engineering, Intern.",
-    "job_apply_link": "https://careers.arm.com/job/seattle/intern-research-scientist-ai/33099/103208989872",
-    "id": "arm-intern-research-scientist-ai-seattle"
   },
   {
     "employer_name": "Arm",
